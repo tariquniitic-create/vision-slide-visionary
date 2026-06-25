@@ -60,6 +60,12 @@ import CorporateOfficeBrandPrintingPage from '@/pages/services/printing/Corporat
 import StandyPage from '@/pages/services/printing/StandyPage.jsx';
 import BannerPage from '@/pages/services/printing/BannerPage.jsx';
 
+// Exhibition Stall Sub-services
+import ExhibitionStallDesigningPage from '@/pages/services/exhibition-stall/ExhibitionStallDesigningPage.jsx';
+import ExhibitionStallFabricationPage from '@/pages/services/exhibition-stall/ExhibitionStallFabricationPage.jsx';
+import ExhibitionPanelDesigningPage from '@/pages/services/exhibition-stall/ExhibitionPanelDesigningPage.jsx';
+import ExhibitionPanelPrintingPage from '@/pages/services/exhibition-stall/ExhibitionPanelPrintingPage.jsx';
+
 function App() {
   return (
     <Router>
@@ -121,6 +127,12 @@ function App() {
         <Route path="/services/printing/corporate-office-brand-printing" element={<CorporateOfficeBrandPrintingPage />} />
         <Route path="/services/printing/standy" element={<StandyPage />} />
         <Route path="/services/printing/banner" element={<BannerPage />} />
+
+        {/* Exhibition Stall Sub-services */}
+        <Route path="/services/exhibition-stall/3d-exhibition-stall-designing" element={<ExhibitionStallDesigningPage />} />
+        <Route path="/services/exhibition-stall/3d-exhibition-stall-fabrication" element={<ExhibitionStallFabricationPage />} />
+        <Route path="/services/exhibition-stall/exhibition-panel-designing" element={<ExhibitionPanelDesigningPage />} />
+        <Route path="/services/exhibition-stall/exhibition-panel-printing" element={<ExhibitionPanelPrintingPage />} />
       </Routes>
       <Footer />
       
