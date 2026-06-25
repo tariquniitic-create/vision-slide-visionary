@@ -1,11 +1,13 @@
 
 import React, { useState } from 'react';
 import { Helmet } from 'react-helmet';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Code, Palette, TrendingUp, Zap, ArrowRight } from 'lucide-react';
-import ServiceCard from '@/components/ServiceCard.jsx';
+import {
+  Code2, Globe, Smartphone, Palette, Printer, Boxes, Megaphone,
+  ArrowRight, ArrowUpRight, Sparkles, Rocket, ShieldCheck, Clock, Zap
+} from 'lucide-react';
 import ProjectCard from '@/components/ProjectCard.jsx';
-import SocialIcon from '@/components/SocialIcon.jsx';
 import ClientLogos from '@/components/ClientLogos.jsx';
 import ProjectModal from '@/components/ProjectModal.jsx';
 
@@ -20,35 +22,68 @@ const HomePage = () => {
 
   const handleCloseModal = () => {
     setIsModalOpen(false);
-    // Optional: delay clearing the project so the exit animation has content
     setTimeout(() => setSelectedProject(null), 300);
   };
 
   const services = [
     {
+      icon: Globe,
+      title: 'Website Development',
+      description: 'Fast, responsive, SEO-ready websites — from static sites to custom e-commerce & WordPress.',
+      path: '/services/website-development',
+      span: 'lg:col-span-2'
+    },
+    {
+      icon: Code2,
+      title: 'Software Development',
+      description: 'Custom software, ERP, and SaaS products engineered to scale with your business.',
+      path: '/services/software-development'
+    },
+    {
+      icon: Smartphone,
+      title: 'App Development',
+      description: 'Native & cross-platform mobile apps — Android, iOS, React Native and Flutter.',
+      path: '/services/app-development'
+    },
+    {
       icon: Palette,
-      title: 'Web Design',
-      description: 'Crafting beautiful, user-centric interfaces that captivate and convert your audience.',
-      variant: 'default'
+      title: 'Branding',
+      description: 'Logos, brand kits, brochures and packaging that make you unforgettable.',
+      path: '/services/branding'
     },
     {
-      icon: Code,
-      title: 'Development',
-      description: 'Building robust, scalable web applications with cutting-edge technologies and best practices.',
-      variant: 'muted'
-    },
-    {
-      icon: TrendingUp,
-      title: 'Brand Strategy',
-      description: 'Developing comprehensive brand identities that resonate with your target market.',
-      variant: 'accent'
-    },
-    {
-      icon: Zap,
+      icon: Megaphone,
       title: 'Digital Marketing',
-      description: 'Driving growth through data-driven marketing strategies and performance optimization.',
-      variant: 'default'
+      description: 'SEO, Google & Meta ads and social media that drive measurable growth.',
+      path: '/services/digital-marketing'
+    },
+    {
+      icon: Printer,
+      title: 'Printing',
+      description: 'Visiting cards, NFC cards, standees, banners and corporate brand printing.',
+      path: '/services/printing'
+    },
+    {
+      icon: Boxes,
+      title: 'Exhibition Stall',
+      description: '3D stall designing, fabrication and exhibition panels that command attention.',
+      path: '/services/exhibition-stall',
+      span: 'lg:col-span-2'
     }
+  ];
+
+  const stats = [
+    { value: '200+', label: 'Brands served' },
+    { value: '7', label: 'Service verticals' },
+    { value: '10+', label: 'Years of expertise' },
+    { value: '98%', label: 'Client retention' }
+  ];
+
+  const advantages = [
+    { icon: Rocket, title: 'Fast delivery', description: 'Agile sprints and clear milestones keep your project shipping on time.' },
+    { icon: ShieldCheck, title: 'Reliable & secure', description: 'Production-grade code, best practices and security baked in from day one.' },
+    { icon: Zap, title: 'Modern tech stack', description: 'We build with the latest tools to keep your product future-proof.' },
+    { icon: Clock, title: 'Dedicated support', description: 'A partner that stays with you long after launch.' }
   ];
 
   const projects = [
@@ -131,79 +166,122 @@ const HomePage = () => {
   ];
 
   const teamAvatars = [
-    {
-      image: 'https://images.unsplash.com/flagged/photo-1572561701232-6c3bc9ef5aea',
-      name: 'Maya Chen'
-    },
-    {
-      image: 'https://images.unsplash.com/photo-1629919102381-979ec59c7ba9',
-      name: 'Raj Patel'
-    },
-    {
-      image: 'https://images.unsplash.com/photo-1620122303020-87ec826cf70d',
-      name: 'Lucia Torres'
-    }
+    { image: 'https://images.unsplash.com/flagged/photo-1572561701232-6c3bc9ef5aea', name: 'Maya Chen' },
+    { image: 'https://images.unsplash.com/photo-1629919102381-979ec59c7ba9', name: 'Raj Patel' },
+    { image: 'https://images.unsplash.com/photo-1620122303020-87ec826cf70d', name: 'Lucia Torres' }
   ];
+
+  const fadeUp = {
+    initial: { opacity: 0, y: 24 },
+    whileInView: { opacity: 1, y: 0 },
+    viewport: { once: true, margin: '-80px' },
+    transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] }
+  };
 
   return (
     <>
       <Helmet>
-        <title>Uniitic Technolabs - Transform your digital presence</title>
+        <title>Uniitic Technolabs - Web, App & Software Development Agency</title>
         <meta
           name="description"
-          content="Uniitic Technolabs specializes in web design, development, brand strategy, and digital marketing to elevate your business in the digital landscape."
+          content="Uniitic Technolabs builds websites, software, mobile apps, branding, digital marketing and more — transforming ambitious brands into digital powerhouses."
         />
       </Helmet>
 
-      <main className="bg-background">
+      <main className="bg-background overflow-hidden">
+        {/* ============== HERO ============== */}
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+          {/* Layered background */}
           <div className="absolute inset-0 z-0">
-            <img
-              src="https://images.unsplash.com/photo-1672625908918-94fb7f5f5ff8"
-              alt="Digital transformation background"
-              className="w-full h-full object-cover opacity-20"
+            <div
+              className="absolute inset-0 opacity-[0.18]"
+              style={{
+                backgroundImage:
+                  'linear-gradient(hsl(var(--accent)/0.25) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--accent)/0.25) 1px, transparent 1px)',
+                backgroundSize: '64px 64px',
+                maskImage: 'radial-gradient(ellipse 70% 60% at 50% 40%, black 30%, transparent 75%)',
+                WebkitMaskImage: 'radial-gradient(ellipse 70% 60% at 50% 40%, black 30%, transparent 75%)'
+              }}
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-background via-background/95 to-background" />
+            <motion.div
+              aria-hidden
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 1.4, ease: 'easeOut' }}
+              className="absolute top-[-10%] left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full blur-[120px]"
+              style={{ background: 'radial-gradient(circle, hsl(var(--accent)/0.35) 0%, transparent 70%)' }}
+            />
           </div>
 
           <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              className="inline-flex items-center gap-2 px-4 py-2 mb-8 rounded-full border border-accent/30 bg-accent/10 text-accent text-sm font-medium backdrop-blur-sm"
+            >
+              <Sparkles className="w-4 h-4" />
+              Your end-to-end digital transformation partner
+            </motion.div>
+
             <motion.h1
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-              className="font-extrabold text-white leading-none mb-8"
-              style={{
-                fontSize: 'clamp(3rem, 13vw, 10rem)',
-                letterSpacing: '-0.02em'
-              }}
+              transition={{ duration: 0.8, delay: 0.1 }}
+              className="font-extrabold text-white leading-[0.95] mb-8"
+              style={{ fontSize: 'clamp(3rem, 11vw, 9rem)', letterSpacing: '-0.03em' }}
             >
               Uniitic
               <br />
-              Technolabs
+              <span className="bg-gradient-to-r from-accent via-white to-accent bg-[length:200%_auto] bg-clip-text text-transparent">
+                Technolabs
+              </span>
             </motion.h1>
 
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.2 }}
-              className="text-xl md:text-2xl text-white/70 max-w-3xl mx-auto leading-relaxed mb-12"
+              transition={{ duration: 0.8, delay: 0.25 }}
+              className="text-lg md:text-2xl text-white/70 max-w-3xl mx-auto leading-relaxed mb-12"
             >
-              We transform ambitious brands into digital powerhouses through strategic design and innovative technology
+              We design, build and grow digital products — websites, software, apps,
+              branding and marketing — all under one roof.
             </motion.p>
 
             <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="flex justify-center"
+              className="flex flex-col sm:flex-row items-center justify-center gap-4"
             >
               <a
                 href="#services"
-                className="inline-flex items-center space-x-2 px-8 py-4 bg-accent text-accent-foreground rounded-xl font-bold text-lg hover:bg-accent/90 hover:-translate-y-1 hover:shadow-[0_8px_25px_rgba(255,255,255,0.3)] transition-all duration-300 active:scale-[0.98] group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+                className="inline-flex items-center gap-2 px-8 py-4 bg-accent text-accent-foreground rounded-xl font-bold text-lg hover:bg-accent/90 hover:-translate-y-1 hover:shadow-[0_8px_30px_hsl(var(--accent)/0.45)] transition-all duration-300 active:scale-[0.98] group"
               >
-                <span>Explore our work</span>
+                <span>Explore our services</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
               </a>
+              <a
+                href="#contact"
+                className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-bold text-lg border border-white/15 text-white hover:border-accent hover:text-accent hover:-translate-y-1 transition-all duration-300"
+              >
+                Get a quotation
+              </a>
+            </motion.div>
+
+            {/* Stats */}
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.55 }}
+              className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto mt-20"
+            >
+              {stats.map((s) => (
+                <div key={s.label} className="text-center">
+                  <div className="text-3xl md:text-4xl font-extrabold text-white">{s.value}</div>
+                  <div className="text-sm text-white/50 mt-1">{s.label}</div>
+                </div>
+              ))}
             </motion.div>
           </div>
 
@@ -211,19 +289,12 @@ const HomePage = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="absolute bottom-8 left-8 flex items-center space-x-3 z-10"
+            className="absolute bottom-8 left-8 hidden md:flex items-center space-x-3 z-10"
           >
             <div className="flex -space-x-3">
               {teamAvatars.map((avatar, index) => (
-                <div
-                  key={index}
-                  className="w-12 h-12 rounded-xl border-2 border-background shadow-sm overflow-hidden"
-                >
-                  <img
-                    src={avatar.image}
-                    alt={avatar.name}
-                    className="w-full h-full object-cover"
-                  />
+                <div key={index} className="w-12 h-12 rounded-xl border-2 border-background shadow-sm overflow-hidden">
+                  <img src={avatar.image} alt={avatar.name} className="w-full h-full object-cover" />
                 </div>
               ))}
             </div>
@@ -235,7 +306,7 @@ const HomePage = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="absolute bottom-8 right-8 text-white/60 hover:text-accent hover:-translate-y-0.5 transition-all duration-300 z-10 font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent rounded-sm"
+            className="absolute bottom-8 right-8 hidden md:block text-white/60 hover:text-accent hover:-translate-y-0.5 transition-all duration-300 z-10 font-medium"
           >
             info@uniitictechnolabs.com
           </motion.a>
@@ -243,63 +314,105 @@ const HomePage = () => {
 
         <ClientLogos />
 
+        {/* ============== SERVICES ============== */}
         <section id="services" className="py-24 bg-background relative">
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-1 bg-accent rounded-b-full opacity-50" />
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-              className="text-center mb-16"
-            >
-              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">Our Services</p>
-              <h2
-                className="text-4xl md:text-5xl font-bold text-white mb-6"
-                style={{ letterSpacing: '-0.02em' }}
-              >
-                Why choose Uniitic for your
-                <br />
-                digital transformation?
+            <motion.div {...fadeUp} className="text-center mb-16">
+              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">What we do</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
+                One team for every digital need
               </h2>
               <p className="text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">
-                We combine strategic thinking with creative execution to deliver exceptional digital experiences
+                From the first line of code to the final printed banner — explore the full
+                range of services that power your brand.
               </p>
             </motion.div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {services.map((service, index) => (
-                <ServiceCard
-                  key={index}
-                  icon={service.icon}
-                  title={service.title}
-                  description={service.description}
-                  index={index}
-                  variant={service.variant}
-                />
-              ))}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {services.map((service, index) => {
+                const Icon = service.icon;
+                return (
+                  <motion.div
+                    key={service.path}
+                    initial={{ opacity: 0, y: 24 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, margin: '-60px' }}
+                    transition={{ duration: 0.5, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
+                    className={service.span || ''}
+                  >
+                    <Link
+                      to={service.path}
+                      className="group relative flex flex-col h-full p-8 rounded-2xl bg-card border border-white/5 overflow-hidden hover:border-accent/60 hover:-translate-y-1 hover:shadow-[0_12px_40px_hsl(var(--accent)/0.15)] transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    >
+                      <div
+                        className="absolute -top-16 -right-16 w-40 h-40 rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                        style={{ background: 'radial-gradient(circle, hsl(var(--accent)/0.35), transparent 70%)' }}
+                      />
+                      <div className="relative w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center mb-6 group-hover:bg-accent group-hover:scale-110 transition-all duration-300">
+                        <Icon className="w-7 h-7 text-accent group-hover:text-accent-foreground transition-colors duration-300" />
+                      </div>
+                      <h3 className="relative text-xl font-semibold text-white mb-3 group-hover:text-accent transition-colors duration-300">
+                        {service.title}
+                      </h3>
+                      <p className="relative text-white/60 leading-relaxed group-hover:text-white/80 transition-colors duration-300 mb-6">
+                        {service.description}
+                      </p>
+                      <span className="relative mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                        Learn more
+                        <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-300" />
+                      </span>
+                    </Link>
+                  </motion.div>
+                );
+              })}
             </div>
           </div>
         </section>
 
-        <section id="work" className="py-24 bg-background relative">
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-1 bg-accent rounded-b-full opacity-50" />
+        {/* ============== WHY CHOOSE US ============== */}
+        <section id="about" className="py-24 bg-[#0a0a0a] border-y border-white/5 relative">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-              className="mb-16"
-            >
-              <h2
-                className="text-4xl md:text-5xl font-bold text-white mb-4"
-                style={{ letterSpacing: '-0.02em' }}
-              >
+            <motion.div {...fadeUp} className="text-center mb-16">
+              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">Why Uniitic</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
+                Built for results, not just looks
+              </h2>
+            </motion.div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {advantages.map((adv, index) => {
+                const Icon = adv.icon;
+                return (
+                  <motion.div
+                    key={adv.title}
+                    initial={{ opacity: 0, y: 24 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, margin: '-60px' }}
+                    transition={{ duration: 0.5, delay: index * 0.08 }}
+                    className="p-8 rounded-2xl bg-card border border-white/5 hover:border-accent/40 transition-colors duration-300"
+                  >
+                    <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-5">
+                      <Icon className="w-6 h-6 text-accent" />
+                    </div>
+                    <h3 className="text-lg font-semibold text-white mb-2">{adv.title}</h3>
+                    <p className="text-white/55 leading-relaxed text-sm">{adv.description}</p>
+                  </motion.div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* ============== SELECTED WORK ============== */}
+        <section id="work" className="py-24 bg-background relative">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <motion.div {...fadeUp} className="mb-16">
+              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">Portfolio</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-white mb-4" style={{ letterSpacing: '-0.02em' }}>
                 Selected Work
               </h2>
               <p className="text-xl text-white/60 max-w-2xl leading-relaxed">
-                A showcase of our recent projects that pushed boundaries and delivered results
+                A showcase of recent projects that pushed boundaries and delivered results.
               </p>
             </motion.div>
 
@@ -319,9 +432,14 @@ const HomePage = () => {
           </div>
         </section>
 
-        <section id="contact" className="py-16 bg-background border-t border-white/5 relative">
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-1 bg-accent rounded-b-full opacity-50" />
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* ============== CONTACT CTA ============== */}
+        <section id="contact" className="py-24 bg-background border-t border-white/5 relative overflow-hidden">
+          <div
+            aria-hidden
+            className="absolute bottom-[-30%] left-1/2 -translate-x-1/2 w-[700px] h-[700px] rounded-full blur-[140px]"
+            style={{ background: 'radial-gradient(circle, hsl(var(--accent)/0.22) 0%, transparent 70%)' }}
+          />
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -329,11 +447,7 @@ const HomePage = () => {
               transition={{ duration: 0.8 }}
               className="text-center"
             >
-              <h2
-                className="text-5xl md:text-7xl font-extrabold mb-6"
-                style={{ letterSpacing: '-0.02em' }}
-                aria-label="LET'S WORK TOGETHER"
-              >
+              <h2 className="text-5xl md:text-7xl font-extrabold mb-6" style={{ letterSpacing: '-0.02em' }} aria-label="LET'S WORK TOGETHER">
                 {['LET\'S WORK', 'TOGETHER'].map((line, lineIdx) => (
                   <span key={lineIdx} className="block">
                     {line.split('').map((char, i) => (
@@ -343,11 +457,7 @@ const HomePage = () => {
                         initial={{ opacity: 0, y: 40, rotateX: -90 }}
                         whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
                         viewport={{ once: true }}
-                        transition={{
-                          duration: 0.5,
-                          delay: (lineIdx * 10 + i) * 0.03,
-                          ease: [0.22, 1, 0.36, 1],
-                        }}
+                        transition={{ duration: 0.5, delay: (lineIdx * 10 + i) * 0.03, ease: [0.22, 1, 0.36, 1] }}
                         style={{ whiteSpace: char === ' ' ? 'pre' : 'normal' }}
                       >
                         {char === ' ' ? '\u00A0' : char}
@@ -356,16 +466,23 @@ const HomePage = () => {
                   </span>
                 ))}
               </h2>
+              <p className="text-lg text-white/60 max-w-xl mx-auto mb-8">
+                Tell us about your project and we'll get back to you within one business day.
+              </p>
               <a
                 href="mailto:info@uniitictechnolabs.com"
-                className="inline-block text-2xl md:text-3xl text-accent hover:text-accent/80 hover:-translate-y-1 transition-all duration-300 font-bold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent rounded-sm border-b-2 border-transparent hover:border-accent/50 pb-1"
+                className="inline-block text-2xl md:text-3xl text-accent hover:text-accent/80 hover:-translate-y-1 transition-all duration-300 font-bold border-b-2 border-transparent hover:border-accent/50 pb-1"
               >
                 info@uniitictechnolabs.com
               </a>
+              <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 mt-8 text-white/60">
+                <a href="tel:+919998009105" className="hover:text-accent transition-colors font-medium">+91 99980 09105</a>
+                <span className="hidden sm:inline text-white/20">|</span>
+                <a href="tel:+919638448530" className="hover:text-accent transition-colors font-medium">+91 96384 48530</a>
+              </div>
             </motion.div>
           </div>
         </section>
-
 
         <ProjectModal isOpen={isModalOpen} onClose={handleCloseModal} project={selectedProject} />
       </main>
