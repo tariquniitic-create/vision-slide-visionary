@@ -106,18 +106,15 @@ const Header = () => {
         { name: 'Exhibition Panel Designing', path: '/services/exhibition-stall/exhibition-panel-designing' },
         { name: 'Exhibition Panel Printing', path: '/services/exhibition-stall/exhibition-panel-printing' }
       ]
-    },
-    { 
-      name: 'Industry Solutions', 
-      path: '/services/industry',
-      subServices: [
-        { name: 'Plastic Industry', path: '/services/industry/plastic-industry' },
-        { name: 'Rotomoulding Industry', path: '/services/industry/rotomoulding-industry' },
-        { name: 'Chemical Industry', path: '/services/industry/chemical-industry' },
-        { name: 'Health Care Industry', path: '/services/industry/health-care-industry' },
-        { name: 'Real Estate Industry', path: '/services/industry/real-estate-industry' }
-      ]
     }
+  ];
+
+  const industryLinks = [
+    { name: 'Plastic Industry', path: '/services/industry/plastic-industry' },
+    { name: 'Rotomoulding Industry', path: '/services/industry/rotomoulding-industry' },
+    { name: 'Chemical Industry', path: '/services/industry/chemical-industry' },
+    { name: 'Health Care Industry', path: '/services/industry/health-care-industry' },
+    { name: 'Real Estate Industry', path: '/services/industry/real-estate-industry' }
   ];
 
   const navLinks = [
