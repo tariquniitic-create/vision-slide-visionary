@@ -98,7 +98,7 @@ const Header = () => {
             <img
               src={uniiticLogo}
               alt="Uniitic Technolabs"
-              className="h-10 w-auto transition-transform duration-300 group-hover:scale-105"
+              className="h-11 w-auto transition-transform duration-300 group-hover:scale-105"
             />
           </Link>
 
