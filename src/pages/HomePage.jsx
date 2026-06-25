@@ -319,7 +319,7 @@ const HomePage = () => {
           </div>
         </section>
 
-        <section id="contact" className="py-32 bg-background border-t border-white/5 relative">
+        <section id="contact" className="py-16 bg-background border-t border-white/5 relative">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-1 bg-accent rounded-b-full opacity-50" />
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <motion.div
@@ -327,23 +327,45 @@ const HomePage = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="text-center mb-16"
+              className="text-center"
             >
               <h2
-                className="text-5xl md:text-7xl font-extrabold text-white mb-8"
+                className="text-5xl md:text-7xl font-extrabold mb-6"
                 style={{ letterSpacing: '-0.02em' }}
+                aria-label="LET'S WORK TOGETHER"
               >
-                LET'S WORK
-                <br />
-                TOGETHER
+                {['LET\'S WORK', 'TOGETHER'].map((line, lineIdx) => (
+                  <span key={lineIdx} className="block">
+                    {line.split('').map((char, i) => (
+                      <motion.span
+                        key={`${lineIdx}-${i}`}
+                        className="inline-block bg-gradient-to-r from-white via-accent to-white bg-[length:200%_auto] bg-clip-text text-transparent"
+                        initial={{ opacity: 0, y: 40, rotateX: -90 }}
+                        whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
+                        viewport={{ once: true }}
+                        transition={{
+                          duration: 0.5,
+                          delay: (lineIdx * 10 + i) * 0.03,
+                          ease: [0.22, 1, 0.36, 1],
+                        }}
+                        style={{ whiteSpace: char === ' ' ? 'pre' : 'normal' }}
+                      >
+                        {char === ' ' ? '\u00A0' : char}
+                      </motion.span>
+                    ))}
+                  </span>
+                ))}
               </h2>
               <a
-                href="mailto:hello@uniitic.com"
+                href="mailto:info@uniitictechnolabs.com"
                 className="inline-block text-2xl md:text-3xl text-accent hover:text-accent/80 hover:-translate-y-1 transition-all duration-300 font-bold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent rounded-sm border-b-2 border-transparent hover:border-accent/50 pb-1"
               >
-                hello@uniitic.com
+                info@uniitictechnolabs.com
               </a>
             </motion.div>
+          </div>
+        </section>
+
           </div>
         </section>
 
