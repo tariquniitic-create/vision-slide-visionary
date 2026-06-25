@@ -360,6 +360,39 @@ const Header = () => {
                 </AnimatePresence>
               </div>
 
+              {/* Mobile Industry */}
+              <div className="space-y-2">
+                <button 
+                  onClick={() => setIsIndustryOpen(!isIndustryOpen)}
+                  className="flex items-center justify-between w-full text-base font-medium text-white/70 hover:text-accent transition-colors"
+                >
+                  <span>Industry</span>
+                  <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${isIndustryOpen ? 'rotate-180' : ''}`} />
+                </button>
+                <AnimatePresence>
+                  {isIndustryOpen && (
+                    <motion.div
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: 'auto', opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      className="overflow-hidden pl-4 space-y-1 pt-2 border-l border-white/10 ml-2"
+                    >
+                      {industryLinks.map(item => (
+                        <Link
+                          key={item.path}
+                          to={item.path}
+                          className="block text-sm text-white/70 hover:text-accent py-2"
+                        >
+                          {item.name}
+                        </Link>
+                      ))}
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+
+
+
               {navLinks.filter(l => l.name !== 'Home').map(link => (
                 <Link key={link.name} to={link.path} onClick={e => handleNavClick(e, link.path)} className="block text-base font-medium text-white/70 hover:text-accent transition-colors">
                   {link.name}
