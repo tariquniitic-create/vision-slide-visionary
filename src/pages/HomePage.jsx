@@ -344,40 +344,6 @@ const HomePage = () => {
                 hello@uniitic.com
               </a>
             </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="flex justify-center space-x-4 mb-16"
-            >
-              <SocialIcon platform="instagram" href="https://instagram.com" />
-              <SocialIcon platform="twitter" href="https://twitter.com" />
-              <SocialIcon platform="linkedin" href="https://linkedin.com" />
-            </motion.div>
-
-            <div className="border-t border-white/10 pt-8">
-              <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-                <p className="text-white/40 text-sm">
-                  © 2026 Uniitic Technolabs. All rights reserved.
-                </p>
-                <div className="flex space-x-6">
-                  <a
-                    href="#privacy"
-                    className="text-white/40 hover:text-accent hover:underline transition-colors duration-200 text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm"
-                  >
-                    Privacy Policy
-                  </a>
-                  <a
-                    href="#terms"
-                    className="text-white/40 hover:text-accent hover:underline transition-colors duration-200 text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent rounded-sm"
-                  >
-                    Terms of Service
-                  </a>
-                </div>
-              </div>
-            </div>
           </div>
         </section>
 
