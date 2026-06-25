@@ -156,6 +156,7 @@ function App() {
       <Footer />
       
       <WhatsAppChat />
+      <Toaster />
     </Router>
   );
 }
