@@ -52,6 +52,14 @@ import BrochureDesignPage from '@/pages/services/branding/BrochureDesignPage.jsx
 import CorporateOfficeDesigningPage from '@/pages/services/branding/CorporateOfficeDesigningPage.jsx';
 import PackagingDesigningPage from '@/pages/services/branding/PackagingDesigningPage.jsx';
 
+// Printing Sub-services
+import VisitingCardPage from '@/pages/services/printing/VisitingCardPage.jsx';
+import NfcVisitingCardPage from '@/pages/services/printing/NfcVisitingCardPage.jsx';
+import BrochurePage from '@/pages/services/printing/BrochurePage.jsx';
+import CorporateOfficeBrandPrintingPage from '@/pages/services/printing/CorporateOfficeBrandPrintingPage.jsx';
+import StandyPage from '@/pages/services/printing/StandyPage.jsx';
+import BannerPage from '@/pages/services/printing/BannerPage.jsx';
+
 function App() {
   return (
     <Router>
@@ -105,6 +113,14 @@ function App() {
         <Route path="/services/branding/brochure-design" element={<BrochureDesignPage />} />
         <Route path="/services/branding/corporate-office-designing" element={<CorporateOfficeDesigningPage />} />
         <Route path="/services/branding/packaging-designing" element={<PackagingDesigningPage />} />
+
+        {/* Printing Sub-services */}
+        <Route path="/services/printing/visiting-card" element={<VisitingCardPage />} />
+        <Route path="/services/printing/nfc-visiting-card" element={<NfcVisitingCardPage />} />
+        <Route path="/services/printing/brochure" element={<BrochurePage />} />
+        <Route path="/services/printing/corporate-office-brand-printing" element={<CorporateOfficeBrandPrintingPage />} />
+        <Route path="/services/printing/standy" element={<StandyPage />} />
+        <Route path="/services/printing/banner" element={<BannerPage />} />
       </Routes>
       <Footer />
       
