@@ -97,7 +97,16 @@ const Header = () => {
         { name: 'Banner', path: '/services/printing/banner' }
       ]
     },
-    { name: 'Exhibition Stall', path: '/services/exhibition-stall' },
+    { 
+      name: 'Exhibition Stall', 
+      path: '/services/exhibition-stall',
+      subServices: [
+        { name: '3D Exhibition Stall Designing', path: '/services/exhibition-stall/3d-exhibition-stall-designing' },
+        { name: '3D Exhibition Stall Fabrication', path: '/services/exhibition-stall/3d-exhibition-stall-fabrication' },
+        { name: 'Exhibition Panel Designing', path: '/services/exhibition-stall/exhibition-panel-designing' },
+        { name: 'Exhibition Panel Printing', path: '/services/exhibition-stall/exhibition-panel-printing' }
+      ]
+    },
     { name: 'Industry Solutions', path: '/services/industry' }
   ];
 
