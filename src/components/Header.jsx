@@ -272,7 +272,7 @@ const Header = () => {
             >
               {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
             </button>
-            <Link to="/#contact" onClick={e => handleNavClick(e, '/#contact')} className="px-6 py-2.5 bg-accent text-accent-foreground rounded-lg font-semibold text-sm hover:bg-accent/90 hover:-translate-y-0.5 hover:shadow-[0_4px_14px_rgba(255,255,255,0.3)] transition-all duration-200 active:scale-[0.98]">
+            <Link to="/contact" className="px-6 py-2.5 bg-accent text-accent-foreground rounded-lg font-semibold text-sm hover:bg-accent/90 hover:-translate-y-0.5 hover:shadow-[0_4px_14px_rgba(255,255,255,0.3)] transition-all duration-200 active:scale-[0.98]">
               Get Quotation
             </Link>
           </div>
