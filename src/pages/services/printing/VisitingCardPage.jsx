@@ -24,7 +24,7 @@ const VisitingCardPage = () => {
     <ServicePageTemplate
       title="Visiting Card"
       description="Design and print professional visiting cards with premium finishes that make a lasting impression."
-      heroImage="https://images.unsplash.com/photo-1589330694653- ded6df03f754"
+      heroImage="https://images.unsplash.com/photo-1589330694653-ded6df03f754"
       features={features}
       benefits={benefits}
       slug="visiting-card"
