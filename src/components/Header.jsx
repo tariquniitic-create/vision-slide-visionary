@@ -399,7 +399,7 @@ const Header = () => {
                 </Link>
               ))}
               
-              <Link to="/#contact" onClick={e => handleNavClick(e, '/#contact')} className="block w-full px-6 py-3 bg-accent text-accent-foreground rounded-lg font-semibold text-sm text-center hover:bg-accent/90 transition-colors mt-6">
+              <Link to="/contact" onClick={() => setIsOpen(false)} className="block w-full px-6 py-3 bg-accent text-accent-foreground rounded-lg font-semibold text-sm text-center hover:bg-accent/90 transition-colors mt-6">
                 Get Quotation
               </Link>
             </div>
