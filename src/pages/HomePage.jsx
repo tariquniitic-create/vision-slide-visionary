@@ -418,7 +418,45 @@ const HomePage = () => {
           </div>
         </section>
 
-        {/* ============== SELECTED WORK ============== */}
+        {/* ============== PROCESS ============== */}
+        <section className="py-24 bg-background relative">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <motion.div {...fadeUp} className="text-center mb-16">
+              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">How we work</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
+                A smooth workflow, every project
+              </h2>
+              <p className="text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">
+                A systematic, transparent process that turns your idea into measurable results.
+              </p>
+            </motion.div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {process.map((p, index) => {
+                const Icon = p.icon;
+                return (
+                  <motion.div
+                    key={p.step}
+                    initial={{ opacity: 0, y: 24 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, margin: '-60px' }}
+                    transition={{ duration: 0.5, delay: index * 0.08 }}
+                    className="relative p-8 rounded-2xl bg-card border border-white/5 hover:border-accent/40 transition-colors duration-300"
+                  >
+                    <span className="absolute top-6 right-6 text-5xl font-extrabold text-white/5">{p.step}</span>
+                    <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-5">
+                      <Icon className="w-6 h-6 text-accent" />
+                    </div>
+                    <h3 className="text-lg font-semibold text-white mb-2">{p.title}</h3>
+                    <p className="text-white/55 leading-relaxed text-sm">{p.description}</p>
+                  </motion.div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+
         <section id="work" className="py-24 bg-background relative">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <motion.div {...fadeUp} className="mb-16">
