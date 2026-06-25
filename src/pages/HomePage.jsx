@@ -5,7 +5,8 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
   Code2, Globe, Smartphone, Palette, Printer, Boxes, Megaphone,
-  ArrowRight, ArrowUpRight, Sparkles, Rocket, ShieldCheck, Clock, Zap
+  ArrowRight, ArrowUpRight, Sparkles, Rocket, ShieldCheck, Clock, Zap,
+  Search, Lightbulb, Wrench, MonitorPlay, Quote, Star
 } from 'lucide-react';
 import ProjectCard from '@/components/ProjectCard.jsx';
 import ClientLogos from '@/components/ClientLogos.jsx';
