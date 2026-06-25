@@ -121,8 +121,8 @@ const Header = () => {
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'Portfolio', path: '/#work' },
-    { name: 'About', path: '/#about' },
-    { name: 'Contact', path: '/#contact' }
+    { name: 'About', path: '/about' },
+    { name: 'Contact', path: '/contact' }
   ];
 
   const handleNavClick = (e, path) => {
