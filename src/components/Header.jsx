@@ -85,7 +85,18 @@ const Header = () => {
         { name: 'Packaging Designing', path: '/services/branding/packaging-designing' }
       ]
     },
-    { name: 'Printing', path: '/services/printing' },
+    { 
+      name: 'Printing', 
+      path: '/services/printing',
+      subServices: [
+        { name: 'Visiting Card', path: '/services/printing/visiting-card' },
+        { name: 'NFC Visiting Card', path: '/services/printing/nfc-visiting-card' },
+        { name: 'Brochure', path: '/services/printing/brochure' },
+        { name: 'Corporate Office Brand Printing', path: '/services/printing/corporate-office-brand-printing' },
+        { name: 'Standy', path: '/services/printing/standy' },
+        { name: 'Banner', path: '/services/printing/banner' }
+      ]
+    },
     { name: 'Exhibition Stall', path: '/services/exhibition-stall' },
     { name: 'Industry Solutions', path: '/services/industry' }
   ];
