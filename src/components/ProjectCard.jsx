@@ -20,7 +20,7 @@ const ProjectCard = ({ image, title, category, index, offset = false, onClick })
       transition={{ duration: 0.6, delay: index * 0.15 }}
       className={`group block cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent rounded-2xl text-left ${offset ? 'md:mt-12' : ''}`}
     >
-      <div className="relative overflow-hidden rounded-2xl aspect-[4/3] mb-4 border border-transparent group-hover:border-accent/50 group-hover:shadow-[0_8px_30px_rgba(149,252,137,0.15)] transition-all duration-500">
+      <div className="relative overflow-hidden rounded-2xl aspect-[4/3] mb-4 border border-transparent group-hover:border-accent/50 group-hover:shadow-[0_8px_30px_rgba(255,255,255,0.15)] transition-all duration-500">
         <img
           src={image}
           alt={title}

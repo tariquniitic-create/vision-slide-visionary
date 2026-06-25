@@ -93,12 +93,12 @@ const Header = () => {
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'glass border-b border-white/10' : 'bg-transparent'}`}>
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-[88px]">
           <Link to="/" className="flex items-center group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent rounded-lg">
             <img
               src={uniiticLogo}
               alt="Uniitic Technolabs"
-              className="h-10 w-auto transition-transform duration-300 group-hover:scale-105"
+              className="h-11 w-auto transition-transform duration-300 group-hover:scale-105"
             />
           </Link>
 
@@ -188,7 +188,7 @@ const Header = () => {
             >
               {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
             </button>
-            <Link to="/#contact" onClick={e => handleNavClick(e, '/#contact')} className="px-6 py-2.5 bg-accent text-accent-foreground rounded-lg font-semibold text-sm hover:bg-accent/90 hover:-translate-y-0.5 hover:shadow-[0_4px_14px_rgba(149,252,137,0.3)] transition-all duration-200 active:scale-[0.98]">
+            <Link to="/#contact" onClick={e => handleNavClick(e, '/#contact')} className="px-6 py-2.5 bg-accent text-accent-foreground rounded-lg font-semibold text-sm hover:bg-accent/90 hover:-translate-y-0.5 hover:shadow-[0_4px_14px_rgba(255,255,255,0.3)] transition-all duration-200 active:scale-[0.98]">
               Get Quotation
             </Link>
           </div>

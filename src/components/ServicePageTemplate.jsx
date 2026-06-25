@@ -24,7 +24,7 @@ const ServicePageTemplate = ({
         <meta name="description" content={description} />
       </Helmet>
 
-      <main className="bg-background min-h-screen pt-20">
+      <main className="bg-background min-h-screen pt-[88px]">
         {/* Hero Section */}
         <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0 z-0">
@@ -186,7 +186,7 @@ const ServicePageTemplate = ({
             <p className="text-xl text-white/60 mb-10">Let's discuss how our {title.toLowerCase()} services can help achieve your goals.</p>
             <a
               href="/#contact"
-              className="inline-flex items-center space-x-2 px-8 py-4 bg-accent text-accent-foreground rounded-xl font-bold text-lg hover:bg-accent/90 hover:-translate-y-1 hover:shadow-[0_8px_25px_rgba(149,252,137,0.3)] transition-all duration-300 active:scale-[0.98]"
+              className="inline-flex items-center space-x-2 px-8 py-4 bg-accent text-accent-foreground rounded-xl font-bold text-lg hover:bg-accent/90 hover:-translate-y-1 hover:shadow-[0_8px_25px_rgba(255,255,255,0.3)] transition-all duration-300 active:scale-[0.98]"
             >
               <span>Get Quotation</span>
               <ArrowRight className="w-5 h-5" />
