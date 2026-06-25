@@ -24,7 +24,7 @@ const ServicePageTemplate = ({
         <meta name="description" content={description} />
       </Helmet>
 
-      <main className="bg-background min-h-screen pt-20">
+      <main className="bg-background min-h-screen pt-[88px]">
         {/* Hero Section */}
         <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0 z-0">
