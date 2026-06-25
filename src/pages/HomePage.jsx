@@ -87,6 +87,20 @@ const HomePage = () => {
     { icon: Clock, title: 'Dedicated support', description: 'A partner that stays with you long after launch.' }
   ];
 
+  const process = [
+    { icon: Search, step: '01', title: 'Research', description: 'We dive deep into your business, audience and competitors to build a clear, data-backed strategy.' },
+    { icon: Lightbulb, step: '02', title: 'Concept', description: 'We shape ideas into wireframes, designs and a roadmap aligned with your goals.' },
+    { icon: Wrench, step: '03', title: 'Development', description: 'Our engineers and designers bring the concept to life with clean, scalable execution.' },
+    { icon: MonitorPlay, step: '04', title: 'Launch & Support', description: 'We ship, measure and keep improving — staying with you long after go-live.' }
+  ];
+
+  const testimonials = [
+    { quote: 'Uniitic rebuilt our website and ran our SEO — organic leads doubled within four months. A truly reliable digital partner.', name: 'Rahul Mehta', role: 'Founder, Plastics Manufacturer' },
+    { quote: 'From branding to packaging, their design team understood our vision instantly. The new identity transformed how customers see us.', name: 'Priya Sharma', role: 'Marketing Head, Healthcare Brand' },
+    { quote: 'Their custom ERP streamlined our entire operation. Professional, responsive and genuinely invested in our success.', name: 'Amit Patel', role: 'Director, Chemical Industry' }
+  ];
+
+
   const projects = [
     {
       image: 'https://images.unsplash.com/photo-1672625908918-94fb7f5f5ff8',
