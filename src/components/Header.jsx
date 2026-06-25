@@ -1,9 +1,10 @@
 
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, ChevronDown, ChevronRight } from 'lucide-react';
+import { Menu, X, ChevronDown, ChevronRight, Sun, Moon } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import uniiticLogo from '@/assets/uniitic-logo.svg';
+import { useTheme } from '@/hooks/useTheme';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
