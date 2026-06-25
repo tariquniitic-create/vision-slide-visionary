@@ -199,7 +199,7 @@ const HomePage = () => {
             >
               <a
                 href="#services"
-                className="inline-flex items-center space-x-2 px-8 py-4 bg-accent text-accent-foreground rounded-xl font-bold text-lg hover:bg-accent/90 hover:-translate-y-1 hover:shadow-[0_8px_25px_rgba(149,252,137,0.3)] transition-all duration-300 active:scale-[0.98] group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+                className="inline-flex items-center space-x-2 px-8 py-4 bg-accent text-accent-foreground rounded-xl font-bold text-lg hover:bg-accent/90 hover:-translate-y-1 hover:shadow-[0_8px_25px_rgba(255,255,255,0.3)] transition-all duration-300 active:scale-[0.98] group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
               >
                 <span>Explore our work</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />

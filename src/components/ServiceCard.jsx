@@ -15,7 +15,7 @@ const ServiceCard = ({ icon: Icon, title, description, index, variant = 'default
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
       tabIndex={0}
-      className={`p-8 rounded-2xl transition-all duration-300 group hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(149,252,137,0.1)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent cursor-pointer ${variants[variant]}`}
+      className={`p-8 rounded-2xl transition-all duration-300 group hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(255,255,255,0.1)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent cursor-pointer ${variants[variant]}`}
     >
       <div className="w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center mb-6 group-hover:bg-accent group-hover:scale-110 transition-all duration-300">
         <Icon className="w-7 h-7 text-accent group-hover:text-accent-foreground transition-colors duration-300" />
