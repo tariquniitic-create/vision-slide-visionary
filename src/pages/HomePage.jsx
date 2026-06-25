@@ -5,7 +5,8 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
   Code2, Globe, Smartphone, Palette, Printer, Boxes, Megaphone,
-  ArrowRight, ArrowUpRight, Sparkles, Rocket, ShieldCheck, Clock, Zap
+  ArrowRight, ArrowUpRight, Sparkles, Rocket, ShieldCheck, Clock, Zap,
+  Search, Lightbulb, Wrench, MonitorPlay, Quote, Star
 } from 'lucide-react';
 import ProjectCard from '@/components/ProjectCard.jsx';
 import ClientLogos from '@/components/ClientLogos.jsx';
@@ -85,6 +86,20 @@ const HomePage = () => {
     { icon: Zap, title: 'Modern tech stack', description: 'We build with the latest tools to keep your product future-proof.' },
     { icon: Clock, title: 'Dedicated support', description: 'A partner that stays with you long after launch.' }
   ];
+
+  const process = [
+    { icon: Search, step: '01', title: 'Research', description: 'We dive deep into your business, audience and competitors to build a clear, data-backed strategy.' },
+    { icon: Lightbulb, step: '02', title: 'Concept', description: 'We shape ideas into wireframes, designs and a roadmap aligned with your goals.' },
+    { icon: Wrench, step: '03', title: 'Development', description: 'Our engineers and designers bring the concept to life with clean, scalable execution.' },
+    { icon: MonitorPlay, step: '04', title: 'Launch & Support', description: 'We ship, measure and keep improving — staying with you long after go-live.' }
+  ];
+
+  const testimonials = [
+    { quote: 'Uniitic rebuilt our website and ran our SEO — organic leads doubled within four months. A truly reliable digital partner.', name: 'Rahul Mehta', role: 'Founder, Plastics Manufacturer' },
+    { quote: 'From branding to packaging, their design team understood our vision instantly. The new identity transformed how customers see us.', name: 'Priya Sharma', role: 'Marketing Head, Healthcare Brand' },
+    { quote: 'Their custom ERP streamlined our entire operation. Professional, responsive and genuinely invested in our success.', name: 'Amit Patel', role: 'Director, Chemical Industry' }
+  ];
+
 
   const projects = [
     {
@@ -403,7 +418,45 @@ const HomePage = () => {
           </div>
         </section>
 
-        {/* ============== SELECTED WORK ============== */}
+        {/* ============== PROCESS ============== */}
+        <section className="py-24 bg-background relative">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <motion.div {...fadeUp} className="text-center mb-16">
+              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">How we work</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
+                A smooth workflow, every project
+              </h2>
+              <p className="text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">
+                A systematic, transparent process that turns your idea into measurable results.
+              </p>
+            </motion.div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {process.map((p, index) => {
+                const Icon = p.icon;
+                return (
+                  <motion.div
+                    key={p.step}
+                    initial={{ opacity: 0, y: 24 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, margin: '-60px' }}
+                    transition={{ duration: 0.5, delay: index * 0.08 }}
+                    className="relative p-8 rounded-2xl bg-card border border-white/5 hover:border-accent/40 transition-colors duration-300"
+                  >
+                    <span className="absolute top-6 right-6 text-5xl font-extrabold text-white/5">{p.step}</span>
+                    <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-5">
+                      <Icon className="w-6 h-6 text-accent" />
+                    </div>
+                    <h3 className="text-lg font-semibold text-white mb-2">{p.title}</h3>
+                    <p className="text-white/55 leading-relaxed text-sm">{p.description}</p>
+                  </motion.div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+
         <section id="work" className="py-24 bg-background relative">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <motion.div {...fadeUp} className="mb-16">
@@ -432,7 +485,44 @@ const HomePage = () => {
           </div>
         </section>
 
-        {/* ============== CONTACT CTA ============== */}
+        {/* ============== TESTIMONIALS ============== */}
+        <section className="py-24 bg-[#0a0a0a] border-y border-white/5 relative">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <motion.div {...fadeUp} className="text-center mb-16">
+              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">Testimonials</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
+                What our clients say
+              </h2>
+            </motion.div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {testimonials.map((t, index) => (
+                <motion.div
+                  key={t.name}
+                  initial={{ opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: '-60px' }}
+                  transition={{ duration: 0.5, delay: index * 0.08 }}
+                  className="flex flex-col p-8 rounded-2xl bg-card border border-white/5"
+                >
+                  <Quote className="w-9 h-9 text-accent/40 mb-4" />
+                  <p className="text-white/75 leading-relaxed mb-6 flex-1">"{t.quote}"</p>
+                  <div className="flex items-center gap-1 mb-4">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-4 h-4 text-accent fill-accent" />
+                    ))}
+                  </div>
+                  <div>
+                    <div className="text-white font-semibold">{t.name}</div>
+                    <div className="text-white/50 text-sm">{t.role}</div>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+
         <section id="contact" className="py-24 bg-background border-t border-white/5 relative overflow-hidden">
           <div
             aria-hidden

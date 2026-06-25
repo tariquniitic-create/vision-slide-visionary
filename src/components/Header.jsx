@@ -121,8 +121,8 @@ const Header = () => {
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'Portfolio', path: '/#work' },
-    { name: 'About', path: '/#about' },
-    { name: 'Contact', path: '/#contact' }
+    { name: 'About', path: '/about' },
+    { name: 'Contact', path: '/contact' }
   ];
 
   const handleNavClick = (e, path) => {
@@ -272,7 +272,7 @@ const Header = () => {
             >
               {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
             </button>
-            <Link to="/#contact" onClick={e => handleNavClick(e, '/#contact')} className="px-6 py-2.5 bg-accent text-accent-foreground rounded-lg font-semibold text-sm hover:bg-accent/90 hover:-translate-y-0.5 hover:shadow-[0_4px_14px_rgba(255,255,255,0.3)] transition-all duration-200 active:scale-[0.98]">
+            <Link to="/contact" className="px-6 py-2.5 bg-accent text-accent-foreground rounded-lg font-semibold text-sm hover:bg-accent/90 hover:-translate-y-0.5 hover:shadow-[0_4px_14px_rgba(255,255,255,0.3)] transition-all duration-200 active:scale-[0.98]">
               Get Quotation
             </Link>
           </div>
@@ -399,7 +399,7 @@ const Header = () => {
                 </Link>
               ))}
               
-              <Link to="/#contact" onClick={e => handleNavClick(e, '/#contact')} className="block w-full px-6 py-3 bg-accent text-accent-foreground rounded-lg font-semibold text-sm text-center hover:bg-accent/90 transition-colors mt-6">
+              <Link to="/contact" onClick={() => setIsMobileMenuOpen(false)} className="block w-full px-6 py-3 bg-accent text-accent-foreground rounded-lg font-semibold text-sm text-center hover:bg-accent/90 transition-colors mt-6">
                 Get Quotation
               </Link>
             </div>
