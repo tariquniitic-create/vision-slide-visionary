@@ -366,8 +366,6 @@ const HomePage = () => {
           </div>
         </section>
 
-          </div>
-        </section>
 
         <ProjectModal isOpen={isModalOpen} onClose={handleCloseModal} project={selectedProject} />
       </main>
