@@ -12,19 +12,19 @@
     --card-foreground: 255 255 255;
     --popover: 15 15 15;
     --popover-foreground: 255 255 255;
-    --primary: 114 96% 76%;
-    --primary-foreground: 0 0 0;
-    --secondary: 26 26 26;
+    --primary: 198 75% 52%;
+    --primary-foreground: 255 255 255;
+    --secondary: 210 2% 35%;
     --secondary-foreground: 255 255 255;
     --muted: 26 26 26;
     --muted-foreground: 163 163 163;
-    --accent: 114 96% 76%;
-    --accent-foreground: 0 0 0;
+    --accent: 198 75% 52%;
+    --accent-foreground: 255 255 255;
     --destructive: 239 68 68;
     --destructive-foreground: 255 255 255;
     --border: 42 42 42;
     --input: 42 42 42;
-    --ring: 114 96% 76%;
+    --ring: 198 75% 52%;
     --radius: 8px;
   }
 
@@ -35,19 +35,19 @@
     --card-foreground: 255 255 255;
     --popover: 15 15 15;
     --popover-foreground: 255 255 255;
-    --primary: 114 96% 76%;
-    --primary-foreground: 0 0 0;
-    --secondary: 26 26 26;
+    --primary: 198 75% 52%;
+    --primary-foreground: 255 255 255;
+    --secondary: 210 2% 35%;
     --secondary-foreground: 255 255 255;
     --muted: 26 26 26;
     --muted-foreground: 163 163 163;
-    --accent: 114 96% 76%;
-    --accent-foreground: 0 0 0;
+    --accent: 198 75% 52%;
+    --accent-foreground: 255 255 255;
     --destructive: 239 68 68;
     --destructive-foreground: 255 255 255;
     --border: 42 42 42;
     --input: 42 42 42;
-    --ring: 114 96% 76%;
+    --ring: 198 75% 52%;
   }
 
   * {
