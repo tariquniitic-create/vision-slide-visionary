@@ -5,6 +5,7 @@ import ScrollToTop from './components/ScrollToTop.jsx';
 import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
 import WhatsAppChat from '@/components/WhatsAppChat.jsx';
+import SiteBottom from '@/components/SiteBottom.jsx';
 import HomePage from '@/pages/HomePage.jsx';
 import DigitalMarketingPage from '@/pages/services/DigitalMarketingPage.jsx';
 import WebsiteDevelopmentPage from '@/pages/services/WebsiteDevelopmentPage.jsx';
@@ -78,6 +79,7 @@ function App() {
         <Route path="/services/software-development/saas-development" element={<SaasDevelopmentPage />} />
       </Routes>
       <Footer />
+      <SiteBottom />
       <WhatsAppChat />
     </Router>
   );
