@@ -38,6 +38,13 @@ import SoftwareProductDevelopmentPage from '@/pages/services/software-developmen
 import CustomSoftwareDevelopmentPage from '@/pages/services/software-development/CustomSoftwareDevelopmentPage.jsx';
 import SaasDevelopmentPage from '@/pages/services/software-development/SaasDevelopmentPage.jsx';
 
+// App Development Sub-services
+import AndroidAppDevelopmentPage from '@/pages/services/app-development/AndroidAppDevelopmentPage.jsx';
+import IphoneApplicationDevelopmentPage from '@/pages/services/app-development/IphoneApplicationDevelopmentPage.jsx';
+import ReactNativeAppDevelopmentPage from '@/pages/services/app-development/ReactNativeAppDevelopmentPage.jsx';
+import FlutterAppDevelopmentPage from '@/pages/services/app-development/FlutterAppDevelopmentPage.jsx';
+import CrossPlatformAppPage from '@/pages/services/app-development/CrossPlatformAppPage.jsx';
+
 function App() {
   return (
     <Router>
@@ -77,6 +84,13 @@ function App() {
         <Route path="/services/software-development/software-product-development" element={<SoftwareProductDevelopmentPage />} />
         <Route path="/services/software-development/custom-software-development" element={<CustomSoftwareDevelopmentPage />} />
         <Route path="/services/software-development/saas-development" element={<SaasDevelopmentPage />} />
+
+        {/* App Development Sub-services */}
+        <Route path="/services/app-development/android-app-development" element={<AndroidAppDevelopmentPage />} />
+        <Route path="/services/app-development/iphone-application-development" element={<IphoneApplicationDevelopmentPage />} />
+        <Route path="/services/app-development/react-native-app-development" element={<ReactNativeAppDevelopmentPage />} />
+        <Route path="/services/app-development/flutter-app-development" element={<FlutterAppDevelopmentPage />} />
+        <Route path="/services/app-development/cross-platform-app" element={<CrossPlatformAppPage />} />
       </Routes>
       <Footer />
       

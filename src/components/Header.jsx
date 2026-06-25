@@ -63,7 +63,17 @@ const Header = () => {
         { name: 'SaaS Development', path: '/services/software-development/saas-development' }
       ]
     },
-    { name: 'App Development', path: '/services/app-development' },
+    { 
+      name: 'App Development', 
+      path: '/services/app-development',
+      subServices: [
+        { name: 'Android App Development', path: '/services/app-development/android-app-development' },
+        { name: 'iPhone Application Development', path: '/services/app-development/iphone-application-development' },
+        { name: 'React Native App Development', path: '/services/app-development/react-native-app-development' },
+        { name: 'Flutter App Development', path: '/services/app-development/flutter-app-development' },
+        { name: 'Cross Platform App', path: '/services/app-development/cross-platform-app' }
+      ]
+    },
     { name: 'Branding', path: '/services/branding' },
     { name: 'Printing', path: '/services/printing' },
     { name: 'Exhibition Stall', path: '/services/exhibition-stall' },
