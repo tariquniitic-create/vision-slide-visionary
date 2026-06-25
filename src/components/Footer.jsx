@@ -120,12 +120,6 @@ const Footer = () => {
             </ul>
           </div>
         </div>
-
-        <div className="border-t border-white/10 mt-12 pt-8 text-center">
-          <p className="text-white/40 text-sm">
-            © {new Date().getFullYear()} Uniitic Technolabs. All rights reserved.
-          </p>
-        </div>
       </div>
     </footer>
   );
