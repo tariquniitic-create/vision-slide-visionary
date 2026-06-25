@@ -66,6 +66,13 @@ import ExhibitionStallFabricationPage from '@/pages/services/exhibition-stall/Ex
 import ExhibitionPanelDesigningPage from '@/pages/services/exhibition-stall/ExhibitionPanelDesigningPage.jsx';
 import ExhibitionPanelPrintingPage from '@/pages/services/exhibition-stall/ExhibitionPanelPrintingPage.jsx';
 
+// Industry Solutions Sub-services
+import PlasticIndustryPage from '@/pages/services/industry/PlasticIndustryPage.jsx';
+import RotomouldingIndustryPage from '@/pages/services/industry/RotomouldingIndustryPage.jsx';
+import ChemicalIndustryPage from '@/pages/services/industry/ChemicalIndustryPage.jsx';
+import HealthCareIndustryPage from '@/pages/services/industry/HealthCareIndustryPage.jsx';
+import RealEstateIndustryPage from '@/pages/services/industry/RealEstateIndustryPage.jsx';
+
 function App() {
   return (
     <Router>
@@ -133,6 +140,13 @@ function App() {
         <Route path="/services/exhibition-stall/3d-exhibition-stall-fabrication" element={<ExhibitionStallFabricationPage />} />
         <Route path="/services/exhibition-stall/exhibition-panel-designing" element={<ExhibitionPanelDesigningPage />} />
         <Route path="/services/exhibition-stall/exhibition-panel-printing" element={<ExhibitionPanelPrintingPage />} />
+
+        {/* Industry Solutions Sub-services */}
+        <Route path="/services/industry/plastic-industry" element={<PlasticIndustryPage />} />
+        <Route path="/services/industry/rotomoulding-industry" element={<RotomouldingIndustryPage />} />
+        <Route path="/services/industry/chemical-industry" element={<ChemicalIndustryPage />} />
+        <Route path="/services/industry/health-care-industry" element={<HealthCareIndustryPage />} />
+        <Route path="/services/industry/real-estate-industry" element={<RealEstateIndustryPage />} />
       </Routes>
       <Footer />
       
