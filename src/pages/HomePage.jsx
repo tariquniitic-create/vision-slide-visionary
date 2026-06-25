@@ -237,7 +237,7 @@ const HomePage = () => {
             transition={{ duration: 0.8, delay: 0.6 }}
             className="absolute bottom-8 right-8 text-white/60 hover:text-accent hover:-translate-y-0.5 transition-all duration-300 z-10 font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent rounded-sm"
           >
-            hello@uniitic.com
+            info@uniitictechnolabs.com
           </motion.a>
         </section>
 
