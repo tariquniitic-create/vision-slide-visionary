@@ -74,7 +74,17 @@ const Header = () => {
         { name: 'Cross Platform App', path: '/services/app-development/cross-platform-app' }
       ]
     },
-    { name: 'Branding', path: '/services/branding' },
+    { 
+      name: 'Branding', 
+      path: '/services/branding',
+      subServices: [
+        { name: 'Logo Design', path: '/services/branding/logo-design' },
+        { name: 'Branding Kit', path: '/services/branding/branding-kit' },
+        { name: 'Brochure Design', path: '/services/branding/brochure-design' },
+        { name: 'Corporate Office Designing', path: '/services/branding/corporate-office-designing' },
+        { name: 'Packaging Designing', path: '/services/branding/packaging-designing' }
+      ]
+    },
     { name: 'Printing', path: '/services/printing' },
     { name: 'Exhibition Stall', path: '/services/exhibition-stall' },
     { name: 'Industry Solutions', path: '/services/industry' }

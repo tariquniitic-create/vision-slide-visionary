@@ -45,6 +45,13 @@ import ReactNativeAppDevelopmentPage from '@/pages/services/app-development/Reac
 import FlutterAppDevelopmentPage from '@/pages/services/app-development/FlutterAppDevelopmentPage.jsx';
 import CrossPlatformAppPage from '@/pages/services/app-development/CrossPlatformAppPage.jsx';
 
+// Branding Sub-services
+import LogoDesignPage from '@/pages/services/branding/LogoDesignPage.jsx';
+import BrandingKitPage from '@/pages/services/branding/BrandingKitPage.jsx';
+import BrochureDesignPage from '@/pages/services/branding/BrochureDesignPage.jsx';
+import CorporateOfficeDesigningPage from '@/pages/services/branding/CorporateOfficeDesigningPage.jsx';
+import PackagingDesigningPage from '@/pages/services/branding/PackagingDesigningPage.jsx';
+
 function App() {
   return (
     <Router>
