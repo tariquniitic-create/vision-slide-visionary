@@ -215,6 +215,42 @@ const Header = () => {
               </AnimatePresence>
             </div>
 
+            {/* Industry Dropdown - Desktop */}
+            <div 
+              className="relative group"
+              onMouseEnter={() => setIsIndustryOpen(true)}
+              onMouseLeave={() => setIsIndustryOpen(false)}
+            >
+              <button className="flex items-center space-x-1 text-sm font-medium text-white/70 hover:text-accent transition-colors py-2">
+                <span>Industry</span>
+                <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${isIndustryOpen ? 'rotate-180 text-accent' : ''}`} />
+              </button>
+              <AnimatePresence>
+                {isIndustryOpen && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 10 }}
+                    transition={{ duration: 0.2 }}
+                    className="absolute top-full left-0 w-64 pt-2"
+                  >
+                    <div className="glass-modal rounded-xl border border-white/10 shadow-xl overflow-hidden py-2">
+                      {industryLinks.map((item) => (
+                        <Link
+                          key={item.path}
+                          to={item.path}
+                          className="block px-4 py-2.5 text-sm text-white/70 hover:text-accent hover:bg-white/5 transition-colors"
+                        >
+                          {item.name}
+                        </Link>
+                      ))}
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
+
             {navLinks.filter(l => l.name !== 'Home').map(link => (
               <Link 
                 key={link.name} 
