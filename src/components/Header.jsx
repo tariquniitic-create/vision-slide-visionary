@@ -11,6 +11,7 @@ const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);
   const [activeSubmenu, setActiveSubmenu] = useState(null);
+  const [isIndustryOpen, setIsIndustryOpen] = useState(false);
   const location = useLocation();
   const { theme, toggleTheme } = useTheme();
 
