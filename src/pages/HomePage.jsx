@@ -485,7 +485,44 @@ const HomePage = () => {
           </div>
         </section>
 
-        {/* ============== CONTACT CTA ============== */}
+        {/* ============== TESTIMONIALS ============== */}
+        <section className="py-24 bg-[#0a0a0a] border-y border-white/5 relative">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <motion.div {...fadeUp} className="text-center mb-16">
+              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">Testimonials</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
+                What our clients say
+              </h2>
+            </motion.div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {testimonials.map((t, index) => (
+                <motion.div
+                  key={t.name}
+                  initial={{ opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: '-60px' }}
+                  transition={{ duration: 0.5, delay: index * 0.08 }}
+                  className="flex flex-col p-8 rounded-2xl bg-card border border-white/5"
+                >
+                  <Quote className="w-9 h-9 text-accent/40 mb-4" />
+                  <p className="text-white/75 leading-relaxed mb-6 flex-1">"{t.quote}"</p>
+                  <div className="flex items-center gap-1 mb-4">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-4 h-4 text-accent fill-accent" />
+                    ))}
+                  </div>
+                  <div>
+                    <div className="text-white font-semibold">{t.name}</div>
+                    <div className="text-white/50 text-sm">{t.role}</div>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+
         <section id="contact" className="py-24 bg-background border-t border-white/5 relative overflow-hidden">
           <div
             aria-hidden
