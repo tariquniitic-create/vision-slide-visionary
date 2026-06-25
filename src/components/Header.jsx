@@ -151,7 +151,7 @@ const Header = () => {
           </Link>
 
           <div className="hidden md:flex items-center space-x-8">
-            <Link to="/" className="text-[14.7px] font-medium text-white/70 hover:text-accent transition-colors">Home</Link>
+            <Link to="/" className="text-[16px] font-medium text-white/70 hover:text-accent transition-colors">Home</Link>
             
             {/* Services Dropdown - Desktop */}
             <div 
@@ -162,7 +162,7 @@ const Header = () => {
                 setActiveSubmenu(null);
               }}
             >
-              <button className="flex items-center space-x-1 text-[14.7px] font-medium text-white/70 hover:text-accent transition-colors py-2">
+              <button className="flex items-center space-x-1 text-[16px] font-medium text-white/70 hover:text-accent transition-colors py-2">
                 <span>Services</span>
                 <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${isServicesOpen ? 'rotate-180 text-accent' : ''}`} />
               </button>
@@ -221,7 +221,7 @@ const Header = () => {
               onMouseEnter={() => setIsIndustryOpen(true)}
               onMouseLeave={() => setIsIndustryOpen(false)}
             >
-              <button className="flex items-center space-x-1 text-[14.7px] font-medium text-white/70 hover:text-accent transition-colors py-2">
+              <button className="flex items-center space-x-1 text-[16px] font-medium text-white/70 hover:text-accent transition-colors py-2">
                 <span>Industry</span>
                 <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${isIndustryOpen ? 'rotate-180 text-accent' : ''}`} />
               </button>
@@ -256,7 +256,7 @@ const Header = () => {
                 key={link.name} 
                 to={link.path} 
                 onClick={e => handleNavClick(e, link.path)} 
-                className="text-[14.7px] font-medium text-white/70 hover:text-accent transition-colors relative group"
+                className="text-[16px] font-medium text-white/70 hover:text-accent transition-colors relative group"
               >
                 {link.name}
               </Link>
