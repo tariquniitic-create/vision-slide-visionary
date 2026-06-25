@@ -98,6 +98,13 @@ function App() {
         <Route path="/services/app-development/react-native-app-development" element={<ReactNativeAppDevelopmentPage />} />
         <Route path="/services/app-development/flutter-app-development" element={<FlutterAppDevelopmentPage />} />
         <Route path="/services/app-development/cross-platform-app" element={<CrossPlatformAppPage />} />
+
+        {/* Branding Sub-services */}
+        <Route path="/services/branding/logo-design" element={<LogoDesignPage />} />
+        <Route path="/services/branding/branding-kit" element={<BrandingKitPage />} />
+        <Route path="/services/branding/brochure-design" element={<BrochureDesignPage />} />
+        <Route path="/services/branding/corporate-office-designing" element={<CorporateOfficeDesigningPage />} />
+        <Route path="/services/branding/packaging-designing" element={<PackagingDesigningPage />} />
       </Routes>
       <Footer />
       
