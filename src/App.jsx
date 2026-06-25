@@ -45,6 +45,13 @@ import ReactNativeAppDevelopmentPage from '@/pages/services/app-development/Reac
 import FlutterAppDevelopmentPage from '@/pages/services/app-development/FlutterAppDevelopmentPage.jsx';
 import CrossPlatformAppPage from '@/pages/services/app-development/CrossPlatformAppPage.jsx';
 
+// Branding Sub-services
+import LogoDesignPage from '@/pages/services/branding/LogoDesignPage.jsx';
+import BrandingKitPage from '@/pages/services/branding/BrandingKitPage.jsx';
+import BrochureDesignPage from '@/pages/services/branding/BrochureDesignPage.jsx';
+import CorporateOfficeDesigningPage from '@/pages/services/branding/CorporateOfficeDesigningPage.jsx';
+import PackagingDesigningPage from '@/pages/services/branding/PackagingDesigningPage.jsx';
+
 function App() {
   return (
     <Router>
@@ -91,6 +98,13 @@ function App() {
         <Route path="/services/app-development/react-native-app-development" element={<ReactNativeAppDevelopmentPage />} />
         <Route path="/services/app-development/flutter-app-development" element={<FlutterAppDevelopmentPage />} />
         <Route path="/services/app-development/cross-platform-app" element={<CrossPlatformAppPage />} />
+
+        {/* Branding Sub-services */}
+        <Route path="/services/branding/logo-design" element={<LogoDesignPage />} />
+        <Route path="/services/branding/branding-kit" element={<BrandingKitPage />} />
+        <Route path="/services/branding/brochure-design" element={<BrochureDesignPage />} />
+        <Route path="/services/branding/corporate-office-designing" element={<CorporateOfficeDesigningPage />} />
+        <Route path="/services/branding/packaging-designing" element={<PackagingDesigningPage />} />
       </Routes>
       <Footer />
       
