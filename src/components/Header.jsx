@@ -11,6 +11,7 @@ const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);
   const [activeSubmenu, setActiveSubmenu] = useState(null);
+  const [isIndustryOpen, setIsIndustryOpen] = useState(false);
   const location = useLocation();
   const { theme, toggleTheme } = useTheme();
 
@@ -106,18 +107,15 @@ const Header = () => {
         { name: 'Exhibition Panel Designing', path: '/services/exhibition-stall/exhibition-panel-designing' },
         { name: 'Exhibition Panel Printing', path: '/services/exhibition-stall/exhibition-panel-printing' }
       ]
-    },
-    { 
-      name: 'Industry Solutions', 
-      path: '/services/industry',
-      subServices: [
-        { name: 'Plastic Industry', path: '/services/industry/plastic-industry' },
-        { name: 'Rotomoulding Industry', path: '/services/industry/rotomoulding-industry' },
-        { name: 'Chemical Industry', path: '/services/industry/chemical-industry' },
-        { name: 'Health Care Industry', path: '/services/industry/health-care-industry' },
-        { name: 'Real Estate Industry', path: '/services/industry/real-estate-industry' }
-      ]
     }
+  ];
+
+  const industryLinks = [
+    { name: 'Plastic Industry', path: '/services/industry/plastic-industry' },
+    { name: 'Rotomoulding Industry', path: '/services/industry/rotomoulding-industry' },
+    { name: 'Chemical Industry', path: '/services/industry/chemical-industry' },
+    { name: 'Health Care Industry', path: '/services/industry/health-care-industry' },
+    { name: 'Real Estate Industry', path: '/services/industry/real-estate-industry' }
   ];
 
   const navLinks = [
@@ -216,6 +214,42 @@ const Header = () => {
                 )}
               </AnimatePresence>
             </div>
+
+            {/* Industry Dropdown - Desktop */}
+            <div 
+              className="relative group"
+              onMouseEnter={() => setIsIndustryOpen(true)}
+              onMouseLeave={() => setIsIndustryOpen(false)}
+            >
+              <button className="flex items-center space-x-1 text-sm font-medium text-white/70 hover:text-accent transition-colors py-2">
+                <span>Industry</span>
+                <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${isIndustryOpen ? 'rotate-180 text-accent' : ''}`} />
+              </button>
+              <AnimatePresence>
+                {isIndustryOpen && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 10 }}
+                    transition={{ duration: 0.2 }}
+                    className="absolute top-full left-0 w-64 pt-2"
+                  >
+                    <div className="glass-modal rounded-xl border border-white/10 shadow-xl overflow-hidden py-2">
+                      {industryLinks.map((item) => (
+                        <Link
+                          key={item.path}
+                          to={item.path}
+                          className="block px-4 py-2.5 text-sm text-white/70 hover:text-accent hover:bg-white/5 transition-colors"
+                        >
+                          {item.name}
+                        </Link>
+                      ))}
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
 
             {navLinks.filter(l => l.name !== 'Home').map(link => (
               <Link 
@@ -325,6 +359,39 @@ const Header = () => {
                   )}
                 </AnimatePresence>
               </div>
+
+              {/* Mobile Industry */}
+              <div className="space-y-2">
+                <button 
+                  onClick={() => setIsIndustryOpen(!isIndustryOpen)}
+                  className="flex items-center justify-between w-full text-base font-medium text-white/70 hover:text-accent transition-colors"
+                >
+                  <span>Industry</span>
+                  <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${isIndustryOpen ? 'rotate-180' : ''}`} />
+                </button>
+                <AnimatePresence>
+                  {isIndustryOpen && (
+                    <motion.div
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: 'auto', opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      className="overflow-hidden pl-4 space-y-1 pt-2 border-l border-white/10 ml-2"
+                    >
+                      {industryLinks.map(item => (
+                        <Link
+                          key={item.path}
+                          to={item.path}
+                          className="block text-sm text-white/70 hover:text-accent py-2"
+                        >
+                          {item.name}
+                        </Link>
+                      ))}
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+
+
 
               {navLinks.filter(l => l.name !== 'Home').map(link => (
                 <Link key={link.name} to={link.path} onClick={e => handleNavClick(e, link.path)} className="block text-base font-medium text-white/70 hover:text-accent transition-colors">
