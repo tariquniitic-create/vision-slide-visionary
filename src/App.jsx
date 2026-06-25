@@ -1,0 +1,82 @@
+
+import React from 'react';
+import { Route, Routes, BrowserRouter as Router } from 'react-router-dom';
+import ScrollToTop from './components/ScrollToTop.jsx';
+import Header from '@/components/Header.jsx';
+import HomePage from '@/pages/HomePage.jsx';
+import DigitalMarketingPage from '@/pages/services/DigitalMarketingPage.jsx';
+import WebsiteDevelopmentPage from '@/pages/services/WebsiteDevelopmentPage.jsx';
+import SoftwareDevelopmentPage from '@/pages/services/SoftwareDevelopmentPage.jsx';
+import AppDevelopmentPage from '@/pages/services/AppDevelopmentPage.jsx';
+import BrandingPage from '@/pages/services/BrandingPage.jsx';
+import PrintingPage from '@/pages/services/PrintingPage.jsx';
+import ExhibitionStallPage from '@/pages/services/ExhibitionStallPage.jsx';
+import IndustryPage from '@/pages/services/IndustryPage.jsx';
+
+// Digital Marketing Sub-services
+import SeoServicePage from '@/pages/services/digital-marketing/SeoServicePage.jsx';
+import LocalSeoServicePage from '@/pages/services/digital-marketing/LocalSeoServicePage.jsx';
+import GoogleAdsPage from '@/pages/services/digital-marketing/GoogleAdsPage.jsx';
+import SocialMediaManagementPage from '@/pages/services/digital-marketing/SocialMediaManagementPage.jsx';
+import MetaAdsPage from '@/pages/services/digital-marketing/MetaAdsPage.jsx';
+
+// Website Development Sub-services
+import StaticWebsiteDevelopmentPage from '@/pages/services/website-development/StaticWebsiteDevelopmentPage.jsx';
+import DynamicWebsiteDevelopmentPage from '@/pages/services/website-development/DynamicWebsiteDevelopmentPage.jsx';
+import ResponsiveWebsiteDevelopmentPage from '@/pages/services/website-development/ResponsiveWebsiteDevelopmentPage.jsx';
+import CustomWebsiteDevelopmentPage from '@/pages/services/website-development/CustomWebsiteDevelopmentPage.jsx';
+import EcommerceWebsiteDevelopmentPage from '@/pages/services/website-development/EcommerceWebsiteDevelopmentPage.jsx';
+import WordPressWebsiteDevelopmentPage from '@/pages/services/website-development/WordPressWebsiteDevelopmentPage.jsx';
+import ShopifyDevelopmentPage from '@/pages/services/website-development/ShopifyDevelopmentPage.jsx';
+
+// Software Development Sub-services
+import ErpSoftwareDevelopmentPage from '@/pages/services/software-development/ErpSoftwareDevelopmentPage.jsx';
+import SoftwareProductDevelopmentPage from '@/pages/services/software-development/SoftwareProductDevelopmentPage.jsx';
+import CustomSoftwareDevelopmentPage from '@/pages/services/software-development/CustomSoftwareDevelopmentPage.jsx';
+import SaasDevelopmentPage from '@/pages/services/software-development/SaasDevelopmentPage.jsx';
+
+function App() {
+  return (
+    <Router>
+      <ScrollToTop />
+      <Header />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        
+        {/* Main Services */}
+        <Route path="/services/digital-marketing" element={<DigitalMarketingPage />} />
+        <Route path="/services/website-development" element={<WebsiteDevelopmentPage />} />
+        <Route path="/services/software-development" element={<SoftwareDevelopmentPage />} />
+        <Route path="/services/app-development" element={<AppDevelopmentPage />} />
+        <Route path="/services/branding" element={<BrandingPage />} />
+        <Route path="/services/printing" element={<PrintingPage />} />
+        <Route path="/services/exhibition-stall" element={<ExhibitionStallPage />} />
+        <Route path="/services/industry" element={<IndustryPage />} />
+
+        {/* Digital Marketing Sub-services */}
+        <Route path="/services/digital-marketing/seo-service" element={<SeoServicePage />} />
+        <Route path="/services/digital-marketing/local-seo-service" element={<LocalSeoServicePage />} />
+        <Route path="/services/digital-marketing/google-ads" element={<GoogleAdsPage />} />
+        <Route path="/services/digital-marketing/social-media-management" element={<SocialMediaManagementPage />} />
+        <Route path="/services/digital-marketing/meta-ads" element={<MetaAdsPage />} />
+
+        {/* Website Development Sub-services */}
+        <Route path="/services/website-development/static-website-development" element={<StaticWebsiteDevelopmentPage />} />
+        <Route path="/services/website-development/dynamic-website-development" element={<DynamicWebsiteDevelopmentPage />} />
+        <Route path="/services/website-development/responsive-website-development" element={<ResponsiveWebsiteDevelopmentPage />} />
+        <Route path="/services/website-development/custom-website-development" element={<CustomWebsiteDevelopmentPage />} />
+        <Route path="/services/website-development/ecommerce-website-development" element={<EcommerceWebsiteDevelopmentPage />} />
+        <Route path="/services/website-development/wordpress-website-development" element={<WordPressWebsiteDevelopmentPage />} />
+        <Route path="/services/website-development/shopify-development" element={<ShopifyDevelopmentPage />} />
+
+        {/* Software Development Sub-services */}
+        <Route path="/services/software-development/erp-software-development" element={<ErpSoftwareDevelopmentPage />} />
+        <Route path="/services/software-development/software-product-development" element={<SoftwareProductDevelopmentPage />} />
+        <Route path="/services/software-development/custom-software-development" element={<CustomSoftwareDevelopmentPage />} />
+        <Route path="/services/software-development/saas-development" element={<SaasDevelopmentPage />} />
+      </Routes>
+    </Router>
+  );
+}
+
+export default App;
