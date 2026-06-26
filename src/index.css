@@ -86,6 +86,10 @@
     background-color: hsl(var(--accent));
     color: hsl(var(--accent-foreground));
   }
+
+  h1 {
+    text-transform: uppercase;
+  }
 }
 
 @layer utilities {
