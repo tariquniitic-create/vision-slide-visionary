@@ -2,6 +2,7 @@
 import React, { Suspense, lazy } from 'react';
 import { Route, Routes, BrowserRouter as Router } from 'react-router-dom';
 import ScrollToTop from './components/ScrollToTop.jsx';
+import Hreflang from '@/components/Hreflang.jsx';
 import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
 import WhatsAppChat from '@/components/WhatsAppChat.jsx';
@@ -84,6 +85,7 @@ function App() {
   return (
     <Router>
       <ScrollToTop />
+      <Hreflang />
       <Header />
       <Suspense fallback={<div className="min-h-screen bg-background" aria-busy="true" />}>
         <Routes>
