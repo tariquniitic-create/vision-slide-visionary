@@ -23,6 +23,8 @@ const SaasDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="SaaS Development"
+      metaTitle="SaaS Development Services | Custom SaaS Development Company"
+      metaDescription="Build secure products with a custom SaaS application development company. We offer cloud-based SaaS software development and enterprise-grade solutions."
       description="Build scalable, secure Software-as-a-Service platforms. We develop cloud-based solutions designed for high availability and recurring revenue generation."
       heroImage="https://images.unsplash.com/photo-1451187580459-43490279c0fa"
       features={features}

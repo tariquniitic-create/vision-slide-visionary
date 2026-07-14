@@ -23,6 +23,8 @@ const BrandingPage = () => {
   return (
     <ServicePageTemplate
       title="Branding"
+      metaTitle="Branding Services | Brand Identity & Strategy Experts"
+      metaDescription="Build a memorable brand with professional branding services. We offer brand strategy, brand identity design, and complete branding solutions for businesses."
       description="Forge a powerful, memorable identity that resonates deeply with your target audience and sets you apart from the competition."
       heroImage="https://images.unsplash.com/photo-1495224814653-94f36c0a31ea"
       features={features}

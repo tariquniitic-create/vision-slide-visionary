@@ -23,6 +23,8 @@ const VisitingCardPage = () => {
   return (
     <ServicePageTemplate
       title="Visiting Card"
+      metaTitle="Visiting Card Printing Services | Custom Business Cards"
+      metaDescription="Get premium visiting card printing services with custom business card design and printing. Create professional cards that leave a lasting impression."
       description="Design and print professional visiting cards with premium finishes that make a lasting impression."
       heroImage="https://images.unsplash.com/photo-1589330694653-ded6df03f754"
       features={features}

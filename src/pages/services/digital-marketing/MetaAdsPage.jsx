@@ -23,6 +23,8 @@ const MetaAdsPage = () => {
   return (
     <ServicePageTemplate
       title="Meta Ads Management"
+      metaTitle="Meta Ads Agency | Certified Facebook Ads Agency"
+      metaDescription="Partner with an ROI-Focused Meta Advertising Agency. We deliver expert Facebook & Instagram Ads Management services to scale your leads, sales, and revenue."
       description="Harness the unparalleled targeting capabilities of Facebook and Instagram to scale your business with high-converting paid social campaigns."
       heroImage="https://images.unsplash.com/photo-1563986768609-322da13575f3"
       features={features}

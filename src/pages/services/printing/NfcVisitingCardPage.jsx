@@ -23,6 +23,8 @@ const NfcVisitingCardPage = () => {
   return (
     <ServicePageTemplate
       title="NFC Visiting Card"
+      metaTitle="NFC Visiting Cards | Smart Digital Business Card Printing"
+      metaDescription="Upgrade networking with custom NFC visiting cards. We offer smart NFC business card design, printing, and contactless digital business card solutions."
       description="Modern, tap-to-share NFC visiting cards that instantly connect people to your digital profile — no app required."
       heroImage="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1"
       features={features}

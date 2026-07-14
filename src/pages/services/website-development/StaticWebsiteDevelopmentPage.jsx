@@ -23,6 +23,8 @@ const StaticWebsiteDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="Static Website Development"
+      metaTitle="Custom Static Website Development Services | Hire Experts"
+      metaDescription="Looking for an affordable static website design company? We deliver professional, secure, and fast static business website development to grow your brand."
       description="Deliver your message with speed and security. Ideal for portfolios, corporate brochures, and landing pages that require fast performance and minimal maintenance."
       heroImage="https://images.unsplash.com/photo-1517694712202-14dd9538aa97"
       features={features}

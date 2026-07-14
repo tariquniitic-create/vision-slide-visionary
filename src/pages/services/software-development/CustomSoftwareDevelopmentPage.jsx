@@ -23,6 +23,8 @@ const CustomSoftwareDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="Custom Software Development"
+      metaTitle="Custom Software Development Services | Tailored Solutions"
+      metaDescription="As a leading custom software development company, we build scalable custom software development solutions and custom business software development to help you grow."
       description="Solve complex business challenges with software built exclusively for you. We engineer tailored solutions that off-the-shelf products simply cannot match."
       heroImage="https://images.unsplash.com/photo-1555066931-4365d14bab8c"
       features={features}

@@ -12,6 +12,8 @@ const ServicePageTemplate = ({
   features, 
   benefits, 
   slug,
+  metaTitle,
+  metaDescription,
   breadcrumbs = [],
   backLink = "/#services",
   backText = "Back to all services",
@@ -20,8 +22,8 @@ const ServicePageTemplate = ({
   return (
     <>
       <Helmet>
-        <title>{`${title} | Uniitic Technolabs`}</title>
-        <meta name="description" content={description} />
+        <title>{metaTitle || `${title} | Uniitic Technolabs`}</title>
+        <meta name="description" content={metaDescription || description} />
       </Helmet>
 
       <main className="bg-background min-h-screen pt-[88px]">

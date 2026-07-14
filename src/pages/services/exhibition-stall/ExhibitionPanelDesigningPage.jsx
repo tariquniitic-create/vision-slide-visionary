@@ -23,6 +23,8 @@ const ExhibitionPanelDesigningPage = () => {
   return (
     <ServicePageTemplate
       title="Exhibition Panel Designing"
+      metaTitle="Exhibition Panel Design Services | Trade Show Panel Layout"
+      metaDescription="As a top exhibition panel design company, we offer premium exhibition panel designing. Get custom exhibition panel design solutions to stand out at events."
       description="Design engaging, on-brand exhibition panels with compelling visuals that inform and attract visitors at your stall."
       heroImage="https://images.unsplash.com/photo-1540575467063-178a50c2df87"
       features={features}

@@ -23,6 +23,8 @@ const PackagingDesigningPage = () => {
   return (
     <ServicePageTemplate
       title="Packaging Designing"
+      metaTitle="Packaging Design Services | Custom Product Packaging"
+      metaDescription="Enhance your brand with custom packaging design services. We create creative product packaging that attracts customers and strengthens brand identity."
       description="Create eye-catching, on-brand product packaging that stands out on the shelf and delights your customers."
       heroImage="https://images.unsplash.com/photo-1607344645866-009c320b63e0"
       features={features}

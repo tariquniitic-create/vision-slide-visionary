@@ -23,6 +23,8 @@ const CrossPlatformAppPage = () => {
   return (
     <ServicePageTemplate
       title="Cross Platform App Development"
+      metaTitle="Cross Platform App Development Services | Mobile Apps"
+      metaDescription="Hire a cross platform app development company to build custom, scalable mobile apps. We deliver hybrid and multi-platform app development services."
       description="Reach every user with cross-platform apps that share a single codebase while delivering a native experience on each device."
       heroImage="https://images.unsplash.com/photo-1526498460520-4c246339dccb"
       features={features}

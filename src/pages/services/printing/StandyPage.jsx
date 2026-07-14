@@ -23,6 +23,8 @@ const StandyPage = () => {
   return (
     <ServicePageTemplate
       title="Standy"
+      metaTitle="Standee Printing Services | Custom Roll-Up Standee Design"
+      metaDescription="Boost your brand with standee printing services. We offer custom roll-up, exhibition, indoor, outdoor, and event standee design and printing solutions."
       description="Design and print eye-catching standees and roll-up displays that grab attention at events, stores, and exhibitions."
       heroImage="https://images.unsplash.com/photo-1559223607-a43c990c692c"
       features={features}

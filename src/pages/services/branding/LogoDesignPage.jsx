@@ -23,6 +23,8 @@ const LogoDesignPage = () => {
   return (
     <ServicePageTemplate
       title="Logo Design"
+      metaTitle="Logo Design Services | Custom & Professional Logo Design"
+      metaDescription="Get professional logo design services from a creative logo design company. We create custom business logos that build a strong and memorable brand identity."
       description="Craft a memorable, versatile logo that instantly communicates your brand values and sets you apart."
       heroImage="https://images.unsplash.com/photo-1626785774573-4b799315345d"
       features={features}

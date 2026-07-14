@@ -23,6 +23,8 @@ const SocialMediaManagementPage = () => {
   return (
     <ServicePageTemplate
       title="Social Media Management"
+      metaTitle="Social Media Marketing Agency in India | Top Services"
+      metaDescription="Looking for a social media marketing company in Ahmedabad? Grow your brand online with the best social media agency in India. Get custom strategies today!"
       description="Transform your social media presence into a powerful engine for brand growth, customer engagement, and community building."
       heroImage="https://images.unsplash.com/photo-1611162617474-5b21e879e113"
       features={features}

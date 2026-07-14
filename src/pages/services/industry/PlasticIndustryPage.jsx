@@ -23,6 +23,8 @@ const PlasticIndustryPage = () => {
   return (
     <ServicePageTemplate
       title="Plastic Industry"
+      metaTitle="Digital Marketing for Plastic Industry & Specialized IT Services"
+      metaDescription="Boost efficiency with plastic industry website development, software development, and digital marketing. Discover custom plastic manufacturing solutions today."
       description="Tailored digital solutions for the plastic manufacturing industry, optimizing production, inventory, and quality control."
       heroImage="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158"
       features={features}

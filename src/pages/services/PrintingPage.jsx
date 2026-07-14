@@ -23,6 +23,8 @@ const PrintingPage = () => {
   return (
     <ServicePageTemplate
       title="Printing Services"
+      metaTitle="Professional Printing Services | Custom Business Printing"
+      metaDescription="Get professional printing services for business and marketing needs. We offer custom, digital, offset, and commercial printing solutions with quality results."
       description="Bring your brand to life in the physical world with our comprehensive, high-quality professional printing solutions."
       heroImage="https://images.unsplash.com/photo-1699726913731-463ad5220ae5"
       features={features}

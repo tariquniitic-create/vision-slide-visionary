@@ -23,6 +23,8 @@ const ShopifyDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="Shopify Development"
+      metaTitle="Shopify Website Development Services | eCommerce Experts"
+      metaDescription="As a premier Shopify development company, we deliver custom Shopify website development & design services to scale your Shopify eCommerce website successfully."
       description="Launch, grow, and scale your retail business with our expert Shopify development services. We build high-performing stores designed to maximize conversions."
       heroImage="https://images.unsplash.com/photo-1512428559087-560fa5ceab42"
       features={features}

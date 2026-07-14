@@ -23,6 +23,8 @@ const BannerPage = () => {
   return (
     <ServicePageTemplate
       title="Banner"
+      metaTitle="Banner Printing Services | Custom Vinyl & Event Banners"
+      metaDescription="Get custom banner printing services for events and promotions. We offer vinyl, large format, and outdoor banner design and printing with premium quality."
       description="Design and print bold, high-impact banners for indoor and outdoor use that capture attention and promote your brand."
       heroImage="https://images.unsplash.com/photo-1591197172062-c718f82aba20"
       features={features}

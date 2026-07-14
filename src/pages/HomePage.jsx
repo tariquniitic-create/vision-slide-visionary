@@ -207,10 +207,10 @@ const HomePage = () => {
   return (
     <>
       <Helmet>
-        <title>Uniitic Technolabs - Web, App & Software Development Agency</title>
+        <title>Best Digital Marketing Agency| Grow Online</title>
         <meta
           name="description"
-          content="Uniitic Technolabs builds websites, software, mobile apps, branding, digital marketing and more — transforming ambitious brands into digital powerhouses."
+          content="Looking for a top digital marketing company in India? Get expert digital marketing services ahmedabad businesses trust to scale leads, ROI, and traffic."
         />
       </Helmet>
 

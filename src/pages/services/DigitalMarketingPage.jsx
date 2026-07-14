@@ -58,6 +58,8 @@ const DigitalMarketingPage = () => {
   return (
     <ServicePageTemplate
       title="Digital Marketing"
+      metaTitle="Best Digital Marketing Company | Top Services"
+      metaDescription="Grow with a top digital marketing agency. We offer 360 digital marketing services in Gujarat & India to boost your creative digital strategy."
       description="Drive growth and establish a dominant online presence with our data-driven digital marketing strategies tailored to your unique business objectives."
       heroImage="https://images.unsplash.com/photo-1625296276703-3fbc924f07b5"
       features={features}

@@ -23,6 +23,8 @@ const SoftwareProductDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="Software Product Development"
+      metaTitle="Software Product Development Services | End-to-End Solutions"
+      metaDescription="Looking for a software product development company? Get custom software product development and MVP services to build, scale, and launch enterprise solutions."
       description="Turn your innovative ideas into market-ready software products. We guide you from initial concept through development, launch, and beyond."
       heroImage="https://images.unsplash.com/photo-1551288049-bebda4e38f71"
       features={features}

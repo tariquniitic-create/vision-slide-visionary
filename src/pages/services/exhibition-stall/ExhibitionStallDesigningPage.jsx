@@ -23,6 +23,8 @@ const ExhibitionStallDesigningPage = () => {
   return (
     <ServicePageTemplate
       title="3D Exhibition Stall Designing"
+      metaTitle="3D Exhibition Stall Design | 3D Booth Design Services"
+      metaDescription="Get premium 3D exhibition stall designing services. We craft custom 3D exhibition booth design solutions to make your brand stand out at every trade show."
       description="Create immersive, photorealistic 3D exhibition stall designs that maximize engagement and brand impact before fabrication."
       heroImage="https://images.unsplash.com/photo-1591115765373-5207764f72e7"
       features={features}

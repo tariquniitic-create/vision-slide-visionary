@@ -23,6 +23,8 @@ const LocalSeoServicePage = () => {
   return (
     <ServicePageTemplate
       title="Local SEO Services"
+      metaTitle="Affordable Local SEO Services | Top Local SEO Agency"
+      metaDescription="Boost your rankings with expert Google Business Profile optimization. Hire a local SEO consultant for custom multi-location & Google Maps SEO services."
       description="Connect with customers right in your neighborhood. Our Local SEO strategies ensure your business is the top choice when locals search for your services."
       heroImage="https://images.unsplash.com/photo-1524661135-423995f22d0b"
       features={features}

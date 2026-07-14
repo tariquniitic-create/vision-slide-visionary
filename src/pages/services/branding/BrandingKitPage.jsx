@@ -23,6 +23,8 @@ const BrandingKitPage = () => {
   return (
     <ServicePageTemplate
       title="Branding Kit"
+      metaTitle="Branding Kit Services | Custom Brand Identity Design"
+      metaDescription="Create a strong brand with branding kit services. We deliver custom brand identity design, corporate branding, and complete branding solutions for businesses."
       description="Get a complete brand identity system — colors, typography, guidelines, and assets — for consistent, professional communication."
       heroImage="https://images.unsplash.com/photo-1561070791-2526d30994b5"
       features={features}

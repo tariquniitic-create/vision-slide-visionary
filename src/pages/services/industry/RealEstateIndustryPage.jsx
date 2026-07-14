@@ -23,6 +23,8 @@ const RealEstateIndustryPage = () => {
   return (
     <ServicePageTemplate
       title="Real Estate Industry"
+      metaTitle="Real Estate Website Development & Custom IT Solutions"
+      metaDescription="Scale your property business with custom real estate software development, app development, and targeted real estate digital marketing services that drive leads."
       description="Comprehensive real estate software for property management, CRM, bookings, and sales analytics."
       heroImage="https://images.unsplash.com/photo-1560518883-ce09059eeffa"
       features={features}

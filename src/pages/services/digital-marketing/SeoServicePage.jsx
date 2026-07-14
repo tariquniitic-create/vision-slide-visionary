@@ -23,6 +23,8 @@ const SeoServicePage = () => {
   return (
     <ServicePageTemplate
       title="SEO Services"
+      metaTitle="SEO Services in India | Best SEO Company"
+      metaDescription="Looking for a top seo agency in ahmedabad, india? Get affordable small business seo from an expert seo consultant in india to boost your traffic and rankings."
       description="Climb the search engine rankings and drive highly qualified organic traffic to your website with our comprehensive Search Engine Optimization strategies."
       heroImage="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a"
       features={features}
