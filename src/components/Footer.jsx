@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, MapPin, Phone, Send, Facebook, Twitter, Linkedin, Youtube, Instagram } from 'lucide-react';
+import { ChevronRight, MapPin, Phone, Send, Facebook, Linkedin, Youtube, Instagram } from 'lucide-react';
 import uniiticLogo from '@/assets/uniitic-logo.svg';
 
 const ourServices = [
@@ -26,7 +26,6 @@ const importantLinks = [
 
 const socials = [
   { icon: Facebook, href: 'https://facebook.com', label: 'Facebook' },
-  { icon: Twitter, href: 'https://twitter.com', label: 'Twitter' },
   { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
   { icon: Youtube, href: 'https://youtube.com', label: 'YouTube' },
   { icon: Instagram, href: 'https://instagram.com', label: 'Instagram' },
