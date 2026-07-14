@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, ExternalLink, CheckCircle2 } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { cn, optimizeImage } from '@/lib/utils';
 
 const ProjectModal = ({ isOpen, onClose, project }) => {
   // Handle body scroll lock and ESC key
