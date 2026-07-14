@@ -1,10 +1,9 @@
 import React from 'react';
-import { Instagram, Twitter, Linkedin, Globe } from 'lucide-react';
+import { Instagram, Linkedin, Globe } from 'lucide-react';
 
 const SocialIcon = ({ platform, href }) => {
   const icons = {
     instagram: Instagram,
-    twitter: Twitter,
     linkedin: Linkedin,
     website: Globe
   };
