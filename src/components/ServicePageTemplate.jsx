@@ -32,8 +32,12 @@ const ServicePageTemplate = ({
         <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0 z-0">
             <img
-              src={heroImage}
+              src={optimizeImage(heroImage, { w: 1920, q: 65 })}
               alt={title}
+              width="1920"
+              height="1080"
+              fetchpriority="high"
+              decoding="async"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 hero-overlay" />
