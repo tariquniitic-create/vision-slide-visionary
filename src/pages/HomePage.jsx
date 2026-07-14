@@ -328,15 +328,6 @@ const HomePage = () => {
             <span className="text-sm text-white/60 font-medium">Trusted by 200+ brands</span>
           </motion.div>
 
-          <motion.a
-            href="mailto:info@uniitictechnolabs.com"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.6 }}
-            className="absolute bottom-8 right-8 hidden md:block text-white/60 hover:text-accent hover:-translate-y-0.5 transition-all duration-300 z-10 font-medium"
-          >
-            info@uniitictechnolabs.com
-          </motion.a>
         </section>
 
         <ClientLogos />
