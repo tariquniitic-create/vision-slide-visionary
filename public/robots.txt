@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://vision-slide-visionary.lovable.app/sitemap.xml
