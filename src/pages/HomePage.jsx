@@ -385,6 +385,55 @@ const HomePage = () => {
           </div>
         </section>
 
+        {/* ============== INDUSTRIES ============== */}
+        <section id="industries" className="py-24 bg-background relative overflow-hidden">
+          {/* ambient glow */}
+          <div className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-accent/5 rounded-full blur-[120px]" />
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <motion.div {...fadeUp} className="text-center mb-16">
+              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">Industries we serve</p>
+              <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
+                Tailored solutions for every sector
+              </h2>
+              <p className="text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">
+                Deep domain expertise across the industries that power modern business.
+              </p>
+            </motion.div>
+
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+              {industries.map((ind, index) => {
+                const Icon = ind.icon;
+                return (
+                  <motion.div
+                    key={ind.name}
+                    initial={{ opacity: 0, y: 24 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, margin: '-60px' }}
+                    transition={{ duration: 0.5, delay: index * 0.08 }}
+                  >
+                    <Link
+                      to={ind.path}
+                      className="group relative flex flex-col items-center text-center h-full p-8 rounded-2xl bg-card border border-white/5 hover:border-accent/40 hover:-translate-y-1 transition-all duration-300 overflow-hidden"
+                    >
+                      <div className="absolute inset-0 bg-gradient-to-b from-accent/0 to-accent/[0.06] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                      <div className="relative w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center mb-5 group-hover:bg-accent/20 transition-colors duration-300">
+                        <Icon className="w-7 h-7 text-accent" />
+                      </div>
+                      <h3 className="relative text-base font-semibold text-white mb-2 group-hover:text-accent transition-colors duration-300">{ind.name}</h3>
+                      <p className="relative text-white/50 leading-relaxed text-sm">{ind.description}</p>
+                      <span className="relative mt-4 inline-flex items-center gap-1 text-accent text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        Explore <ArrowUpRight className="w-4 h-4" />
+                      </span>
+                    </Link>
+                  </motion.div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+
+
         {/* ============== WHY CHOOSE US ============== */}
         <section id="about" className="py-24 bg-[#0a0a0a] border-y border-white/5 relative">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
