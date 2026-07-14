@@ -170,8 +170,12 @@ const ServicePageTemplate = ({
                 className="relative rounded-2xl overflow-hidden aspect-square lg:aspect-auto lg:h-[500px]"
               >
                 <img 
-                  src={heroImage} 
+                  src={optimizeImage(heroImage, { w: 800, q: 65 })} 
                   alt={`${title} benefits`} 
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-tr from-background/80 to-transparent" />
