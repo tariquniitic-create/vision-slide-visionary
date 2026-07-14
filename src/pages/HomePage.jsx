@@ -6,7 +6,8 @@ import { motion } from 'framer-motion';
 import {
   Code2, Globe, Smartphone, Palette, Printer, Boxes, Megaphone,
   ArrowRight, ArrowUpRight, Sparkles, Rocket, ShieldCheck, Clock, Zap,
-  Search, Lightbulb, Wrench, MonitorPlay, Quote, Star
+  Search, Lightbulb, Wrench, MonitorPlay, Quote, Star,
+  Factory, Recycle, FlaskConical, HeartPulse, Building2
 } from 'lucide-react';
 import ProjectCard from '@/components/ProjectCard.jsx';
 import ClientLogos from '@/components/ClientLogos.jsx';
