@@ -316,16 +316,20 @@ const HomePage = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="absolute bottom-8 left-8 hidden md:flex items-center space-x-3 z-10"
+            className="absolute bottom-8 left-8 hidden md:flex items-center space-x-3 z-10 group cursor-pointer"
           >
-            <div className="flex -space-x-3">
+            <div className="flex -space-x-3 group-hover:space-x-2 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]">
               {teamAvatars.map((avatar, index) => (
-                <div key={index} className="w-12 h-12 rounded-xl border-2 border-background shadow-sm overflow-hidden">
+                <div
+                  key={index}
+                  className="w-12 h-12 rounded-xl border-2 border-background shadow-sm overflow-hidden transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-110"
+                  style={{ zIndex: teamAvatars.length - index }}
+                >
                   <img src={optimizeImage(avatar.image, { w: 96, q: 60 })} alt={avatar.name} width="48" height="48" loading="lazy" decoding="async" className="w-full h-full object-cover" />
                 </div>
               ))}
             </div>
-            <span className="text-sm text-white/60 font-medium">Trusted by 200+ brands</span>
+            <span className="text-sm text-white/60 font-medium group-hover:text-white transition-colors duration-300">Trusted by 200+ brands</span>
           </motion.div>
 
         </section>
