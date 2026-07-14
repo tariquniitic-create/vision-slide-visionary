@@ -12,6 +12,7 @@ import {
 import ProjectCard from '@/components/ProjectCard.jsx';
 import ClientLogos from '@/components/ClientLogos.jsx';
 import ProjectModal from '@/components/ProjectModal.jsx';
+import { optimizeImage } from '@/lib/utils.js';
 
 const HomePage = () => {
   const [selectedProject, setSelectedProject] = useState(null);
