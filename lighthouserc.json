@@ -1,12 +1,13 @@
 {
   "ci": {
     "collect": {
-      "staticDistDir": "./dist",
+      "startServerCommand": "npm run preview -- --port 4173",
+      "startServerReadyPattern": "Local:",
       "url": [
-        "http://localhost/index.html",
-        "http://localhost/index.html#/about",
-        "http://localhost/index.html#/services/website-development",
-        "http://localhost/index.html#/services/digital-marketing"
+        "http://localhost:4173/",
+        "http://localhost:4173/about",
+        "http://localhost:4173/services/website-development",
+        "http://localhost:4173/services/digital-marketing"
       ],
       "numberOfRuns": 3,
       "settings": {
