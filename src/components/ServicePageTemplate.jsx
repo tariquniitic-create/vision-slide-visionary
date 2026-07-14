@@ -4,6 +4,7 @@ import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ChevronRight, CheckCircle, ArrowRight } from 'lucide-react';
+import { optimizeImage } from '@/lib/utils.js';
 
 const ServicePageTemplate = ({ 
   title, 
