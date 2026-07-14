@@ -433,7 +433,7 @@ const HomePage = () => {
                         <Icon className="w-7 h-7 text-accent transition-transform duration-500 group-hover:-rotate-6" />
                       </div>
                       <h3 className="relative text-base font-semibold text-white mb-2 transition-colors duration-300">{ind.name}</h3>
-                      <p className="relative text-muted-foreground leading-relaxed text-sm">{ind.description}</p>
+                      <p className="relative leading-relaxed text-sm" style={{ color: '#FFFFFF8C' }}>{ind.description}</p>
                       <span className="relative mt-4 inline-flex items-center gap-1 text-accent text-sm font-medium translate-y-1 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
                         Explore <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </span>
