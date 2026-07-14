@@ -85,6 +85,7 @@ function App() {
   return (
     <Router>
       <ScrollToTop />
+      <Hreflang />
       <Header />
       <Suspense fallback={<div className="min-h-screen bg-background" aria-busy="true" />}>
         <Routes>
