@@ -423,18 +423,22 @@ const HomePage = () => {
                   >
                     <Link
                       to={ind.path}
-                      className="group relative flex flex-col items-center text-center h-full p-8 rounded-2xl bg-card border border-white/5 hover:border-accent/40 hover:-translate-y-1 transition-all duration-300 overflow-hidden"
+                      className="group relative flex flex-col items-center text-center h-full p-8 rounded-2xl bg-card border border-black/[0.06] dark:border-white/5 shadow-sm hover:shadow-[0_20px_40px_-16px_hsl(var(--accent)/0.35)] hover:border-accent/40 hover:-translate-y-1.5 transition-[transform,box-shadow,border-color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] overflow-hidden"
                     >
-                      <div className="absolute inset-0 bg-gradient-to-b from-accent/0 to-accent/[0.06] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                      <div className="relative w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center mb-5 group-hover:bg-accent/20 transition-colors duration-300">
-                        <Icon className="w-7 h-7 text-accent" />
+                      {/* soft gradient wash */}
+                      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-accent/0 via-accent/0 to-accent/[0.07] opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                      {/* moving sheen */}
+                      <div className="pointer-events-none absolute -inset-x-10 -top-20 h-40 rotate-12 bg-gradient-to-r from-transparent via-white/10 dark:via-white/[0.07] to-transparent -translate-x-full group-hover:translate-x-[250%] transition-transform duration-700 ease-out" />
+                      <div className="relative w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center mb-5 ring-1 ring-inset ring-accent/10 group-hover:bg-accent/20 group-hover:ring-accent/30 group-hover:scale-110 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]">
+                        <Icon className="w-7 h-7 text-accent transition-transform duration-500 group-hover:-rotate-6" />
                       </div>
-                      <h3 className="relative text-base font-semibold text-white mb-2 group-hover:text-accent transition-colors duration-300">{ind.name}</h3>
-                      <p className="relative text-white/50 leading-relaxed text-sm">{ind.description}</p>
-                      <span className="relative mt-4 inline-flex items-center gap-1 text-accent text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        Explore <ArrowUpRight className="w-4 h-4" />
+                      <h3 className="relative text-base font-semibold text-foreground mb-2 group-hover:text-accent transition-colors duration-300">{ind.name}</h3>
+                      <p className="relative text-muted-foreground leading-relaxed text-sm">{ind.description}</p>
+                      <span className="relative mt-4 inline-flex items-center gap-1 text-accent text-sm font-medium translate-y-1 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+                        Explore <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </span>
                     </Link>
+
                   </motion.div>
                 );
               })}
