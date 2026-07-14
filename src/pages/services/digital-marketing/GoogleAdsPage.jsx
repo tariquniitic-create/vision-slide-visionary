@@ -23,6 +23,8 @@ const GoogleAdsPage = () => {
   return (
     <ServicePageTemplate
       title="Google Ads Management"
+      metaTitle="Best PPC Company in India | Top PPC Services in Ahmedabad"
+      metaDescription="Maximize your ROI with a top Google PPC agency. As a trusted PPC management company in Ahmedabad, we provide expert pay per click services to grow your sales."
       description="Maximize your return on ad spend (ROAS) with expertly managed Google Ads campaigns that capture high-intent customers at the exact moment they are ready to buy."
       heroImage="https://images.unsplash.com/photo-1551288049-bebda4e38f71"
       features={features}

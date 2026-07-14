@@ -23,6 +23,8 @@ const ErpSoftwareDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="ERP Software Development"
+      metaTitle="ERP Software Development Company | Custom ERP Solutions"
+      metaDescription="Get scalable enterprise ERP software development. Our expert ERP application development services deliver custom, cloud-based solutions built to optimize growth."
       description="Streamline your enterprise operations with custom Enterprise Resource Planning solutions designed to integrate and optimize every facet of your business."
       heroImage="https://images.unsplash.com/photo-1460925895917-afdab827c52f"
       features={features}

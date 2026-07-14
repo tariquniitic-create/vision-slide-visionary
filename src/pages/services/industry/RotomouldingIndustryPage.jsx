@@ -23,6 +23,8 @@ const RotomouldingIndustryPage = () => {
   return (
     <ServicePageTemplate
       title="Rotomoulding Industry"
+      metaTitle="Digital Solutions for Rotomoulding Industry | Rotational Moulding"
+      metaDescription="Streamline production with advanced rotomoulding industry services. We deliver custom rotomoulding manufacturing solutions tailored to your business needs."
       description="Specialized software solutions for the rotomoulding industry to manage cycles, quality, and plant operations."
       heroImage="https://images.unsplash.com/photo-1565008447742-97f6f38c985c"
       features={features}

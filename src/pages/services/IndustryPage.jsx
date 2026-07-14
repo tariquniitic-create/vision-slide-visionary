@@ -23,6 +23,8 @@ const IndustryPage = () => {
   return (
     <ServicePageTemplate
       title="Industry Solutions"
+      metaTitle="Digital Solutions for Industries | Business Tech Solutions"
+      metaDescription="We deliver industry-specific software development and digital transformation services for industries. Get custom business software solutions to scale today."
       description="Specialized digital solutions engineered specifically for the unique regulatory and operational demands of your sector."
       heroImage="https://images.unsplash.com/photo-1610891015188-5369212db097"
       features={features}

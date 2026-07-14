@@ -23,6 +23,8 @@ const WordPressWebsiteDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="WordPress Website Development"
+      metaTitle="WordPress Website Development Services | Custom Web Design"
+      metaDescription="As a professional WordPress website development company, we deliver custom WordPress web design and development. Get responsive, SEO-friendly site solutions."
       description="Harness the power and flexibility of WordPress with custom-built themes that combine stunning design with an easy-to-use administrative experience."
       heroImage="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5"
       features={features}

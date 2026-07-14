@@ -23,6 +23,8 @@ const BrochureDesignPage = () => {
   return (
     <ServicePageTemplate
       title="Brochure Design"
+      metaTitle="Brochure Design Services | Custom Business Brochure Design"
+      metaDescription="Get professional brochure design services for impactful marketing. We create custom business and corporate brochures that strengthen your brand."
       description="Design compelling, print-ready brochures that present your products and services with clarity and visual impact."
       heroImage="https://images.unsplash.com/photo-1542435503-956c469947f6"
       features={features}

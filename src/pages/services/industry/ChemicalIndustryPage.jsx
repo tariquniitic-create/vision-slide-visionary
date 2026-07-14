@@ -23,6 +23,8 @@ const ChemicalIndustryPage = () => {
   return (
     <ServicePageTemplate
       title="Chemical Industry"
+      metaTitle="Digital Solutions for Chemical Industry | Premium IT Solutions"
+      metaDescription="Boost your market reach with chemical industry website development, software development, and digital marketing. Transform your brand with custom IT solutions."
       description="Robust digital solutions for the chemical industry covering formulas, batch processing, compliance, and safety."
       heroImage="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69"
       features={features}

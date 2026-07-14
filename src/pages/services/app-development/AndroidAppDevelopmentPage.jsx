@@ -23,6 +23,8 @@ const AndroidAppDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="Android App Development"
+      metaTitle="Android App Development Services | Mobile App Development"
+      metaDescription="As a leading Android app development company, we deliver custom Android app development solutions. Scale your brand with expert mobile application design."
       description="Build powerful, native Android applications with Kotlin and Java, optimized for performance across the entire Android ecosystem."
       heroImage="https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb"
       features={features}

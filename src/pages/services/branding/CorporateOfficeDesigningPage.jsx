@@ -23,6 +23,8 @@ const CorporateOfficeDesigningPage = () => {
   return (
     <ServicePageTemplate
       title="Corporate Office Designing"
+      metaTitle="Corporate Office Designing Services | Interior Experts"
+      metaDescription="Transform your workspace with corporate office designing services. We create functional office interiors, modern layouts, and professional office spaces."
       description="Transform your workspace into a branded, functional, and inspiring environment that boosts productivity and impresses visitors."
       heroImage="https://images.unsplash.com/photo-1497366216548-37526070297c"
       features={features}

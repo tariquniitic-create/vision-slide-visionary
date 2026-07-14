@@ -23,6 +23,8 @@ const AppDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="App Development"
+      metaTitle="Mobile App Development Services | Custom App Development Company"
+      metaDescription="Partner with a mobile application development company for Android and iOS app development. We offer custom mobile app development services built to scale."
       description="Engage your audience wherever they are with intuitive, high-performance mobile applications for iOS and Android platforms."
       heroImage="https://images.unsplash.com/photo-1648134859182-98df6e93ef58"
       features={features}

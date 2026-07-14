@@ -23,6 +23,8 @@ const HealthCareIndustryPage = () => {
   return (
     <ServicePageTemplate
       title="Health Care Industry"
+      metaTitle="Healthcare IT Services & Custom Digital Solutions for Care"
+      metaDescription="Boost patient care with expert healthcare website development, secure healthcare software development, and modern healthcare app development designed to scale."
       description="Secure, compliant healthcare software solutions for patient management, scheduling, and clinical workflows."
       heroImage="https://images.unsplash.com/photo-1576091160550-2173dba999ef"
       features={features}

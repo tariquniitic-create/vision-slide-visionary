@@ -23,6 +23,8 @@ const EcommerceWebsiteDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="Ecommerce Website Development"
+      metaTitle="E-commerce Website Development Services | Custom Store Design"
+      metaDescription="As a top e-commerce website development company, we provide custom online store development and WooCommerce solutions. Grow your sales with affordable services."
       description="Build a high-converting digital storefront. We develop secure, scalable ecommerce platforms designed to drive sales and streamline inventory management."
       heroImage="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d"
       features={features}

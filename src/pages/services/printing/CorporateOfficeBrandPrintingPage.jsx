@@ -23,6 +23,8 @@ const CorporateOfficeBrandPrintingPage = () => {
   return (
     <ServicePageTemplate
       title="Corporate Office Brand Printing"
+      metaTitle="Corporate Office Brand Printing | Office Branding Services"
+      metaDescription="Get corporate branding printing services, office signage, wall graphics, and custom office branding solutions to create a professional workspace."
       description="Brand your workspace with high-quality office signage, wall graphics, and printed decor that impress and inspire."
       heroImage="https://images.unsplash.com/photo-1497366811353-6870744d04b2"
       features={features}

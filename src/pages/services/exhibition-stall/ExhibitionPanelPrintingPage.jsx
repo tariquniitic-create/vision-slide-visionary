@@ -23,6 +23,8 @@ const ExhibitionPanelPrintingPage = () => {
   return (
     <ServicePageTemplate
       title="Exhibition Panel Printing"
+      metaTitle="Exhibition Panel Printing Services | Custom Display Panels"
+      metaDescription="Get custom exhibition panel printing and trade show panel printing services. Elevate your booth with high-quality exhibition graphics printing solutions."
       description="High-resolution, large-format printing for exhibition panels with accurate colors and durable, premium finishes."
       heroImage="https://images.unsplash.com/photo-1611532736597-de2d4265fba3"
       features={features}

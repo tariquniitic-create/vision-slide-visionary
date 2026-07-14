@@ -23,6 +23,8 @@ const DynamicWebsiteDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="Dynamic Website Development"
+      metaTitle="Dynamic Website Development Company & Custom CMS Services"
+      metaDescription="Hire dynamic website developers for custom CMS website development. We offer affordable dynamic website development services and business web solutions."
       description="Build powerful, data-driven web applications that interact with users in real-time and streamline complex business processes."
       heroImage="https://images.unsplash.com/photo-1555066931-4365d14bab8c"
       features={features}

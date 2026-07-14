@@ -23,6 +23,8 @@ const CustomWebsiteDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="Custom Website Development"
+      metaTitle="Custom Website Development Services | Web Development Company"
+      metaDescription="Partner with a professional custom website development company. We offer bespoke website development services and custom business website development to scale."
       description="Break free from templates. We engineer fully custom digital platforms tailored entirely to your specific operational needs and brand vision."
       heroImage="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
       features={features}

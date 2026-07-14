@@ -23,6 +23,8 @@ const ExhibitionStallPage = () => {
   return (
     <ServicePageTemplate
       title="Exhibition Stall Design"
+      metaTitle="Exhibition Stall Design Services | Custom Booth Design"
+      metaDescription="Get exhibition stall design services with custom booth design and fabrication. We create modular trade show stalls that maximize brand visibility."
       description="Dominate your next trade show with custom-designed, immersive exhibition stalls that attract visitors and generate leads."
       heroImage="https://images.unsplash.com/photo-1703757658365-1d84c9705c66"
       features={features}

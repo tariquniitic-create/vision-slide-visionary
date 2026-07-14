@@ -85,6 +85,8 @@ const WebsiteDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="Website Development"
+      metaTitle="Custom & Professional Website Development Services"
+      metaDescription="Looking for an affordable web development company? We offer responsive corporate & ecommerce website design & development to scale your business online."
       description="We craft high-performance, beautifully designed websites that serve as the digital foundation for your brand's success."
       heroImage="https://images.unsplash.com/photo-1672309558498-cfcc89afff25"
       features={features}

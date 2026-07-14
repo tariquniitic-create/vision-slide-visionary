@@ -23,6 +23,8 @@ const ResponsiveWebsiteDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="Responsive Website Development"
+      metaTitle="Responsive Web Development Services | Mobile-Friendly Design"
+      metaDescription="Partner with a top responsive website design company for custom, SEO-friendly responsive website development. Get mobile-friendly solutions that drive growth."
       description="Ensure your digital presence looks and functions flawlessly on every device, from ultra-wide monitors to the smallest smartphones."
       heroImage="https://images.unsplash.com/photo-1522542550221-31fd19575a2d"
       features={features}

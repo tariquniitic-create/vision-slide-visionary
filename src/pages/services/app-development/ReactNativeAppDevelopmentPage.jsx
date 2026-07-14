@@ -23,6 +23,8 @@ const ReactNativeAppDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="React Native App Development"
+      metaTitle="React Native App Development Services | Custom Mobile Apps"
+      metaDescription="Choose a React Native app development company for custom, scalable mobile apps. We deliver affordable React Native app development services for businesses."
       description="Build cost-effective, cross-platform mobile apps with React Native that deliver native performance from a single codebase."
       heroImage="https://images.unsplash.com/photo-1633356122544-f134324a6cee"
       features={features}

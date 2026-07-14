@@ -23,6 +23,8 @@ const FlutterAppDevelopmentPage = () => {
   return (
     <ServicePageTemplate
       title="Flutter App Development"
+      metaTitle="Flutter App Development Services | Custom Mobile Apps"
+      metaDescription="Partner with a Flutter app development company to build custom, cross-platform mobile apps. Get scalable, affordable Flutter app development services."
       description="Create beautiful, high-performance cross-platform apps with Flutter from a single codebase that runs everywhere."
       heroImage="https://images.unsplash.com/photo-1551650975-87deedd944c3"
       features={features}
