@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
+import { optimizeImage } from '@/lib/utils.js';
 
 const ProjectCard = ({ image, title, category, index, offset = false, onClick }) => {
   return (
