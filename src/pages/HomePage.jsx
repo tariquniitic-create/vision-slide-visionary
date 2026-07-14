@@ -12,6 +12,7 @@ import {
 import ProjectCard from '@/components/ProjectCard.jsx';
 import ClientLogos from '@/components/ClientLogos.jsx';
 import ProjectModal from '@/components/ProjectModal.jsx';
+import { optimizeImage } from '@/lib/utils.js';
 
 const HomePage = () => {
   const [selectedProject, setSelectedProject] = useState(null);
@@ -320,7 +321,7 @@ const HomePage = () => {
             <div className="flex -space-x-3">
               {teamAvatars.map((avatar, index) => (
                 <div key={index} className="w-12 h-12 rounded-xl border-2 border-background shadow-sm overflow-hidden">
-                  <img src={avatar.image} alt={avatar.name} className="w-full h-full object-cover" />
+                  <img src={optimizeImage(avatar.image, { w: 96, q: 60 })} alt={avatar.name} width="48" height="48" loading="lazy" decoding="async" className="w-full h-full object-cover" />
                 </div>
               ))}
             </div>

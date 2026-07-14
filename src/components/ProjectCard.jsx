@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
+import { optimizeImage } from '@/lib/utils.js';
 
 const ProjectCard = ({ image, title, category, index, offset = false, onClick }) => {
   return (
@@ -22,8 +23,12 @@ const ProjectCard = ({ image, title, category, index, offset = false, onClick })
     >
       <div className="relative overflow-hidden rounded-2xl aspect-[4/3] mb-4 border border-transparent group-hover:border-accent/50 group-hover:shadow-[0_8px_30px_rgba(255,255,255,0.15)] transition-all duration-500">
         <img
-          src={image}
+          src={optimizeImage(image, { w: 800, q: 65 })}
           alt={title}
+          width="800"
+          height="600"
+          loading="lazy"
+          decoding="async"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />

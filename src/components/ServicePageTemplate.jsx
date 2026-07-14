@@ -4,6 +4,7 @@ import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ChevronRight, CheckCircle, ArrowRight } from 'lucide-react';
+import { optimizeImage } from '@/lib/utils.js';
 
 const ServicePageTemplate = ({ 
   title, 
@@ -31,8 +32,12 @@ const ServicePageTemplate = ({
         <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0 z-0">
             <img
-              src={heroImage}
+              src={optimizeImage(heroImage, { w: 1920, q: 65 })}
               alt={title}
+              width="1920"
+              height="1080"
+              fetchpriority="high"
+              decoding="async"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 hero-overlay" />
@@ -165,8 +170,12 @@ const ServicePageTemplate = ({
                 className="relative rounded-2xl overflow-hidden aspect-square lg:aspect-auto lg:h-[500px]"
               >
                 <img 
-                  src={heroImage} 
+                  src={optimizeImage(heroImage, { w: 800, q: 65 })} 
                   alt={`${title} benefits`} 
+                  width="800"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-tr from-background/80 to-transparent" />
