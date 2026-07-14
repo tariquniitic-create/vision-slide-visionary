@@ -432,7 +432,7 @@ const HomePage = () => {
                       <div className="relative w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center mb-5 ring-1 ring-inset ring-accent/10 group-hover:bg-accent/20 group-hover:ring-accent/30 group-hover:scale-110 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]">
                         <Icon className="w-7 h-7 text-accent transition-transform duration-500 group-hover:-rotate-6" />
                       </div>
-                      <h3 className="relative text-base font-semibold text-muted-foreground mb-2 transition-colors duration-300">{ind.name}</h3>
+                      <h3 className="relative text-base font-semibold text-white mb-2 transition-colors duration-300">{ind.name}</h3>
                       <p className="relative text-muted-foreground leading-relaxed text-sm">{ind.description}</p>
                       <span className="relative mt-4 inline-flex items-center gap-1 text-accent text-sm font-medium translate-y-1 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
                         Explore <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
