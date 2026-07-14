@@ -88,6 +88,16 @@ const HomePage = () => {
     { icon: Clock, title: 'Dedicated support', description: 'A partner that stays with you long after launch.' }
   ];
 
+  const industries = [
+    { icon: Factory, name: 'Plastic Industry', description: 'Digital solutions for plastic manufacturing and processing.', path: '/services/industry/plastic-industry' },
+    { icon: Recycle, name: 'Rotomoulding Industry', description: 'Tailored software for rotomoulding operations.', path: '/services/industry/rotomoulding-industry' },
+    { icon: FlaskConical, name: 'Chemical Industry', description: 'Compliant, secure platforms for chemical businesses.', path: '/services/industry/chemical-industry' },
+    { icon: HeartPulse, name: 'Health Care Industry', description: 'Secure portals and apps for healthcare providers.', path: '/services/industry/health-care-industry' },
+    { icon: Building2, name: 'Real Estate Industry', description: 'Property management, CRM and sales analytics.', path: '/services/industry/real-estate-industry' }
+  ];
+
+
+
   const process = [
     { icon: Search, step: '01', title: 'Research', description: 'We dive deep into your business, audience and competitors to build a clear, data-backed strategy.' },
     { icon: Lightbulb, step: '02', title: 'Concept', description: 'We shape ideas into wireframes, designs and a roadmap aligned with your goals.' },
