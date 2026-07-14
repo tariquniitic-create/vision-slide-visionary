@@ -63,8 +63,10 @@ const ProjectModal = ({ isOpen, onClose, project }) => {
             {/* Hero Image */}
             <div className="relative w-full aspect-video sm:aspect-[21/9] overflow-hidden bg-muted shrink-0">
               <img
-                src={project.image}
+                src={optimizeImage(project.image, { w: 1400, q: 70 })}
                 alt={project.title}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent" />
