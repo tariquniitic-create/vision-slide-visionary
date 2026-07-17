@@ -37,6 +37,8 @@ const SocialMediaManagementPage = () => {
         { label: 'Services', path: '/#services' },
         { label: 'Digital Marketing', path: '/services/digital-marketing' }
       ]}
+      ctaTitle="Ready to grow your audience?"
+      ctaDescription="Tell us about your brand and we will show you exactly how to build a massive following online."
       backLink="/services/digital-marketing"
       backText="Back to Digital Marketing"
     />
