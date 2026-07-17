@@ -30,6 +30,12 @@ const SeoServicePage = () => {
       features={features}
       benefits={benefits}
       slug="seo-service"
+      capabilitiesTitle="Key Capabilities"
+      capabilitiesDescription="The exact search engine strategies we use to boost your rankings, capture free organic traffic, and grow your revenue."
+      whyChooseTitle="Why choose our SEO services?"
+      whyChooseDescription="We care about one thing: getting your website to the top of Google so you can generate consistent leads without paying for ads."
+      ctaTitle="Ready to climb the rankings?"
+      ctaDescription="Tell us about your website and we will show you exactly how to capture more organic traffic."
       breadcrumbs={[
         { label: 'Services', path: '/#services' },
         { label: 'Digital Marketing', path: '/services/digital-marketing' }
