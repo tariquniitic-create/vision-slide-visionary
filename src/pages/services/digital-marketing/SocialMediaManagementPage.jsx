@@ -13,10 +13,10 @@ const SocialMediaManagementPage = () => {
   ];
 
   const benefits = [
-    'Build a loyal, engaged community around your brand',
-    'Humanize your business and establish an authentic brand voice',
-    'Increase brand awareness and organic reach across platforms',
-    'Drive referral traffic and support overall SEO efforts'
+    'Build a highly loyal and active community that trusts your brand.',
+    'Give your business a real human voice that customers naturally connect with.',
+    'Massively increase your brand awareness and organic reach across every platform.',
+    'Drive consistent referral traffic directly back to your website and sales pages.'
   ];
 
   return (
