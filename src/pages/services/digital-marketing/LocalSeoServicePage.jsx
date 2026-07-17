@@ -30,6 +30,10 @@ const LocalSeoServicePage = () => {
       features={features}
       benefits={benefits}
       slug="local-seo-service"
+      capabilitiesTitle="Key Capabilities"
+      capabilitiesDescription="The exact steps we take to put your business at the top of local search and Google Maps."
+      whyChooseTitle="Why choose our Local SEO services?"
+      whyChooseDescription="We focus on one thing: getting your business to the top of local search so you can capture more foot traffic and neighborhood sales"
       sectionTitle="Key Capabilities"
       sectionDescription="The exact steps we take to put your business at the top of local search and Google Maps."
       whyTitle="Why choose our Local SEO services?"
