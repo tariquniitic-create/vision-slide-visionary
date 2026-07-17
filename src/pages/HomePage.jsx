@@ -100,16 +100,16 @@ const HomePage = () => {
 
 
   const process = [
-    { icon: Search, step: '01', title: 'Research', description: 'We dive deep into your business, audience and competitors to build a clear, data-backed strategy.' },
-    { icon: Lightbulb, step: '02', title: 'Concept', description: 'We shape ideas into wireframes, designs and a roadmap aligned with your goals.' },
-    { icon: Wrench, step: '03', title: 'Development', description: 'Our engineers and designers bring the concept to life with clean, scalable execution.' },
-    { icon: MonitorPlay, step: '04', title: 'Launch & Support', description: 'We ship, measure and keep improving — staying with you long after go-live.' }
+    { icon: Search, step: '01', title: 'Research', description: 'We study your business and competitors to create a clear strategy tailored to your market.' },
+    { icon: Lightbulb, step: '02', title: 'Concept', description: 'We turn your ideas into visual designs and a clear roadmap for the entire build.' },
+    { icon: Wrench, step: '03', title: 'Development', description: 'Our team writes clean code to build custom software and websites that perform incredibly well.' },
+    { icon: MonitorPlay, step: '04', title: 'Launch & Support', description: 'We launch your project and provide ongoing support to keep everything running smoothly over time' }
   ];
 
   const testimonials = [
-    { quote: 'Uniitic rebuilt our website and ran our SEO — organic leads doubled within four months. A truly reliable digital partner.', name: 'Rahul Mehta', role: 'Founder, Plastics Manufacturer' },
-    { quote: 'From branding to packaging, their design team understood our vision instantly. The new identity transformed how customers see us.', name: 'Priya Sharma', role: 'Marketing Head, Healthcare Brand' },
-    { quote: 'Their custom ERP streamlined our entire operation. Professional, responsive and genuinely invested in our success.', name: 'Amit Patel', role: 'Director, Chemical Industry' }
+    { quote: 'Uniitic rebuilt our website and managed our SEO campaigns. Our organic leads doubled within four months. They are a truly reliable digital partner.', name: 'Rahul Mehta', role: 'Founder, Plastics Manufacturer' },
+    { quote: 'From branding to packaging, their design team understood our vision instantly. The new brand identity completely changed how our customers see us.', name: 'Priya Sharma', role: 'Marketing Head, Healthcare Brand' },
+    { quote: 'Their custom ERP software streamlined our entire daily operation. The team is professional, highly responsive, and genuinely invested in our success.', name: 'Amit Patel', role: 'Director, Chemical Industry' }
   ];
 
 
@@ -549,7 +549,7 @@ const HomePage = () => {
             <motion.div {...fadeUp} className="text-center mb-16">
               <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">Testimonials</p>
               <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
-                What our clients say
+                Real results for growing brands
               </h2>
             </motion.div>
 
@@ -595,8 +595,8 @@ const HomePage = () => {
               transition={{ duration: 0.8 }}
               className="text-center"
             >
-              <h2 className="text-5xl md:text-7xl font-extrabold mb-6" style={{ letterSpacing: '-0.02em' }} aria-label="LET'S WORK TOGETHER">
-                {['LET\'S WORK', 'TOGETHER'].map((line, lineIdx) => (
+              <h2 className="text-5xl md:text-7xl font-extrabold mb-6" style={{ letterSpacing: '-0.02em' }} aria-label="Let's build your next digital product">
+                {['Let\'s build', 'your next', 'digital product'].map((line, lineIdx) => (
                   <span key={lineIdx} className="block">
                     {line.split('').map((char, i) => (
                       <motion.span
@@ -615,7 +615,7 @@ const HomePage = () => {
                 ))}
               </h2>
               <p className="text-lg text-white/60 max-w-xl mx-auto mb-8">
-                Tell us about your project and we'll get back to you within one business day.
+                Tell us about your project and our team will get back to you within one business day.
               </p>
               <a
                 href="mailto:info@uniitictechnolabs.com"
