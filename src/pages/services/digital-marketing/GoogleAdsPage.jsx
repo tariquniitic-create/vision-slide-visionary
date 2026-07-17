@@ -34,6 +34,8 @@ const GoogleAdsPage = () => {
       capabilitiesDescription="The exact campaign types and tracking methods we use to turn your ad budget into measurable revenue."
       whyChooseTitle="Why choose our Google Ads services?"
       whyDescription="We focus completely on building and managing campaigns that maximize your sales while keeping your cost per lead as low as possible."
+      ctaTitle="Ready to scale your sales?"
+      ctaDescription="Tell us what you want to achieve, and we will show you how targeted ads can grow your revenue quickly."
       breadcrumbs={[
         { label: 'Services', path: '/#services' },
         { label: 'Digital Marketing', path: '/services/digital-marketing' }
