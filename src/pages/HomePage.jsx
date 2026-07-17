@@ -32,44 +32,44 @@ const HomePage = () => {
     {
       icon: Globe,
       title: 'Website Development',
-      description: 'Fast, responsive, SEO-ready websites — from static sites to custom e-commerce & WordPress.',
+      description: 'Fast & SEO-friendly websites. We build everything from basic landing pages tocomplex e-commerce stores.',
       path: '/services/website-development',
       span: 'lg:col-span-2'
     },
     {
       icon: Code2,
       title: 'Software Development',
-      description: 'Custom software, ERP, and SaaS products engineered to scale with your business.',
+      description: 'Custom software & SaaS platforms built specifically to help your business run smoothly and scale.',
       path: '/services/software-development'
     },
     {
       icon: Smartphone,
       title: 'App Development',
-      description: 'Native & cross-platform mobile apps — Android, iOS, React Native and Flutter.',
+      description: 'High-performing mobile apps for both Android & iOS built to give users a flawless experience.',
       path: '/services/app-development'
     },
     {
       icon: Palette,
       title: 'Branding',
-      description: 'Logos, brand kits, brochures and packaging that make you unforgettable.',
+      description: 'Memorable logos & complete brand identity kits that make your business stand out instantly.',
       path: '/services/branding'
     },
     {
       icon: Megaphone,
       title: 'Digital Marketing',
-      description: 'SEO, Google & Meta ads and social media that drive measurable growth.',
+      description: 'Data-driven SEO & paid ad campaigns designed to bring you real traffic & revenue',
       path: '/services/digital-marketing'
     },
     {
       icon: Printer,
       title: 'Printing',
-      description: 'Visiting cards, NFC cards, standees, banners and corporate brand printing.',
+      description: 'High-quality physical marketing materials including smart NFC business cards, large banners, & custom standees.',
       path: '/services/printing'
     },
     {
       icon: Boxes,
       title: 'Exhibition Stall',
-      description: '3D stall designing, fabrication and exhibition panels that command attention.',
+      description: 'Custom 3D stall designs & full fabrication setups that grab attention at any trade show.',
       path: '/services/exhibition-stall',
       span: 'lg:col-span-2'
     }
@@ -83,18 +83,18 @@ const HomePage = () => {
   ];
 
   const advantages = [
-    { icon: Rocket, title: 'Fast delivery', description: 'Agile sprints and clear milestones keep your project shipping on time.' },
-    { icon: ShieldCheck, title: 'Reliable & secure', description: 'Production-grade code, best practices and security baked in from day one.' },
-    { icon: Zap, title: 'Modern tech stack', description: 'We build with the latest tools to keep your product future-proof.' },
-    { icon: Clock, title: 'Dedicated support', description: 'A partner that stays with you long after launch.' }
+    { icon: Rocket, title: 'Fast delivery', description: 'Clear timelines so your project launches right on schedule.' },
+    { icon: ShieldCheck, title: 'Reliable & secure', description: 'Safe and stable code to protect your business data.' },
+    { icon: Zap, title: 'Modern tech stack', description: 'We use the latest tools to keep you ahead.' },
+    { icon: Clock, title: 'Dedicated support', description: 'A reliable team ready to help after your launch.' }
   ];
 
   const industries = [
-    { icon: Factory, name: 'Plastic Industry', description: 'Digital solutions for plastic manufacturing and processing.', path: '/services/industry/plastic-industry' },
-    { icon: Recycle, name: 'Rotomoulding Industry', description: 'Tailored software for rotomoulding operations.', path: '/services/industry/rotomoulding-industry' },
-    { icon: FlaskConical, name: 'Chemical Industry', description: 'Compliant, secure platforms for chemical businesses.', path: '/services/industry/chemical-industry' },
-    { icon: HeartPulse, name: 'Health Care Industry', description: 'Secure portals and apps for healthcare providers.', path: '/services/industry/health-care-industry' },
-    { icon: Building2, name: 'Real Estate Industry', description: 'Property management, CRM and sales analytics.', path: '/services/industry/real-estate-industry' }
+    { icon: Factory, name: 'Plastic Industry', description: 'Custom digital tools for manufacturing & processing plants.', path: '/services/industry/plastic-industry' },
+    { icon: Recycle, name: 'Rotomoulding Industry', description: 'Specialized software to streamline your daily rotomoulding operations.', path: '/services/industry/rotomoulding-industry' },
+    { icon: FlaskConical, name: 'Chemical Industry', description: 'Secure & compliant platforms built for chemical distributors.', path: '/services/industry/chemical-industry' },
+    { icon: HeartPulse, name: 'Health Care Industry', description: 'Safe patient portals & applications for medical providers.', path: '/services/industry/health-care-industry' },
+    { icon: Building2, name: 'Real Estate Industry', description: 'Property management tools and CRM systems for growing agencies.', path: '/services/industry/real-estate-industry' }
   ];
 
 
@@ -248,7 +248,7 @@ const HomePage = () => {
               className="inline-flex items-center gap-2 px-4 py-2 mb-8 rounded-full border border-accent/30 bg-accent/10 text-accent text-sm font-medium backdrop-blur-sm"
             >
               <Sparkles className="w-4 h-4" />
-              Your end-to-end digital transformation partner
+              The Web Development & Digital Marketing Agency Ahmedabad Trusts.
             </motion.div>
 
             <motion.h1
@@ -271,8 +271,7 @@ const HomePage = () => {
               transition={{ duration: 0.8, delay: 0.25 }}
               className="text-lg md:text-2xl text-white/70 max-w-3xl mx-auto leading-relaxed mb-12"
             >
-              We design, build and grow digital products — websites, software, apps,
-              branding and marketing — all under one roof.
+              We build custom websites, apps, and software. Then we use SEO and performance marketing to put them in front of your customers. Everything you need to grow is right here.
             </motion.p>
 
             <motion.div
@@ -340,13 +339,12 @@ const HomePage = () => {
         <section id="services" className="py-24 bg-background relative">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <motion.div {...fadeUp} className="text-center mb-16">
-              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">What we do</p>
+              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">OUR SERVICES</p>
               <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
-                One team for every digital need
+                One team for all your digital needs
               </h2>
               <p className="text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">
-                From the first line of code to the final printed banner — explore the full
-                range of services that power your brand.
+                We take care of everything from custom coding to final printed materials. Browse the services that will build and grow your brand.
               </p>
             </motion.div>
 
@@ -397,12 +395,12 @@ const HomePage = () => {
           <div className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-accent/5 rounded-full blur-[120px]" />
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
             <motion.div {...fadeUp} className="text-center mb-16">
-              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">Industries we serve</p>
+              <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">INDUSTRIES WE SERVE</p>
               <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
-                Tailored solutions for every sector
+                Custom digital solutions for your sector
               </h2>
               <p className="text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">
-                Deep domain expertise across the industries that power modern business.
+                We build specialized software and websites for the industries driving today's market.
               </p>
             </motion.div>
 
@@ -450,7 +448,7 @@ const HomePage = () => {
             <motion.div {...fadeUp} className="text-center mb-16">
               <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">Why Uniitic</p>
               <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
-                Built for results, not just looks
+                We build digital products that actually perform
               </h2>
             </motion.div>
 
@@ -484,10 +482,10 @@ const HomePage = () => {
             <motion.div {...fadeUp} className="text-center mb-16">
               <p className="text-accent font-bold mb-4 tracking-wider uppercase text-sm">How we work</p>
               <h2 className="text-4xl md:text-5xl font-bold text-white mb-6" style={{ letterSpacing: '-0.02em' }}>
-                A smooth workflow, every project
+                A clear process for every project
               </h2>
               <p className="text-xl text-white/60 max-w-2xl mx-auto leading-relaxed">
-                A systematic, transparent process that turns your idea into measurable results.
+                A simple and transparent workflow that turns your ideas into a fully functioning digital reality.
               </p>
             </motion.div>
 
