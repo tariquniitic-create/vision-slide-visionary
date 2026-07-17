@@ -5,12 +5,12 @@ import { MapPin, Star, Navigation, Building, Users, Search } from 'lucide-react'
 
 const LocalSeoServicePage = () => {
   const features = [
-    { icon: MapPin, title: 'Google My Business', description: 'Complete optimization and management of your GMB profile to dominate the local map pack.' },
-    { icon: Building, title: 'Local Citations', description: 'Consistent NAP (Name, Address, Phone) syndication across top-tier local directories and aggregators.' },
-    { icon: Navigation, title: 'Local Link Building', description: 'Securing relevant backlinks from local businesses, news outlets, and community organizations.' },
-    { icon: Star, title: 'Review Management', description: 'Strategies to generate authentic customer reviews and professional responses to build local trust.' },
-    { icon: Search, title: 'Local Keyword Targeting', description: 'Optimizing your website content for geo-specific search queries and "near me" searches.' },
-    { icon: Users, title: 'Community Engagement', description: 'Leveraging local events and sponsorships to boost local relevance and brand awareness.' }
+    { icon: MapPin, title: 'Google My Business', description: 'We fully optimize and manage your profile so you secure the top spot in the local map pack.' },
+    { icon: Building, title: 'Local Citations', description: 'We make sure your business name, address, and phone number are perfectly listed across trusted local sites.' },
+    { icon: Navigation, title: 'Local Link Building', description: 'We get trusted local websites and news outlets to link back to you to prove your authority.' },
+    { icon: Star, title: 'Review Management', description: 'We help you build a massive local reputation by generating real customer reviews and managing your responses.' },
+    { icon: Search, title: 'Local Keyword Targeting', description: 'We optimize your website specifically for the exact local terms and "near me" searches your buyers use.' },
+    { icon: Users, title: 'Community Engagement', description: 'We highlight your local events and partnerships to build neighborhood trust and drive actual foot traffic.' }
   ];
 
   const benefits = [
@@ -25,11 +25,15 @@ const LocalSeoServicePage = () => {
       title="Local SEO Services"
       metaTitle="Affordable Local SEO Services | Top Local SEO Agency"
       metaDescription="Boost your rankings with expert Google Business Profile optimization. Hire a local SEO consultant for custom multi-location & Google Maps SEO services."
-      description="Connect with customers right in your neighborhood. Our Local SEO strategies ensure your business is the top choice when locals search for your services."
+      description="Capture customers right in your own city. We put your business at the top of local search results so nearby buyers find you before they find your competitors."
       heroImage="https://images.unsplash.com/photo-1524661135-423995f22d0b"
       features={features}
       benefits={benefits}
       slug="local-seo-service"
+      sectionTitle="Key Capabilities"
+      sectionDescription="The exact steps we take to put your business at the top of local search and Google Maps."
+      whyTitle="Why choose our Local SEO services?"
+      whyDescription="We focus on one thing: getting your business to the top of local search so you can capture more foot traffic and neighborhood sales"
       breadcrumbs={[
         { label: 'Services', path: '/#services' },
         { label: 'Digital Marketing', path: '/services/digital-marketing' }
