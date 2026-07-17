@@ -14,10 +14,10 @@ const LocalSeoServicePage = () => {
   ];
 
   const benefits = [
-    'Dominate local search results and Google Maps listings',
-    'Drive highly targeted foot traffic to your physical locations',
-    'Build a strong, trustworthy reputation within your community',
-    'Capture high-intent customers searching for immediate solutions nearby'
+    'Claim the top spot on Google Maps and local search results.',
+    'Bring a steady stream of ready-to-buy customers right to your front door.',
+    'Build a massive local reputation with consistent five-star customer reviews.',
+    'Catch local buyers exactly when they search for what you sell nearby.'
   ];
 
   return (
