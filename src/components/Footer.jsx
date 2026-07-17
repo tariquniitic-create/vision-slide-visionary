@@ -40,8 +40,7 @@ const Footer = () => {
           <div>
             <img src={uniiticLogo} alt="Uniitic Technolabs" className="h-12 w-auto mb-6" />
             <p className="text-white/60 leading-relaxed text-sm mb-6">
-              Uniitic Technolabs is a digital agency offering web design, development,
-              branding, and marketing services that help businesses grow online.
+              We are a complete digital agency. We build custom websites, software, and apps while running marketing campaigns that actually grow your business.
             </p>
             <div className="flex items-center gap-3">
               {socials.map(({ icon: Icon, href, label }) => (
