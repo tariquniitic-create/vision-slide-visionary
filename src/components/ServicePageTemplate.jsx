@@ -5,6 +5,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ChevronRight, CheckCircle, ArrowRight } from 'lucide-react';
 import { optimizeImage } from '@/lib/utils.js';
+import { openQuoteForm } from '@/components/QuoteFormModal.jsx';
 
 const ServicePageTemplate = ({ 
   title, 
@@ -201,13 +202,14 @@ const ServicePageTemplate = ({
           >
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">{ctaTitle}</h2>
             <p className="text-xl text-white/60 mb-10">{ctaDescription}</p>
-            <a
-              href="/#contact"
+            <button
+              type="button"
+              onClick={() => openQuoteForm()}
               className="inline-flex items-center space-x-2 px-8 py-4 bg-accent text-accent-foreground rounded-xl font-bold text-lg hover:bg-accent/90 hover:-translate-y-1 hover:shadow-[0_8px_25px_rgba(255,255,255,0.3)] transition-all duration-300 active:scale-[0.98]"
             >
               <span>Get a Free Quotation</span>
               <ArrowRight className="w-5 h-5" />
-            </a>
+            </button>
             
             <div className="mt-12 pt-8 border-t border-white/10">
               <Link to={backLink} className="text-white/50 hover:text-white transition-colors inline-flex items-center space-x-2">

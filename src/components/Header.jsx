@@ -4,6 +4,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown, ChevronRight, Sun, Moon } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import uniiticLogo from '@/assets/uniitic-logo.svg';
+import { openQuoteForm } from '@/components/QuoteFormModal.jsx';
 import { useTheme } from '@/hooks/useTheme';
 
 const Header = () => {
