@@ -595,8 +595,8 @@ const HomePage = () => {
               transition={{ duration: 0.8 }}
               className="text-center"
             >
-              <h2 className="text-5xl md:text-7xl font-extrabold mb-6" style={{ letterSpacing: '-0.02em' }} aria-label="Let's build your next digital product">
-                {['Let\'s build', 'your next', 'digital product'].map((line, lineIdx) => (
+              <h2 className="text-5xl md:text-7xl font-extrabold mb-6" style={{ letterSpacing: '-0.02em' }} aria-label="Let's build something real.">
+                {['Let\'s build something real.'].map((line, lineIdx) => (
                   <span key={lineIdx} className="block">
                     {line.split('').map((char, i) => (
                       <motion.span
