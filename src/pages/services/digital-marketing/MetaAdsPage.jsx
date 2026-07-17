@@ -5,12 +5,12 @@ import { Target, Users, Zap, PieChart, Image as ImageIcon, Filter } from 'lucide
 
 const MetaAdsPage = () => {
   const features = [
-    { icon: ImageIcon, title: 'Creative Optimization', description: 'Designing scroll-stopping ad creatives and compelling copy that drives high click-through rates.' },
-    { icon: Users, title: 'Audience Targeting', description: 'Leveraging Meta\'s powerful demographic, interest, and behavioral data to reach your ideal customers.' },
-    { icon: Filter, title: 'Lookalike Audiences', description: 'Finding new potential customers who share similar characteristics with your best existing clients.' },
-    { icon: Zap, title: 'Conversion Campaigns', description: 'Structuring campaigns specifically designed to drive purchases, lead form fills, or app installs.' },
-    { icon: Target, title: 'Retargeting Funnels', description: 'Multi-stage ad sequences that nurture prospects from initial awareness to final conversion.' },
-    { icon: PieChart, title: 'A/B Testing', description: 'Rigorous testing of audiences, creatives, and offers to continuously improve campaign performance.' }
+    { icon: ImageIcon, title: 'Creative Optimization', description: 'We design scroll-stopping graphics and write sharp ad copy built specifically to get clicks.' },
+    { icon: Users, title: 'Audience Targeting', description: 'We use data to put your products directly in front of the exact people most likely to buy them.' },
+    { icon: Filter, title: 'Lookalike Audiences', description: 'We find new potential customers who share the exact same traits as your best existing buyers.' },
+    { icon: Zap, title: 'Conversion Campaigns', description: 'We optimize your campaigns to focus strictly on real actions: purchases, lead forms, or app installs.' },
+    { icon: Target, title: 'Retargeting Funnels', description: 'We show targeted follow-up ads to people who showed interest, bringing them back to buy.' },
+    { icon: PieChart, title: 'A/B Testing', description: 'We constantly test different images and headlines to find the absolute cheapest way to get you sales.' }
   ];
 
   const benefits = [
@@ -25,10 +25,16 @@ const MetaAdsPage = () => {
       title="Meta Ads Management"
       metaTitle="Meta Ads Agency | Certified Facebook Ads Agency"
       metaDescription="Partner with an ROI-Focused Meta Advertising Agency. We deliver expert Facebook & Instagram Ads Management services to scale your leads, sales, and revenue."
-      description="Harness the unparalleled targeting capabilities of Facebook and Instagram to scale your business with high-converting paid social campaigns."
+      description="Run profitable ad campaigns across Facebook and Instagram. We build targeted social media ads that capture attention and turn casual scrollers into paying customers."
       heroImage="https://images.unsplash.com/photo-1563986768609-322da13575f3"
       features={features}
       benefits={benefits}
+      capabilitiesTitle="Key Capabilities"
+      capabilitiesDescription="The exact strategies we use to build high-converting ad campaigns, lower your acquisition costs, and scale your brand."
+      whyTitle="Why choose our Meta Ads services?"
+      whyDescription="We focus entirely on running campaigns that reduce your customer acquisition cost and get your products noticed by the right buyers."
+      ctaTitle="Ready to scale your sales?"
+      ctaDescription="Tell us what you want to sell, and we will build a custom ad strategy to help you reach your growth targets."
       slug="meta-ads"
       breadcrumbs={[
         { label: 'Services', path: '/#services' },
