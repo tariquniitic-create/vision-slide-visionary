@@ -8,6 +8,7 @@ import Footer from '@/components/Footer.jsx';
 import WhatsAppChat from '@/components/WhatsAppChat.jsx';
 import ScrollToTopButton from '@/components/ScrollToTopButton.jsx';
 import { Toaster } from '@/components/ui/toaster';
+import QuoteFormModal from '@/components/QuoteFormModal.jsx';
 
 // HomePage is eager for the fastest initial paint (landing / LCP).
 import HomePage from '@/pages/HomePage.jsx';
@@ -165,6 +166,7 @@ function App() {
 
       <WhatsAppChat />
       <ScrollToTopButton />
+      <QuoteFormModal />
       <Toaster />
     </Router>
   );

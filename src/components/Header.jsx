@@ -4,6 +4,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown, ChevronRight, Sun, Moon } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import uniiticLogo from '@/assets/uniitic-logo.svg';
+import { openQuoteForm } from '@/components/QuoteFormModal.jsx';
 import { useTheme } from '@/hooks/useTheme';
 
 const Header = () => {
@@ -272,9 +273,9 @@ const Header = () => {
             >
               {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
             </button>
-            <Link to="/contact" className="px-6 py-2.5 bg-accent text-accent-foreground rounded-lg font-semibold text-sm hover:bg-accent/90 hover:-translate-y-0.5 hover:shadow-[0_4px_14px_rgba(255,255,255,0.3)] transition-all duration-200 active:scale-[0.98]">
+            <button type="button" onClick={() => openQuoteForm()} className="px-6 py-2.5 bg-accent text-accent-foreground rounded-lg font-semibold text-sm hover:bg-accent/90 hover:-translate-y-0.5 hover:shadow-[0_4px_14px_rgba(255,255,255,0.3)] transition-all duration-200 active:scale-[0.98]">
               Get Quotation
-            </Link>
+            </button>
           </div>
 
           <div className="md:hidden flex items-center gap-2">
@@ -399,9 +400,9 @@ const Header = () => {
                 </Link>
               ))}
               
-              <Link to="/contact" onClick={() => setIsMobileMenuOpen(false)} className="block w-full px-6 py-3 bg-accent text-accent-foreground rounded-lg font-semibold text-sm text-center hover:bg-accent/90 transition-colors mt-6">
+              <button type="button" onClick={() => { setIsMobileMenuOpen(false); openQuoteForm(); }} className="block w-full px-6 py-3 bg-accent text-accent-foreground rounded-lg font-semibold text-sm text-center hover:bg-accent/90 transition-colors mt-6">
                 Get Quotation
-              </Link>
+              </button>
             </div>
           </motion.div>
         )}
