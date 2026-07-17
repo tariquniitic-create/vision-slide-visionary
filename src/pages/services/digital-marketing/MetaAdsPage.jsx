@@ -14,10 +14,10 @@ const MetaAdsPage = () => {
   ];
 
   const benefits = [
-    'Reach highly specific demographic segments with precision',
-    'Generate cost-effective leads and e-commerce sales',
-    'Build massive brand awareness through visual storytelling',
-    'Re-engage lost website visitors with compelling offers'
+    'Put your ads in front of highly specific buyers based on their interests and behaviors.',
+    'Generate a steady stream of low-cost leads and scalable e-commerce sales.',
+    'Build massive brand awareness using high-performing video and image ads.',
+    'Bring back lost website visitors by targeting them with irresistible follow-up offers.'
   ];
 
   return (
