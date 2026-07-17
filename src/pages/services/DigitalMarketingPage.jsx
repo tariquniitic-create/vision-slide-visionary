@@ -7,49 +7,49 @@ import { Search, Target, Share2, FileText, Mail, BarChart, MapPin, MousePointerC
 
 const DigitalMarketingPage = () => {
   const features = [
-    { icon: Search, title: 'SEO Optimization', description: 'Enhance your organic search visibility and drive highly targeted traffic to your website through proven optimization techniques.' },
-    { icon: Target, title: 'Search Engine Marketing', description: 'Maximize your ROI with data-driven paid advertising campaigns across major search engines.' },
-    { icon: Share2, title: 'Social Media Marketing', description: 'Build a strong community and engage with your audience effectively across all relevant social platforms.' },
-    { icon: FileText, title: 'Content Marketing', description: 'Create compelling, valuable content that resonates with your target audience and establishes brand authority.' },
-    { icon: Mail, title: 'Email Marketing', description: 'Nurture leads and drive conversions through personalized, automated email campaigns and newsletters.' },
-    { icon: BarChart, title: 'Analytics & Reporting', description: 'Make informed decisions based on comprehensive data analysis and transparent performance reporting.' }
+    { icon: Search, title: 'SEO Optimization', description: 'Get found organically on Google by the exact people searching for what you sell.' },
+    { icon: Target, title: 'Search Engine Marketing', description: 'Run highly profitable paid search campaigns that put your offers at the very top.' },
+    { icon: Share2, title: 'Social Media Marketing', description: 'Turn casual scrollers into paying customers with active and engaging brand profiles.' },
+    { icon: FileText, title: 'Content Marketing', description: 'Publish articles and copy that build instant trust and position you as the expert.' },
+    { icon: Mail, title: 'Email Marketing', description: 'Automate your follow-ups to turn warm leads into sales directly through their inbox.' },
+    { icon: BarChart, title: 'Analytics & Reporting', description: 'Know exactly where your money is going with clear and simple performance tracking' }
   ];
 
   const benefits = [
-    'Maximize Return on Investment (ROI) with targeted campaigns',
-    'Significantly increase brand visibility across digital channels',
-    'Enhance direct customer engagement and brand loyalty',
-    'Generate high-quality leads and improve conversion rates'
+    'Run highly targeted campaigns that bring a massive return on your investment.',
+    'Get your brand seen across the platforms where your buyers actually hang out.',
+    'Build a loyal audience that keeps coming back to buy from you again.',
+    'Drive a steady flow of high-quality leads directly to your sales team.'
   ];
 
   const subServices = [
     {
       title: 'SEO Services',
-      description: 'Climb search rankings and drive organic traffic.',
+      description: 'Rank higher on Google and multiply your organic website traffic.',
       icon: Search,
       path: '/services/digital-marketing/seo-service'
     },
     {
       title: 'Local SEO',
-      description: 'Dominate local search and Google Maps listings.',
+      description: 'Capture nearby customers by dominating Google Maps and local search',
       icon: MapPin,
       path: '/services/digital-marketing/local-seo-service'
     },
     {
       title: 'Google Ads',
-      description: 'High-intent search and display advertising.',
+      description: 'Put your business directly in front of high-intent buyers.',
       icon: MousePointerClick,
       path: '/services/digital-marketing/google-ads'
     },
     {
       title: 'Social Media Management',
-      description: 'Build community and engage your audience.',
+      description: 'Grow a loyal audience and build a brand people trust.',
       icon: Share2,
       path: '/services/digital-marketing/social-media-management'
     },
     {
       title: 'Meta Ads',
-      description: 'Targeted campaigns on Facebook and Instagram.',
+      description: 'Run profitable Facebook and Instagram campaigns that convert fast.',
       icon: Target,
       path: '/services/digital-marketing/meta-ads'
     }
@@ -60,7 +60,7 @@ const DigitalMarketingPage = () => {
       title="Digital Marketing"
       metaTitle="Best Digital Marketing Company | Top Services"
       metaDescription="Grow with a top digital marketing agency. We offer 360 digital marketing services in Gujarat & India to boost your creative digital strategy."
-      description="Drive growth and establish a dominant online presence with our data-driven digital marketing strategies tailored to your unique business objectives."
+      description="Get your brand seen by the exact right people. We run data-backed marketing campaigns that drive actual revenue."
       heroImage="https://images.unsplash.com/photo-1625296276703-3fbc924f07b5"
       features={features}
       benefits={benefits}
@@ -71,7 +71,7 @@ const DigitalMarketingPage = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Specialized Digital Marketing Services</h2>
-            <p className="text-white/60 max-w-2xl mx-auto">Explore our focused marketing disciplines designed to target specific channels and drive maximum ROI.</p>
+            <p className="text-white/60 max-w-2xl mx-auto">We focus strictly on the channels that bring in ready-to-buy customers and scale your business.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

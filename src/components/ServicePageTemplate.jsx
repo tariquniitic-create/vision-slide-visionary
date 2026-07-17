@@ -98,8 +98,8 @@ const ServicePageTemplate = ({
         <section className="py-24 relative">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Key Capabilities</h2>
-              <p className="text-white/60 max-w-2xl mx-auto">Comprehensive solutions tailored to elevate your business in the digital landscape.</p>
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Complete Marketing Capabilities</h2>
+              <p className="text-white/60 max-w-2xl mx-auto">The exact tools and strategies we use to drive traffic, capture leads, and grow your revenue.</p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -137,10 +137,10 @@ const ServicePageTemplate = ({
                 transition={{ duration: 0.6 }}
               >
                 <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-                  Why choose our {title} services?
+                  Why choose our digital marketing agency?
                 </h2>
                 <p className="text-lg text-white/70 mb-8 leading-relaxed">
-                  We focus on delivering measurable results that align with your core business objectives, ensuring a high return on investment.
+                  We care about one thing: making sure your marketing budget brings back more money than you spend.
                 </p>
                 
                 <div className="space-y-4">
@@ -193,13 +193,13 @@ const ServicePageTemplate = ({
             transition={{ duration: 0.8 }}
             className="max-w-3xl mx-auto"
           >
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">Ready to start your project?</h2>
-            <p className="text-xl text-white/60 mb-10">Let's discuss how our {title.toLowerCase()} services can help achieve your goals.</p>
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">Ready to scale your brand?</h2>
+            <p className="text-xl text-white/60 mb-10">Tell us what you want to achieve, and we will build the exact marketing plan to get you there.</p>
             <a
               href="/#contact"
               className="inline-flex items-center space-x-2 px-8 py-4 bg-accent text-accent-foreground rounded-xl font-bold text-lg hover:bg-accent/90 hover:-translate-y-1 hover:shadow-[0_8px_25px_rgba(255,255,255,0.3)] transition-all duration-300 active:scale-[0.98]"
             >
-              <span>Get Quotation</span>
+              <span>Get a Free Quotation</span>
               <ArrowRight className="w-5 h-5" />
             </a>
             
