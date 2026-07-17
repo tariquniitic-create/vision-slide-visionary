@@ -38,6 +38,8 @@ const LocalSeoServicePage = () => {
       sectionDescription="The exact steps we take to put your business at the top of local search and Google Maps."
       whyTitle="Why choose our Local SEO services?"
       whyDescription="We focus on one thing: getting your business to the top of local search so you can capture more foot traffic and neighborhood sales"
+      ctaTitle="Ready to dominate your local market?"
+      ctaDescription="Tell us about your business and we will show you exactly how to capture more local traffic today."
       breadcrumbs={[
         { label: 'Services', path: '/#services' },
         { label: 'Digital Marketing', path: '/services/digital-marketing' }
