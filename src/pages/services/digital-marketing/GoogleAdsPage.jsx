@@ -14,10 +14,10 @@ const GoogleAdsPage = () => {
   ];
 
   const benefits = [
-    'Generate immediate, highly qualified traffic and leads',
-    'Control your budget with precise targeting and bidding strategies',
-    'Achieve measurable ROI with transparent conversion tracking',
-    'Scale your campaigns quickly as your business grows'
+    'Bring immediate, high-intent traffic and buyers to your website from day one.',
+    'Maintain total control over your budget with smart, optimized bidding tactics.',
+    'Track every conversion transparently so you see exactly how much profit you make.',
+    'Scale your ad campaigns efficiently to match your business growth.'
   ];
 
   return (
