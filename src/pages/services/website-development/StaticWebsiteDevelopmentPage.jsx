@@ -14,10 +14,10 @@ const StaticWebsiteDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Keep your visitors engaged with a clean, modern design that is easy to navigate.',
-    'Turn more visitors into paying customers with instant load times and clear layouts.',
-    'Build your site on a solid foundation so it easily scales up as your business grows.',
-    'Stay ahead of your local competitors using the latest, most reliable coding frameworks.'
+    'Launch your new website in days instead of waiting weeks or months.',
+    'Save money every single month by completely cutting out expensive server costs.',
+    'Keep buyers on your page with text and images that load the second they click.',
+    'Protect your business completely from database hacks and sudden website crashes.'
   ];
 
   return (
