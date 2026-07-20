@@ -326,7 +326,7 @@ const HomePage = () => {
                 </div>
               ))}
             </div>
-            <span className="text-sm text-white/60 font-medium group-hover:text-white transition-colors duration-300">Trusted by 200+ brands</span>
+            <span className="text-sm text-white/60 font-medium group-hover:text-white transition-colors duration-300">{homeHero.trustedByLabel}</span>
           </motion.div>
 
         </section>
