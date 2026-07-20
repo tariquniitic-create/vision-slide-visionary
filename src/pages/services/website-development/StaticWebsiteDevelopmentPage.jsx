@@ -5,19 +5,19 @@ import { Zap, Shield, DollarSign, Search, FileCode, MonitorSmartphone } from 'lu
 
 const StaticWebsiteDevelopmentPage = () => {
   const features = [
-    { icon: Zap, title: 'Lightning Fast Loading', description: 'Pre-rendered HTML files ensure near-instant page loads, improving user experience and retention.' },
-    { icon: Search, title: 'SEO Optimized', description: 'Clean code structure and fast loading times give static sites a natural advantage in search rankings.' },
-    { icon: Shield, title: 'Maximum Security', description: 'With no database to hack and no server-side scripts to exploit, static sites are highly secure.' },
-    { icon: DollarSign, title: 'Cost-Effective Hosting', description: 'Requires minimal server resources, allowing for inexpensive or even free hosting solutions.' },
-    { icon: FileCode, title: 'Clean Architecture', description: 'Built with modern HTML5, CSS3, and JavaScript without bloated frameworks or plugins.' },
-    { icon: MonitorSmartphone, title: 'Fully Responsive', description: 'Flawless presentation across all devices, from desktop monitors to mobile phones.' }
+    { icon: Zap, title: 'Lightning Fast Loading', description: 'We build lightweight pages that load instantly to keep your visitors on the site.' },
+    { icon: Search, title: 'SEO Optimized', description: 'Fast load times and clean code give you a massive advantage in Google search rankings.' },
+    { icon: Shield, title: 'Maximum Security', description: 'With no backend databases to hack, your business website remains completely locked down and safe.' },
+    { icon: DollarSign, title: 'Cost-Effective Hosting', description: 'Save money every month with simple files that require incredibly cheap or even free hosting.' },
+    { icon: FileCode, title: 'Clean Architecture', description: 'We write pure, modern code from scratch without relying on slow or bloated plugins.' },
+    { icon: MonitorSmartphone, title: 'Fully Responsive', description: 'Your website will look perfect and function smoothly on every phone, tablet, and desktop.' }
   ];
 
   const benefits = [
-    'Deploy quickly with streamlined development cycles',
-    'Reduce ongoing maintenance and server costs',
-    'Provide visitors with instant access to your content',
-    'Eliminate database-related vulnerabilities and downtime'
+    'Keep your visitors engaged with a clean, modern design that is easy to navigate.',
+    'Turn more visitors into paying customers with instant load times and clear layouts.',
+    'Build your site on a solid foundation so it easily scales up as your business grows.',
+    'Stay ahead of your local competitors using the latest, most reliable coding frameworks.'
   ];
 
   return (
@@ -25,10 +25,16 @@ const StaticWebsiteDevelopmentPage = () => {
       title="Static Website Development"
       metaTitle="Custom Static Website Development Services | Hire Experts"
       metaDescription="Looking for an affordable static website design company? We deliver professional, secure, and fast static business website development to grow your brand."
-      description="Deliver your message with speed and security. Ideal for portfolios, corporate brochures, and landing pages that require fast performance and minimal maintenance."
+      description="Get a fast, secure, and affordable website. We build simple static sites perfect for business portfolios and landing pages that load instantly and never crash."
       heroImage="https://images.unsplash.com/photo-1517694712202-14dd9538aa97"
       features={features}
       benefits={benefits}
+      capabilitiesTitle="Key Capabilities"
+      capabilitiesDescription="The exact technical advantages of building a lightweight, lightning-fast static website for your business."
+      whyChooseTitle="Why choose a static website?"
+      whyChooseDescription="We focus entirely on building fast, reliable websites that look incredibly professional while keeping your monthly costs practically at zero."
+      ctaTitle="Reay to launch your new site?"
+      ctaDescription="Tell us what your business does, and we will build a lightning-fast static website that looks perfect on every device."
       slug="static-website-development"
       breadcrumbs={[
         { label: 'Services', path: '/#services' },
