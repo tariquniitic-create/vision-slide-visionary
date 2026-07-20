@@ -2,8 +2,10 @@ import React, { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MessageCircle, X, Send, Phone } from 'lucide-react';
 import { supabase } from '@/integrations/supabase/client';
+import { siteContent } from '@/content/site';
 
-const PHONE = '919998009105';
+const PHONE = siteContent.contact.whatsappNumber;
+const PRIMARY_PHONE_LABEL = siteContent.contact.phones[0]?.label ?? '';
 
 const quickReplies = [
   'I want a website',
@@ -47,13 +49,13 @@ const WhatsAppChat = () => {
 
       const reply =
         (!error && data?.reply) ||
-        "Sorry, I'm having trouble right now. Please call us at +91 99980 09105.";
+        `Sorry, I'm having trouble right now. Please call us at ${PRIMARY_PHONE_LABEL}.`;
 
       setMessages((prev) => [...prev, { role: 'assistant', content: reply }]);
     } catch {
       setMessages((prev) => [
         ...prev,
-        { role: 'assistant', content: "Sorry, I'm having trouble right now. Please call us at +91 99980 09105." },
+        { role: 'assistant', content: `Sorry, I'm having trouble right now. Please call us at ${PRIMARY_PHONE_LABEL}.` },
       ]);
     } finally {
       setIsSending(false);
@@ -159,7 +161,7 @@ const WhatsAppChat = () => {
               href={`tel:+${PHONE}`}
               className="flex items-center justify-center gap-2 py-2.5 text-xs text-white/60 hover:text-white border-t border-white/10 transition-colors"
             >
-              <Phone size={13} /> Prefer to talk? Call +91 99980 09105
+              <Phone size={13} /> Prefer to talk? Call {PRIMARY_PHONE_LABEL}
             </a>
           </motion.div>
         )}
