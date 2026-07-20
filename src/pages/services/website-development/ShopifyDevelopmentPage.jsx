@@ -14,10 +14,10 @@ const ShopifyDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Launch a reliable, secure store backed by enterprise-grade hosting',
-    'Manage your entire retail operation from a single, intuitive dashboard',
-    'Reach customers wherever they are through social and marketplace integrations',
-    'Scale from your first sale to millions in revenue without changing platforms'
+    'Get a completely secure, fast-loading store that never crashes, even on your biggest sale days.',
+    'Manage all your products, customer orders, and shipping from one incredibly simple dashboard.',
+    'Sell your products effortlessly across Facebook, Instagram, and Google at the exact same time.',
+    'Build on a rock-solid platform that easily grows with you from your very first sale to your millionth.'
   ];
 
   return (
