@@ -13,6 +13,9 @@ import ProjectCard from '@/components/ProjectCard.jsx';
 import ClientLogos from '@/components/ClientLogos.jsx';
 import ProjectModal from '@/components/ProjectModal.jsx';
 import { optimizeImage } from '@/lib/utils.js';
+import { siteContent } from '@/content/site';
+
+const { homeHero, homeStats } = siteContent;
 
 const HomePage = () => {
   const [selectedProject, setSelectedProject] = useState(null);
@@ -75,12 +78,7 @@ const HomePage = () => {
     }
   ];
 
-  const stats = [
-    { value: '200+', label: 'Brands served' },
-    { value: '7', label: 'Service verticals' },
-    { value: '10+', label: 'Years of expertise' },
-    { value: '98%', label: 'Client retention' }
-  ];
+  const stats = homeStats;
 
   const advantages = [
     { icon: Rocket, title: 'Fast delivery', description: 'Clear timelines so your project launches right on schedule.' },
