@@ -29,6 +29,12 @@ const DynamicWebsiteDevelopmentPage = () => {
       heroImage="https://images.unsplash.com/photo-1555066931-4365d14bab8c"
       features={features}
       benefits={benefits}
+      capabilitiesTitle="Key Capabilities"
+      capabilitiesDescription="The exact backend features we build to ensure your custom web application runs smoothly, securely, and completely hands-free."
+      whyChooseTitle="Why choose a dynamic website?"
+      whyChooseDescription="We focus entirely on building powerful web platforms that automate your heavy lifting and make managing your daily business operations incredibly easy."
+      ctaTitle="Ready to build your web platform?"
+      ctaDescription="Tell us about the bottlenecks in your business, and we will build a custom dynamic website to solve them."
       slug="dynamic-website-development"
       breadcrumbs={[
         { label: 'Services', path: '/#services' },
