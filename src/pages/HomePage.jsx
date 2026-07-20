@@ -246,7 +246,7 @@ const HomePage = () => {
               className="inline-flex items-center gap-2 px-4 py-2 mb-8 rounded-full border border-accent/30 bg-accent/10 text-accent text-sm font-medium backdrop-blur-sm"
             >
               <Sparkles className="w-4 h-4" />
-              The Web Development & Digital Marketing Agency Ahmedabad Trusts.
+              {homeHero.eyebrow}
             </motion.div>
 
             <motion.h1
@@ -256,10 +256,10 @@ const HomePage = () => {
               className="font-extrabold text-white leading-[0.95] mb-8"
               style={{ fontSize: 'clamp(3rem, 11vw, 9rem)', letterSpacing: '-0.03em' }}
             >
-              Uniitic
+              {homeHero.titleLine1}
               <br />
               <span className="bg-gradient-to-r from-accent via-white to-accent bg-[length:200%_auto] bg-clip-text text-transparent">
-                Technolabs
+                {homeHero.titleLine2}
               </span>
             </motion.h1>
 
@@ -269,7 +269,7 @@ const HomePage = () => {
               transition={{ duration: 0.8, delay: 0.25 }}
               className="text-lg md:text-2xl text-white/70 max-w-3xl mx-auto leading-relaxed mb-12"
             >
-              We build custom websites, apps, and software. Then we use SEO and performance marketing to put them in front of your customers. Everything you need to grow is right here.
+              {homeHero.subtitle}
             </motion.p>
 
             <motion.div
@@ -279,17 +279,17 @@ const HomePage = () => {
               className="flex flex-col sm:flex-row items-center justify-center gap-4"
             >
               <a
-                href="#services"
+                href={homeHero.primaryCta.href}
                 className="inline-flex items-center gap-2 px-8 py-4 bg-accent text-accent-foreground rounded-xl font-bold text-lg hover:bg-accent/90 hover:-translate-y-1 hover:shadow-[0_8px_30px_hsl(var(--accent)/0.45)] transition-all duration-300 active:scale-[0.98] group"
               >
-                <span>Explore our services</span>
+                <span>{homeHero.primaryCta.label}</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
               </a>
               <a
-                href="#contact"
+                href={homeHero.secondaryCta.href}
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-bold text-lg border border-white/15 text-white hover:border-accent hover:text-accent hover:-translate-y-1 transition-all duration-300"
               >
-                Get a quotation
+                {homeHero.secondaryCta.label}
               </a>
             </motion.div>
 
