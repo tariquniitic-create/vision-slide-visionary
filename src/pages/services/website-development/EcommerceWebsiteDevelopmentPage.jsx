@@ -14,10 +14,10 @@ const EcommerceWebsiteDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Increase online sales with an optimized, frictionless checkout process',
-    'Manage thousands of products efficiently with robust backend tools',
-    'Build customer trust through secure, reliable payment processing',
-    'Gain actionable insights from detailed purchasing analytics'
+    'Stop losing sales at the finish line with a fast checkout process that is incredibly easy to use.',
+    'Easily manage thousands of products, update prices, and track your inventory in just a few clicks.',
+    'Build instant trust with your buyers by offering completely secure, locked-down payment options.',
+    'See exactly which products are making you the most profit with simple, clear daily sales reports.'
   ];
 
   return (
