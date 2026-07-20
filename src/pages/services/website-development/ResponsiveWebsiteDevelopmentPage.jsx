@@ -14,10 +14,10 @@ const ResponsiveWebsiteDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Capture traffic from the growing majority of mobile web users',
-    'Improve search engine rankings with Google\'s mobile-first indexing',
-    'Provide a consistent brand experience across all devices',
-    'Reduce development costs by maintaining a single codebase'
+    'Stop losing sales from mobile users who bounce off slow, poorly formatted pages.',
+    'Rank significantly higher on Google because their algorithm strongly rewards mobile-friendly websites.',
+    'Give your customers a perfectly smooth, trustworthy experience whether they use a phone or a laptop.',
+    'Save money by building and paying for just one single website that works flawlessly across every device.'
   ];
 
   return (
