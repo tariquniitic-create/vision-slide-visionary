@@ -31,10 +31,10 @@ const WebsiteDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Deliver exceptional user experiences that keep visitors engaged',
-    'Improve conversion rates with intuitive navigation and fast load times',
-    'Ensure long-term scalability as your business grows',
-    'Maintain a competitive edge with modern web technologies'
+    'Keep your visitors engaged with a clean, modern design that is easy to navigate.',
+    'Turn more visitors into paying customers with instant load times and clear layouts.',
+    'Build your site on a solid foundation so it easily scales up as your business grows.',
+    'Stay ahead of your local competitors using the latest, most reliable coding frameworks.'
   ];
 
   const subServices = [
