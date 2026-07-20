@@ -14,10 +14,10 @@ const DynamicWebsiteDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Provide personalized experiences for different user segments',
-    'Manage large volumes of data and complex business operations',
-    'Update content easily through connected management portals',
-    'Scale functionality as your organizational needs grow'
+    'Give every single user or employee a personalized dashboard tailored strictly to their needs.',
+    'Easily manage massive amounts of data and run complex business operations without your site crashing.',
+    'Update your text, images, and inventory instantly using a simple, custom-built admin portal.',
+    'Add new features and handle huge spikes in traffic seamlessly as your company scales up.'
   ];
 
   return (
