@@ -14,10 +14,10 @@ const CustomSoftwareDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Instantly stand out from local competitors who are all using the exact same cheap templates.',
-    'Own 100% of your website and its code without paying expensive monthly licensing fees.',
-    'Save hundreds of hours by building custom tools that automate your exact daily tasks.',
-    'Easily add new features and handle more traffic exactly when your business needs to grow.'
+    'Stop trying to force your team to use confusing apps and get a system built for exactly how they work.',
+    'Dominate your competitors by owning completely unique business tools they simply cannot access.',
+    'Stop wasting thousands of dollars every single year paying for expensive monthly software subscriptions.',
+    'Keep total control of your own platform and easily add new features the moment your business grows.'
   ];
 
   return (
