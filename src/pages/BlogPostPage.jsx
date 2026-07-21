@@ -1,9 +1,10 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { Calendar, Clock, User, ArrowLeft, ArrowRight, Share2, Linkedin } from 'lucide-react';
-import { blogPosts, getPostBySlug } from '@/content/blogPosts';
+import { supabase } from '@/integrations/supabase/client';
+
 
 const renderBlock = (block, i) => {
   if (block.type === 'h2') {
