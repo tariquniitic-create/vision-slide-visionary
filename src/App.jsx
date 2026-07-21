@@ -1,6 +1,6 @@
 
 import React, { Suspense, lazy } from 'react';
-import { Route, Routes, BrowserRouter as Router } from 'react-router-dom';
+import { Route, Routes, BrowserRouter as Router, useLocation } from 'react-router-dom';
 import ScrollToTop from './components/ScrollToTop.jsx';
 import Hreflang from '@/components/Hreflang.jsx';
 import Header from '@/components/Header.jsx';
@@ -88,12 +88,14 @@ const ChemicalIndustryPage = lazy(() => import('@/pages/services/industry/Chemic
 const HealthCareIndustryPage = lazy(() => import('@/pages/services/industry/HealthCareIndustryPage.jsx'));
 const RealEstateIndustryPage = lazy(() => import('@/pages/services/industry/RealEstateIndustryPage.jsx'));
 
-function App() {
+function AppShell() {
+  const location = useLocation();
+  const isAdmin = location.pathname.startsWith('/admin');
   return (
-    <Router>
+    <>
       <ScrollToTop />
-      <Hreflang />
-      <Header />
+      {!isAdmin && <Hreflang />}
+      {!isAdmin && <Header />}
       <Suspense fallback={<div className="min-h-screen bg-background" aria-busy="true" />}>
         <Routes>
           <Route path="/" element={<HomePage />} />
@@ -177,12 +179,19 @@ function App() {
           <Route path="/services/industry/real-estate-industry" element={<RealEstateIndustryPage />} />
         </Routes>
       </Suspense>
-      <Footer />
-
-      <WhatsAppChat />
-      <ScrollToTopButton />
-      <QuoteFormModal />
+      {!isAdmin && <Footer />}
+      {!isAdmin && <WhatsAppChat />}
+      {!isAdmin && <ScrollToTopButton />}
+      {!isAdmin && <QuoteFormModal />}
       <Toaster />
+    </>
+  );
+}
+
+function App() {
+  return (
+    <Router>
+      <AppShell />
     </Router>
   );
 }
