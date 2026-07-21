@@ -1,4 +1,3 @@
-
 import React from 'react';
 import ServicePageTemplate from '@/components/ServicePageTemplate.jsx';
 import { Cloud, Users, RefreshCw, Lock, CreditCard, Globe } from 'lucide-react';
@@ -29,6 +28,12 @@ const SaasDevelopmentPage = () => {
       heroImage="https://images.unsplash.com/photo-1451187580459-43490279c0fa"
       features={features}
       benefits={benefits}
+      capabilitiesTitle="Key Capabilities"
+      capabilitiesDescription="The exact features we build into your SaaS product to handle thousands of users, process monthly payments, and keep data safe."
+      whyChooseTitle="Why build a SaaS product?"
+      whyChooseDescription="We focus completely on building a rock-solid platform that users actually love, so you can build a business that makes money while you sleep."
+      ctaTitle="Ready to launch your SaaS?"
+      ctaDescription="Tell us about your software idea, and we will build the exact platform you need to start getting monthly paying users."
       slug="saas-development"
       breadcrumbs={[
         { label: 'Services', path: '/#services' },
