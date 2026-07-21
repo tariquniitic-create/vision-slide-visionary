@@ -167,17 +167,17 @@ const BlogPage = () => {
           {/* 3-up row */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
             {middle.map((post) => (
-              <BlogCard key={post.slug} post={post} />
+              <BlogCard key={post.slug} post={post} aspect="aspect-square" />
             ))}
           </div>
 
           {/* Wide row: 1 small + 1 wide */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {lastRowSmall.map((post) => (
-              <BlogCard key={post.slug} post={post} />
+              <BlogCard key={post.slug} post={post} aspect="aspect-square" />
             ))}
             {wide.map((post) => (
-              <BlogCard key={post.slug} post={post} className="md:col-span-2" />
+              <BlogCard key={post.slug} post={post} className="md:col-span-2" aspect="aspect-[2/1]" />
             ))}
           </div>
 
