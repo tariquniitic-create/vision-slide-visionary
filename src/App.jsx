@@ -16,6 +16,7 @@ import HomePage from '@/pages/HomePage.jsx';
 // All other routes are code-split so they only download when visited.
 const AboutPage = lazy(() => import('@/pages/AboutPage.jsx'));
 const BlogPage = lazy(() => import('@/pages/BlogPage.jsx'));
+const BlogPostPage = lazy(() => import('@/pages/BlogPostPage.jsx'));
 const ContactPage = lazy(() => import('@/pages/ContactPage.jsx'));
 const DigitalMarketingPage = lazy(() => import('@/pages/services/DigitalMarketingPage.jsx'));
 const WebsiteDevelopmentPage = lazy(() => import('@/pages/services/WebsiteDevelopmentPage.jsx'));
@@ -94,6 +95,7 @@ function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/blog" element={<BlogPage />} />
+          <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/contact" element={<ContactPage />} />
 
           {/* Main Services */}

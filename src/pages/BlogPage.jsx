@@ -3,71 +3,10 @@ import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Calendar, ArrowRight } from 'lucide-react';
+import { blogPosts as posts } from '@/content/blogPosts';
 
 const monthBanner = 'JULY 2026';
 
-const posts = [
-  {
-    slug: 'why-your-business-needs-a-custom-website-in-2026',
-    category: 'Web Development',
-    date: 'July 3, 2026',
-    title: 'Why Your Business Needs a Custom Website in 2026',
-    excerpt:
-      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
-    featured: true,
-  },
-  {
-    slug: 'seo-vs-google-ads-which-is-better-for-your-business',
-    category: 'Digital Marketing',
-    date: 'July 6, 2026',
-    title: 'Why Your Business Needs a Custom Website in 2026',
-    excerpt:
-      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
-    featured: true,
-  },
-  {
-    slug: 'how-erp-software-saves-manufacturing-companies-hours-daily',
-    category: 'Software',
-    date: 'July 13, 2026',
-    title: 'Why Your Business Needs a Custom Website in 2026',
-    excerpt:
-      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
-  },
-  {
-    slug: 'branding-mistakes-that-quietly-kill-small-businesses',
-    category: 'Branding',
-    date: 'July 15, 2026',
-    title: 'Why Your Business Needs a Custom Website in 2026',
-    excerpt:
-      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
-  },
-  {
-    slug: 'shopify-vs-wordpress-woocommerce-for-indian-stores',
-    category: 'Ecommerce',
-    date: 'July 20, 2026',
-    title: 'Why Your Business Needs a Custom Website in 2026',
-    excerpt:
-      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
-  },
-  {
-    slug: 'exhibition-stall-design-tips-that-actually-attract-visitors',
-    category: 'Exhibition',
-    date: 'July 27, 2026',
-    title: 'Why Your Business Needs a Custom Website in 2026',
-    lastRow: true,
-    excerpt:
-      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
-  },
-  {
-    slug: 'graphics-design-that-actually-sells',
-    category: 'Graphics Design',
-    date: 'July 30, 2026',
-    title: 'Why Your Business Needs a Custom Website in 2026',
-    excerpt:
-      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
-    wide: true,
-  },
-];
 
 const BlogCard = ({ post, className = '', aspect = 'aspect-[16/9]' }) => (
   <motion.article
@@ -100,7 +39,7 @@ const BlogCard = ({ post, className = '', aspect = 'aspect-[16/9]' }) => (
             <span>{post.date.toUpperCase()}</span>
           </div>
           <Link
-            to="/contact"
+            to={`/blog/${post.slug}`}
             className="inline-flex items-center gap-1.5 text-accent text-sm font-semibold hover:gap-2.5 transition-all"
           >
             Read More <ArrowRight size={14} />
