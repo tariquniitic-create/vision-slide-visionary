@@ -27,10 +27,10 @@ const SoftwareDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Dramatically improve operational efficiency with automated workflows',
-    'Ensure system reliability with enterprise-grade architecture',
-    'Reduce long-term software costs through scalable design',
-    'Gain a competitive advantage with proprietary technological tools'
+    'Save hundreds of hours every month by completely automating your slowest daily tasks.',
+    'Run your business on a rock-solid platform that never crashes or loses your data.',
+    'Save money long-term by building exactly what you need instead of paying for expensive monthly subscriptions.',
+    'Dominate your local competitors by owning a custom system they simply do not have access to.'
   ];
 
   const subServices = [
