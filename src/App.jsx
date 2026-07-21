@@ -17,6 +17,10 @@ import HomePage from '@/pages/HomePage.jsx';
 const AboutPage = lazy(() => import('@/pages/AboutPage.jsx'));
 const BlogPage = lazy(() => import('@/pages/BlogPage.jsx'));
 const BlogPostPage = lazy(() => import('@/pages/BlogPostPage.jsx'));
+const AdminLoginPage = lazy(() => import('@/pages/admin/AdminLoginPage.jsx'));
+const AdminPostsPage = lazy(() => import('@/pages/admin/AdminPostsPage.jsx'));
+const AdminPostEditorPage = lazy(() => import('@/pages/admin/AdminPostEditorPage.jsx'));
+const AdminSettingsPage = lazy(() => import('@/pages/admin/AdminSettingsPage.jsx'));
 const ContactPage = lazy(() => import('@/pages/ContactPage.jsx'));
 const DigitalMarketingPage = lazy(() => import('@/pages/services/DigitalMarketingPage.jsx'));
 const WebsiteDevelopmentPage = lazy(() => import('@/pages/services/WebsiteDevelopmentPage.jsx'));
@@ -97,6 +101,13 @@ function App() {
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/contact" element={<ContactPage />} />
+
+          {/* Admin */}
+          <Route path="/admin/login" element={<AdminLoginPage />} />
+          <Route path="/admin" element={<AdminPostsPage />} />
+          <Route path="/admin/posts/new" element={<AdminPostEditorPage />} />
+          <Route path="/admin/posts/:id" element={<AdminPostEditorPage />} />
+          <Route path="/admin/settings" element={<AdminSettingsPage />} />
 
           {/* Main Services */}
           <Route path="/services/digital-marketing" element={<DigitalMarketingPage />} />
