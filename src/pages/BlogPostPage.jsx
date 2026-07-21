@@ -32,12 +32,48 @@ const renderBlock = (block, i) => {
 
 const BlogPostPage = () => {
   const { slug } = useParams();
-  const post = getPostBySlug(slug);
+  const [post, setPost] = useState(undefined); // undefined = loading, null = not found
+  const [related, setRelated] = useState([]);
 
-  if (!post) return <Navigate to="/blog" replace />;
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      const { data } = await supabase
+        .from('blog_posts')
+        .select('*')
+        .eq('slug', slug)
+        .eq('is_published', true)
+        .maybeSingle();
+      if (cancelled) return;
+      if (!data) { setPost(null); return; }
+      setPost({
+        slug: data.slug,
+        title: data.title,
+        category: data.category,
+        excerpt: data.excerpt,
+        author: data.author,
+        readTime: data.read_time,
+        date: new Date(data.post_date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }),
+        content: Array.isArray(data.content) ? data.content : [],
+      });
+      const { data: rel } = await supabase
+        .from('blog_posts')
+        .select('slug, title, category, excerpt')
+        .eq('is_published', true)
+        .neq('slug', slug)
+        .order('post_date', { ascending: false })
+        .limit(3);
+      if (!cancelled) setRelated(rel || []);
+    })();
+    return () => { cancelled = true; };
+  }, [slug]);
+
+  if (post === undefined) {
+    return <div className="min-h-screen bg-background flex items-center justify-center text-white/60">Loading…</div>;
+  }
+  if (post === null) return <Navigate to="/blog" replace />;
 
   const canonical = `https://uniitictechnolabs.com/blog/${post.slug}`;
-  const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
 
   const shareLinkedIn = () =>
     window.open(
