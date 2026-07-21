@@ -52,6 +52,30 @@ const BlogCard = ({ post, className = '', aspect = 'aspect-[16/9]' }) => (
 );
 
 const BlogPage = () => {
+  const [posts, setPosts] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    (async () => {
+      const { data } = await supabase
+        .from('blog_posts')
+        .select('slug, title, category, excerpt, post_date, featured, wide, last_row')
+        .eq('is_published', true)
+        .order('post_date', { ascending: false });
+      setPosts((data || []).map((p) => ({
+        slug: p.slug,
+        title: p.title,
+        category: p.category,
+        excerpt: p.excerpt,
+        date: new Date(p.post_date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }),
+        featured: p.featured,
+        wide: p.wide,
+        lastRow: p.last_row,
+      })));
+      setLoading(false);
+    })();
+  }, []);
+
   const featured = posts.filter((p) => p.featured);
   const middle = posts.filter((p) => !p.featured && !p.wide && !p.lastRow);
   const lastRowSmall = posts.filter((p) => p.lastRow);
