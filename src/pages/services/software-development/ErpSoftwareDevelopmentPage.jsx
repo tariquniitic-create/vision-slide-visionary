@@ -14,10 +14,10 @@ const ErpSoftwareDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Improve operational efficiency by eliminating redundant data entry',
-    'Reduce costs through optimized resource allocation and inventory management',
-    'Make better, faster decisions backed by real-time organizational data',
-    'Enhance collaboration across departments with a single source of truth'
+    'Stop wasting hours every single day typing the exact same information into three different spreadsheets.',
+    'Never lose track of your inventory again and stop overspending on wasted materials or lost products.',
+    'Make incredibly smart business decisions instantly based on completely accurate, live daily numbers.',
+    'Get your entire staff from sales to HR to accounting, working perfectly together on one simple platform.'
   ];
 
   return (
