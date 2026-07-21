@@ -1,11 +1,12 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Calendar, ArrowRight } from 'lucide-react';
-import { blogPosts as posts } from '@/content/blogPosts';
+import { supabase } from '@/integrations/supabase/client';
 
 const monthBanner = 'JULY 2026';
+
 
 
 const BlogCard = ({ post, className = '', aspect = 'aspect-[16/9]' }) => (
