@@ -5,12 +5,12 @@ import { Database, BarChart, Layers, Settings, Users, ShieldCheck } from 'lucide
 
 const ErpSoftwareDevelopmentPage = () => {
   const features = [
-    { icon: Layers, title: 'Integrated Business Processes', description: 'Unify your finance, HR, supply chain, and manufacturing operations into a single cohesive system.' },
-    { icon: BarChart, title: 'Real-Time Data Analytics', description: 'Gain actionable insights with live dashboards and comprehensive reporting tools.' },
-    { icon: Database, title: 'Scalable Architecture', description: 'Built to grow with your enterprise, handling increasing data volumes and user loads effortlessly.' },
-    { icon: Settings, title: 'Customizable Workflows', description: 'Tailor the system to match your exact operational procedures and approval hierarchies.' },
-    { icon: Users, title: 'Multi-Module Support', description: 'Deploy specific modules as needed, from CRM and inventory to accounting and project management.' },
-    { icon: ShieldCheck, title: 'Enterprise Security', description: 'Role-based access control and advanced encryption to protect sensitive corporate data.' }
+    { icon: Layers, title: 'All-in-One System', description: 'We combine your finance, HR, and daily operations into one incredibly simple central platform.' },
+    { icon: BarChart, title: 'Live Dashboards', description: 'See exactly how much money your business is making right now with live tracking.' },
+    { icon: Database, title: 'Built to Scale', description: 'We build a rock-solid foundation that easily handles massive amounts of data and users.' },
+    { icon: Settings, title: 'Custom Workflows', description: 'We code the entire system to perfectly match how your staff already works daily.' },
+    { icon: Users, title: 'Add-on Modules', description: 'Easily add new tools for accounting, inventory, or project management exactly when you need them.' },
+    { icon: ShieldCheck, title: 'Maximum Security', description: 'We lock down your platform so your employees only see exactly what they need to.' }
   ];
 
   const benefits = [
@@ -25,7 +25,7 @@ const ErpSoftwareDevelopmentPage = () => {
       title="ERP Software Development"
       metaTitle="ERP Software Development Company | Custom ERP Solutions"
       metaDescription="Get scalable enterprise ERP software development. Our expert ERP application development services deliver custom, cloud-based solutions built to optimize growth."
-      description="Streamline your enterprise operations with custom Enterprise Resource Planning solutions designed to integrate and optimize every facet of your business."
+      description="Stop using ten different messy apps to run your company. We build one single, custom platform to easily manage your staff, inventory, and finances completely in one place."
       heroImage="https://images.unsplash.com/photo-1460925895917-afdab827c52f"
       features={features}
       benefits={benefits}
@@ -36,6 +36,12 @@ const ErpSoftwareDevelopmentPage = () => {
       ]}
       backLink="/services/software-development"
       backText="Back to Software Development"
+      capabilitiesTitle="Key Capabilities"
+      capabilitiesDescription="The exact tools we build into your custom ERP so you can manage every single part of your business from one simple dashboard."
+      whyChooseTitle="Why build custom ERP software?"
+      whyChooseDescription="We focus completely on building one powerful system that kills your daily confusion, organizes your entire team, and saves your business serious time and money."
+      ctaTitle="Ready to organize your business?"
+      ctaDescription="Tell us exactly what daily tasks are slowing your team down, and we will build a custom system to fix them permanently."
     />
   );
 };
