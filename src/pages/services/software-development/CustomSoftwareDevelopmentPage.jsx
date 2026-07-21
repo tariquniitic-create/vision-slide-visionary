@@ -5,12 +5,12 @@ import { Code, Shield, Settings, Zap, LifeBuoy, Puzzle } from 'lucide-react';
 
 const CustomSoftwareDevelopmentPage = () => {
   const features = [
-    { icon: Settings, title: 'Custom Design', description: 'We design your entire website completely from scratch so it looks exactly how you want.' },
-    { icon: Code, title: 'Custom Features', description: 'We code specific tools and features to solve the exact problems your daily business faces.' },
-    { icon: Puzzle, title: 'Clean Code', description: 'We write pure, secure code without relying on slow, pre-made themes that hurt your site.' },
-    { icon: Shield, title: 'System Integrations', description: 'We connect your new website directly to your existing CRM, payment gateways, and daily software.' },
-    { icon: Zap, title: 'Lightning Fast Speed', description: 'Because we write the code from scratch, your website loads instantly without any bloated files.' },
-    { icon: LifeBuoy, title: 'Perfect Branding', description: 'We make sure every color, font, and button perfectly matches your real-world business identity.' }
+    { icon: Settings, title: 'Deep Understanding', description: 'We study exactly how your business works daily before we ever start writing code.' },
+    { icon: Code, title: 'Built from Scratch', description: 'We code completely unique systems designed perfectly around how your team actually works.' },
+    { icon: Puzzle, title: 'Easy Connections', description: 'We seamlessly link your new custom software directly to the tools you already use.' },
+    { icon: Shield, title: 'Maximum Security', description: 'We lock down your entire system to guarantee your most important company data stays safe.' },
+    { icon: Zap, title: 'Lightning Fast', description: 'We write clean, lightweight code so your new software runs instantly without ever freezing.' },
+    { icon: LifeBuoy, title: 'Ongoing Maintenance', description: 'We handle all the updates, technical fixes, and daily support long after you launch.' }
   ];
 
   const benefits = [
@@ -25,16 +25,16 @@ const CustomSoftwareDevelopmentPage = () => {
       title="Custom Software Development"
       metaTitle="Custom Software Development Services | Tailored Solutions"
       metaDescription="As a leading custom software development company, we build scalable custom software development solutions and custom business software development to help you grow."
-      description="Stop using the exact same boring templates as your competitors. We build completely custom websites from scratch, designed specifically to fit your exact business needs and sell your services."
+      description="Stop forcing your business to fit into generic, pre-made apps. We build completely custom software from scratch to solve the exact problems slowing your company down."
       heroImage="https://images.unsplash.com/photo-1555066931-4365d14bab8c"
       features={features}
       benefits={benefits}
       capabilitiesTitle="Key Capabilities"
-      capabilitiesDescription="The exact technical standards we follow to build a completely unique, high-performing website from the ground up."
-      whyChooseTitle="Why build a custom website?"
-      whyChooseDescription="We focus entirely on building a unique platform that perfectly fits your business, automating your daily work and giving you complete ownership of your site."
-      ctaTitle="Ready to build from scratch?"
-      ctaDescription="Tell us exactly what your business needs to do, and we will code a custom platform to make it happen."
+      capabilitiesDescription="The exact technical steps we take to build a flawless custom system that completely automates your daily work."
+      whyChooseTitle="Why invest in custom software?"
+      whyChooseDescription="We focus entirely on building a powerful system that fits your daily operations perfectly and saves you serious money long-term."
+      ctaTitle="Ready to build your custom software?"
+      ctaDescription="Tell us exactly what your business needs to automate, and we will code the platform to make it happen."
       slug="custom-software-development"
       breadcrumbs={[
         { label: 'Services', path: '/#services' },
