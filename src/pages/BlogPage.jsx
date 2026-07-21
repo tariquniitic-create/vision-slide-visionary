@@ -109,7 +109,8 @@ const BlogCard = ({ post, className = '' }) => (
 
 const BlogPage = () => {
   const featured = posts.filter((p) => p.featured);
-  const middle = posts.filter((p) => !p.featured && !p.wide);
+  const middle = posts.filter((p) => !p.featured && !p.wide && !p.lastRow);
+  const lastRowSmall = posts.filter((p) => p.lastRow);
   const wide = posts.filter((p) => p.wide);
 
   return (
