@@ -1,6 +1,6 @@
 
 import React, { Suspense, lazy } from 'react';
-import { Route, Routes, BrowserRouter as Router } from 'react-router-dom';
+import { Route, Routes, BrowserRouter as Router, useLocation } from 'react-router-dom';
 import ScrollToTop from './components/ScrollToTop.jsx';
 import Hreflang from '@/components/Hreflang.jsx';
 import Header from '@/components/Header.jsx';
@@ -17,6 +17,10 @@ import HomePage from '@/pages/HomePage.jsx';
 const AboutPage = lazy(() => import('@/pages/AboutPage.jsx'));
 const BlogPage = lazy(() => import('@/pages/BlogPage.jsx'));
 const BlogPostPage = lazy(() => import('@/pages/BlogPostPage.jsx'));
+const AdminLoginPage = lazy(() => import('@/pages/admin/AdminLoginPage.jsx'));
+const AdminPostsPage = lazy(() => import('@/pages/admin/AdminPostsPage.jsx'));
+const AdminPostEditorPage = lazy(() => import('@/pages/admin/AdminPostEditorPage.jsx'));
+const AdminSettingsPage = lazy(() => import('@/pages/admin/AdminSettingsPage.jsx'));
 const ContactPage = lazy(() => import('@/pages/ContactPage.jsx'));
 const DigitalMarketingPage = lazy(() => import('@/pages/services/DigitalMarketingPage.jsx'));
 const WebsiteDevelopmentPage = lazy(() => import('@/pages/services/WebsiteDevelopmentPage.jsx'));
@@ -84,12 +88,14 @@ const ChemicalIndustryPage = lazy(() => import('@/pages/services/industry/Chemic
 const HealthCareIndustryPage = lazy(() => import('@/pages/services/industry/HealthCareIndustryPage.jsx'));
 const RealEstateIndustryPage = lazy(() => import('@/pages/services/industry/RealEstateIndustryPage.jsx'));
 
-function App() {
+function AppShell() {
+  const location = useLocation();
+  const isAdmin = location.pathname.startsWith('/admin');
   return (
-    <Router>
+    <>
       <ScrollToTop />
-      <Hreflang />
-      <Header />
+      {!isAdmin && <Hreflang />}
+      {!isAdmin && <Header />}
       <Suspense fallback={<div className="min-h-screen bg-background" aria-busy="true" />}>
         <Routes>
           <Route path="/" element={<HomePage />} />
@@ -97,6 +103,13 @@ function App() {
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/contact" element={<ContactPage />} />
+
+          {/* Admin */}
+          <Route path="/admin/login" element={<AdminLoginPage />} />
+          <Route path="/admin" element={<AdminPostsPage />} />
+          <Route path="/admin/posts/new" element={<AdminPostEditorPage />} />
+          <Route path="/admin/posts/:id" element={<AdminPostEditorPage />} />
+          <Route path="/admin/settings" element={<AdminSettingsPage />} />
 
           {/* Main Services */}
           <Route path="/services/digital-marketing" element={<DigitalMarketingPage />} />
@@ -166,12 +179,19 @@ function App() {
           <Route path="/services/industry/real-estate-industry" element={<RealEstateIndustryPage />} />
         </Routes>
       </Suspense>
-      <Footer />
-
-      <WhatsAppChat />
-      <ScrollToTopButton />
-      <QuoteFormModal />
+      {!isAdmin && <Footer />}
+      {!isAdmin && <WhatsAppChat />}
+      {!isAdmin && <ScrollToTopButton />}
+      {!isAdmin && <QuoteFormModal />}
       <Toaster />
+    </>
+  );
+}
+
+function App() {
+  return (
+    <Router>
+      <AppShell />
     </Router>
   );
 }
