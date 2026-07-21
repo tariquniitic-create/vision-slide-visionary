@@ -2,66 +2,117 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Calendar, User, ArrowRight } from 'lucide-react';
+import { Calendar, ArrowRight } from 'lucide-react';
+
+const monthBanner = 'JULY 2026';
 
 const posts = [
   {
     slug: 'why-your-business-needs-a-custom-website-in-2026',
+    category: 'Web Development',
+    date: 'July 3, 2026',
     title: 'Why Your Business Needs a Custom Website in 2026',
     excerpt:
       'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
-    author: 'Uniitic Team',
-    date: 'July 10, 2026',
-    category: 'Web Development',
+    featured: true,
   },
   {
     slug: 'seo-vs-google-ads-which-is-better-for-your-business',
-    title: 'SEO vs Google Ads: Which Is Better For Your Business?',
-    excerpt:
-      'Both bring traffic, but they work very differently. Learn which one fits your budget, your timeline, and the kind of customers you want.',
-    author: 'Uniitic Team',
-    date: 'June 28, 2026',
     category: 'Digital Marketing',
+    date: 'July 6, 2026',
+    title: 'Why Your Business Needs a Custom Website in 2026',
+    excerpt:
+      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
+    featured: true,
   },
   {
     slug: 'how-erp-software-saves-manufacturing-companies-hours-daily',
-    title: 'How ERP Software Saves Manufacturing Companies Hours Daily',
-    excerpt:
-      'Stop juggling spreadsheets and disconnected tools. A tailored ERP brings sales, inventory, HR, and accounts into one live dashboard.',
-    author: 'Uniitic Team',
-    date: 'June 14, 2026',
     category: 'Software',
+    date: 'July 13, 2026',
+    title: 'Why Your Business Needs a Custom Website in 2026',
+    excerpt:
+      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
   },
   {
     slug: 'branding-mistakes-that-quietly-kill-small-businesses',
-    title: 'Branding Mistakes That Quietly Kill Small Businesses',
-    excerpt:
-      'Your logo, colors, and voice are silently telling customers whether to trust you. Avoid these common branding traps.',
-    author: 'Uniitic Team',
-    date: 'May 30, 2026',
     category: 'Branding',
+    date: 'July 15, 2026',
+    title: 'Why Your Business Needs a Custom Website in 2026',
+    excerpt:
+      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
   },
   {
     slug: 'shopify-vs-wordpress-woocommerce-for-indian-stores',
-    title: 'Shopify vs WordPress WooCommerce for Indian Stores',
-    excerpt:
-      'Picking the right ecommerce platform decides your speed, cost, and long-term scalability. Here is a practical breakdown.',
-    author: 'Uniitic Team',
-    date: 'May 18, 2026',
     category: 'Ecommerce',
+    date: 'July 20, 2026',
+    title: 'Why Your Business Needs a Custom Website in 2026',
+    excerpt:
+      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
   },
   {
     slug: 'exhibition-stall-design-tips-that-actually-attract-visitors',
-    title: 'Exhibition Stall Design Tips That Actually Attract Visitors',
-    excerpt:
-      'A stall is your 3-day showroom. Use these design principles to stand out on the floor and get real leads, not just footfall.',
-    author: 'Uniitic Team',
-    date: 'May 05, 2026',
     category: 'Exhibition',
+    date: 'July 27, 2026',
+    title: 'Why Your Business Needs a Custom Website in 2026',
+    lastRow: true,
+    excerpt:
+      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
+  },
+  {
+    slug: 'graphics-design-that-actually-sells',
+    category: 'Graphics Design',
+    date: 'July 30, 2026',
+    title: 'Why Your Business Needs a Custom Website in 2026',
+    excerpt:
+      'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
+    wide: true,
   },
 ];
 
+const BlogCard = ({ post, className = '' }) => (
+  <motion.article
+    initial={{ opacity: 0, y: 20 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true }}
+    transition={{ duration: 0.4 }}
+    className={`flex flex-col ${className}`}
+  >
+    <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-secondary/40 via-secondary/20 to-transparent aspect-[16/9] flex flex-col justify-between p-6 group hover:border-accent/40 transition-colors">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,hsl(var(--accent)/0.15),transparent_60%)]" />
+      <div className="relative flex-1 flex items-center justify-center">
+        <h3 className="text-accent text-2xl md:text-3xl font-bold tracking-wide text-center uppercase">
+          {post.category}
+        </h3>
+      </div>
+      <div className="relative flex items-center gap-2 text-white/70 text-sm">
+        <Calendar size={14} className="text-accent" />
+        <span>{post.date.toUpperCase()}</span>
+      </div>
+    </div>
+
+    <div className="pt-5">
+      <h2 className="text-white text-lg font-bold leading-snug mb-2">
+        {post.title}
+      </h2>
+      <p className="text-white/60 text-sm leading-relaxed mb-4">
+        {post.excerpt}
+      </p>
+      <Link
+        to="/contact"
+        className="inline-flex items-center gap-1.5 text-accent text-sm font-semibold hover:gap-2.5 transition-all"
+      >
+        Read More <ArrowRight size={14} />
+      </Link>
+    </div>
+  </motion.article>
+);
+
 const BlogPage = () => {
+  const featured = posts.filter((p) => p.featured);
+  const middle = posts.filter((p) => !p.featured && !p.wide && !p.lastRow);
+  const lastRowSmall = posts.filter((p) => p.lastRow);
+  const wide = posts.filter((p) => p.wide);
+
   return (
     <>
       <Helmet>
@@ -80,57 +131,53 @@ const BlogPage = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="text-center max-w-3xl mx-auto mb-16"
+            className="text-center max-w-3xl mx-auto mb-14"
           >
             <span className="inline-block px-4 py-1.5 rounded-full border border-accent/30 text-accent text-sm font-medium mb-4">
               Our Blog
             </span>
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-5">
               Ideas That Help You Grow
             </h1>
-            <p className="text-white/60 text-lg leading-relaxed">
+            <p className="text-white/60 text-base leading-relaxed">
               Practical thinking on websites, software, branding, and marketing — written by the team that builds them every day.
             </p>
           </motion.div>
 
-          {/* Posts Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {posts.map((post, idx) => (
-              <motion.article
-                key={post.slug}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4, delay: idx * 0.05 }}
-                className="group glass rounded-2xl border border-white/10 overflow-hidden hover:border-accent/40 transition-colors flex flex-col"
-              >
-                <div className="aspect-[16/9] bg-gradient-to-br from-accent/20 via-secondary/10 to-transparent flex items-center justify-center">
-                  <span className="text-accent/60 text-sm font-semibold tracking-wider uppercase">
-                    {post.category}
-                  </span>
-                </div>
-                <div className="p-6 flex flex-col flex-1">
-                  <div className="flex items-center gap-4 text-xs text-white/50 mb-3">
-                    <span className="flex items-center gap-1.5">
-                      <Calendar size={14} /> {post.date}
-                    </span>
-                    <span className="flex items-center gap-1.5">
-                      <User size={14} /> {post.author}
-                    </span>
-                  </div>
-                  <h2 className="text-xl font-bold text-white mb-3 group-hover:text-accent transition-colors">
-                    {post.title}
-                  </h2>
-                  <p className="text-white/60 text-sm leading-relaxed mb-6 flex-1">
-                    {post.excerpt}
-                  </p>
-                  <Link
-                    to="/contact"
-                    className="inline-flex items-center gap-2 text-accent text-sm font-semibold hover:gap-3 transition-all"
-                  >
-                    Read More <ArrowRight size={16} />
-                  </Link>
-                </div>
-              </motion.article>
+          {/* Month banner */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.98 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.5 }}
+            className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-r from-secondary/40 via-secondary/20 to-secondary/40 py-12 mb-14 text-center"
+          >
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,hsl(var(--accent)/0.15),transparent_70%)]" />
+            <h2 className="relative text-accent text-3xl md:text-5xl font-bold tracking-widest">
+              {monthBanner}
+            </h2>
+          </motion.div>
+
+          {/* Featured row: 2 large cards */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+            {featured.map((post) => (
+              <BlogCard key={post.slug} post={post} />
+            ))}
+          </div>
+
+          {/* 3-up row */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
+            {middle.map((post) => (
+              <BlogCard key={post.slug} post={post} />
+            ))}
+          </div>
+
+          {/* Wide row: 1 small + 1 wide */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {lastRowSmall.map((post) => (
+              <BlogCard key={post.slug} post={post} />
+            ))}
+            {wide.map((post) => (
+              <BlogCard key={post.slug} post={post} className="md:col-span-2" />
             ))}
           </div>
 
