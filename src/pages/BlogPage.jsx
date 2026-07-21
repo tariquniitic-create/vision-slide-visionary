@@ -173,6 +173,9 @@ const BlogPage = () => {
 
           {/* Wide row: 1 small + 1 wide */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {lastRowSmall.map((post) => (
+              <BlogCard key={post.slug} post={post} />
+            ))}
             {wide.map((post) => (
               <BlogCard key={post.slug} post={post} className="md:col-span-2" />
             ))}
