@@ -123,6 +123,7 @@ const Header = () => {
     { name: 'Home', path: '/' },
     { name: 'Portfolio', path: '/#work' },
     { name: 'About', path: '/about' },
+    { name: 'Blog', path: '/blog' },
     { name: 'Contact', path: '/contact' }
   ];
 
