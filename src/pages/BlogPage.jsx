@@ -69,7 +69,7 @@ const posts = [
   },
 ];
 
-const BlogCard = ({ post, className = '' }) => (
+const BlogCard = ({ post, className = '', aspect = 'aspect-[16/9]' }) => (
   <motion.article
     initial={{ opacity: 0, y: 20 }}
     whileInView={{ opacity: 1, y: 0 }}
@@ -77,7 +77,7 @@ const BlogCard = ({ post, className = '' }) => (
     transition={{ duration: 0.4 }}
     className={`flex flex-col ${className}`}
   >
-    <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-secondary/40 via-secondary/20 to-transparent aspect-[16/9] flex flex-col justify-between p-6 group hover:border-accent/40 transition-colors">
+    <div className={`relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-secondary/40 via-secondary/20 to-transparent ${aspect} flex flex-col justify-between p-6 group hover:border-accent/40 transition-colors`}>
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,hsl(var(--accent)/0.15),transparent_60%)]" />
       <div className="relative flex-1 flex items-center justify-center">
         <h3 className="text-accent text-2xl md:text-3xl font-bold tracking-wide text-center uppercase">
