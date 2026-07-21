@@ -79,30 +79,34 @@ const BlogCard = ({ post, className = '', aspect = 'aspect-[16/9]' }) => (
   >
     <div className={`relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-secondary/40 via-secondary/20 to-transparent ${aspect} flex flex-col justify-between p-6 group hover:border-accent/40 transition-colors`}>
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,hsl(var(--accent)/0.15),transparent_60%)]" />
-      <div className="relative flex-1 flex items-center justify-center">
-        <h3 className="text-accent text-2xl md:text-3xl font-bold tracking-wide text-center uppercase">
-          {post.category}
-        </h3>
-      </div>
-      <div className="relative flex items-center gap-2 text-white/70 text-sm">
-        <Calendar size={14} className="text-accent" />
-        <span>{post.date.toUpperCase()}</span>
-      </div>
-    </div>
 
-    <div className="pt-5">
-      <h2 className="text-white text-lg font-bold leading-snug mb-2">
-        {post.title}
-      </h2>
-      <p className="text-white/60 text-sm leading-relaxed mb-4">
-        {post.excerpt}
-      </p>
-      <Link
-        to="/contact"
-        className="inline-flex items-center gap-1.5 text-accent text-sm font-semibold hover:gap-2.5 transition-all"
-      >
-        Read More <ArrowRight size={14} />
-      </Link>
+      <div className="relative flex flex-col h-full">
+        <span className="inline-block self-start px-3 py-1 rounded-full border border-white/20 text-accent text-xs font-semibold uppercase tracking-wide mb-4">
+          {post.category}
+        </span>
+
+        <div className="flex-1 flex flex-col items-center justify-center text-center">
+          <h2 className="text-white text-xl md:text-2xl font-bold leading-snug mb-3">
+            {post.title}
+          </h2>
+          <p className="text-white/70 text-sm leading-relaxed line-clamp-3">
+            {post.excerpt}
+          </p>
+        </div>
+
+        <div className="flex items-center justify-between mt-4 pt-4 border-t border-white/10">
+          <div className="flex items-center gap-2 text-white/70 text-sm">
+            <Calendar size={14} className="text-accent" />
+            <span>{post.date.toUpperCase()}</span>
+          </div>
+          <Link
+            to="/contact"
+            className="inline-flex items-center gap-1.5 text-accent text-sm font-semibold hover:gap-2.5 transition-all"
+          >
+            Read More <ArrowRight size={14} />
+          </Link>
+        </div>
+      </div>
     </div>
   </motion.article>
 );
