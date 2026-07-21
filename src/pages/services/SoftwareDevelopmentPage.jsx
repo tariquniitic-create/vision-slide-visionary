@@ -18,12 +18,12 @@ import {
 
 const SoftwareDevelopmentPage = () => {
   const features = [
-    { icon: Code, title: 'Custom Solutions', description: 'Bespoke software applications engineered specifically to solve your unique business challenges.' },
-    { icon: Cloud, title: 'Cloud Integration', description: 'Scalable cloud architectures utilizing AWS, Google Cloud, or Azure for maximum reliability.' },
-    { icon: Webhook, title: 'API Development', description: 'Secure, high-performance REST and GraphQL APIs to connect your digital ecosystem.' },
-    { icon: Database, title: 'Database Design', description: 'Optimized database structures ensuring fast data retrieval and secure storage.' },
-    { icon: TestTubes, title: 'Testing & QA', description: 'Rigorous automated and manual testing protocols to guarantee bug-free deployments.' },
-    { icon: LifeBuoy, title: 'Dedicated Support', description: 'Continuous monitoring, updates, and dedicated technical support post-launch.' }
+    { icon: Code, title: 'Custom Solutions', description: 'We code completely custom software to solve the exact problems slowing down your daily operations.' },
+    { icon: Cloud, title: 'Cloud Integration', description: 'We securely host your software on the cloud so it runs incredibly fast and never crashes.' },
+    { icon: Webhook, title: 'API Development', description: 'We connect your new software directly to the other apps and tools your team already uses.' },
+    { icon: Database, title: 'Database Design', description: 'We build secure databases to safely store and instantly retrieve your most important company information.' },
+    { icon: TestTubes, title: 'Rigorous Testing', description: 'We thoroughly test every single feature before launch to guarantee your software runs completely bug-free.' },
+    { icon: LifeBuoy, title: 'Dedicated Support', description: 'We handle all the technical maintenance, updates, and bug fixes long after your software launches.' }
   ];
 
   const benefits = [
@@ -36,25 +36,25 @@ const SoftwareDevelopmentPage = () => {
   const subServices = [
     {
       title: 'ERP Software Development',
-      description: 'Integrated enterprise resource planning solutions to streamline your business operations.',
+      description: 'We build powerful central systems to manage your entire business, inventory, and staff perfectly.',
       icon: Layers,
       path: '/services/software-development/erp-software-development'
     },
     {
       title: 'Software Product Development',
-      description: 'End-to-end development of market-ready software products and MVPs.',
+      description: 'We turn your big ideas into fully functioning, market-ready software products and MVPs quickly.',
       icon: Rocket,
       path: '/services/software-development/software-product-development'
     },
     {
       title: 'Custom Software Development',
-      description: 'Tailored software solutions built specifically for your unique workflows.',
+      description: 'We write clean code from scratch to completely automate your exact daily business workflows.',
       icon: Settings,
       path: '/services/software-development/custom-software-development'
     },
     {
       title: 'SaaS Development',
-      description: 'Scalable, cloud-based software platforms designed for recurring revenue.',
+      description: 'We build fast, secure cloud-based platforms designed strictly to generate monthly recurring revenue.',
       icon: Cloud,
       path: '/services/software-development/saas-development'
     }
@@ -65,18 +65,24 @@ const SoftwareDevelopmentPage = () => {
       title="Software Development"
       metaTitle="Custom Software Development Company | Scalable Tech Solutions"
       metaDescription="Get robust software development solutions with our end-to-end software development services. We build scalable, enterprise-grade products tailored to you."
-      description="Transform your operational efficiency with robust, custom software solutions built on cutting-edge technological stacks."
+      description="Stop wasting hours on manual tasks. We build powerful, custom software that automates your daily operations, cuts your costs, and runs your business flawlessly."
       heroImage="https://images.unsplash.com/photo-1519241047957-be31d7379a5d"
       features={features}
       benefits={benefits}
+      capabilitiesTitle="Complete Software Capabilities"
+      capabilitiesDescription="The exact technical standards we follow to build reliable, fast, and highly secure software for your business."
+      whyChooseTitle="Why build custom software?"
+      whyChooseDescription="We care about one thing: building a powerful system that cuts out your manual daily work and saves your business serious money."
+      ctaTitle="Ready to build your software?"
+      ctaDescription="Tell us exactly what your business needs to automate, and we will code the exact platform to make it happen."
       slug="software-development"
     >
       {/* Sub-services Section */}
       <section className="py-24 bg-secondary/20 border-b border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Software Development Solutions</h2>
-            <p className="text-white/60 max-w-2xl mx-auto">Explore our specialized engineering approaches tailored to meet complex technical requirements and enterprise objectives.</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4 uppercase">Software Development Solutions</h2>
+            <p className="text-white/60 max-w-2xl mx-auto">The exact custom platforms and tools we build to solve your most complex business bottlenecks and scale your operations.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
