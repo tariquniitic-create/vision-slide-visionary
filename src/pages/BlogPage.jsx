@@ -54,6 +54,7 @@ const posts = [
     category: 'Exhibition',
     date: 'July 27, 2026',
     title: 'Why Your Business Needs a Custom Website in 2026',
+    lastRow: true,
     excerpt:
       'Template sites are cheap, but a custom website built for your goals converts more visitors into paying customers. Here is why it matters now.',
   },
