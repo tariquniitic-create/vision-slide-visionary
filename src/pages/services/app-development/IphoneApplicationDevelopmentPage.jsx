@@ -14,10 +14,10 @@ const IphoneApplicationDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Access a premium, high-engagement user base',
-    'Deliver flawless experiences across all Apple devices',
-    'Boost brand perception with polished native design',
-    'Monetize effectively with in-app purchases and subscriptions'
+    'Reach a massive audience of premium Apple users who actually spend money on their favorite mobile applications.',
+    'Give your customers a perfectly smooth, beautiful experience whether they use a brand new iPhone or an older iPad.',
+    'Instantly make your brand look incredibly professional with a clean design that Apple users naturally trust.',
+    'Create highly profitable new revenue streams by easily selling digital products and monthly subscriptions right inside your app.'
   ];
 
   return (
@@ -28,6 +28,8 @@ const IphoneApplicationDevelopmentPage = () => {
       description="Reach the world's most premium customers with a flawless mobile experience. We build incredibly fast, beautiful iOS apps that run perfectly on every single iPhone and iPad."
       capabilitiesTitle="Key Capabilities"
       capabilitiesDescription="The exact steps we take to design, build, and launch a premium iOS application that your customers will absolutely love."
+      whyChooseTitle="Why build an iPhone app?"
+      whyChooseDescription="We focus completely on building a highly premium application that puts your business directly in front of Apple's highest-paying customers."
       heroImage="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c"
       features={features}
       benefits={benefits}
