@@ -14,10 +14,10 @@ const AndroidAppDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Reach billions of Android users worldwide',
-    'Leverage native device capabilities for richer experiences',
-    'Achieve top performance with platform-optimized code',
-    'Maintain and scale with ongoing support'
+    'Gain instant access to billions of active Android users across the globe who are ready to download your product.',
+    "Give your customers an incredibly rich experience by perfectly utilizing their phone's camera, GPS, and push notifications.",
+    'Keep your users happy and highly engaged with an app that runs lightning fast on absolutely any Android device.',
+    'Relax knowing our team will handle every single bug fix, software update, and technical issue long after your launch day.'
   ];
 
   return (
@@ -29,6 +29,8 @@ const AndroidAppDevelopmentPage = () => {
       heroImage="https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb"
       capabilitiesTitle="Key Capabilities"
       capabilitiesDescription="The exact tools we use to build, test, and launch a powerful Android application that your users will actually love."
+      whyChooseTitle="Why build an Android app?"
+      whyChooseDescription="We focus entirely on building a flawless application that gets your business directly into the hands of the largest mobile market in the world."
       features={features}
       benefits={benefits}
       slug="android-app-development"
