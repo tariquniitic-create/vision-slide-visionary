@@ -29,6 +29,12 @@ const AppDevelopmentPage = () => {
       heroImage="https://images.unsplash.com/photo-1648134859182-98df6e93ef58"
       features={features}
       benefits={benefits}
+      capabilitiesTitle="App Development Capabilities"
+      capabilitiesDescription="The exact ways we design, build, and launch mobile apps that your users will actually love interacting with on a daily basis."
+      whyChooseTitle="Why build a mobile app?"
+      whyChooseDescription="We focus completely on building a highly addictive mobile experience that keeps your customers engaged, buying, and interacting with your brand every single day."
+      ctaTitle="Ready to launch your app?"
+      ctaDescription="Tell us about your vision, and we will build the exact mobile application you need to dominate your market."
       slug="app-development"
     />
   );
