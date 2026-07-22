@@ -28,6 +28,8 @@ const IphoneApplicationDevelopmentPage = () => {
       description="Reach the world's most premium customers with a flawless mobile experience. We build incredibly fast, beautiful iOS apps that run perfectly on every single iPhone and iPad."
       capabilitiesTitle="Key Capabilities"
       capabilitiesDescription="The exact steps we take to design, build, and launch a premium iOS application that your customers will absolutely love."
+      whyChooseTitle="Why build an iPhone app?"
+      whyChooseDescription="We focus completely on building a highly premium application that puts your business directly in front of Apple's highest-paying customers."
       heroImage="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c"
       features={features}
       benefits={benefits}
