@@ -25,7 +25,7 @@ const ReactNativeAppDevelopmentPage = () => {
       title="React Native App Development"
       metaTitle="React Native App Development Services | Custom Mobile Apps"
       metaDescription="Choose a React Native app development company for custom, scalable mobile apps. We deliver affordable React Native app development services for businesses."
-      description="Build cost-effective, cross-platform mobile apps with React Native that deliver native performance from a single codebase."
+      description="Launch on both Apple and Android at the exact same time. We build powerful, high-speed mobile applications that run flawlessly on every device while saving you serious money."
       heroImage="https://images.unsplash.com/photo-1633356122544-f134324a6cee"
       features={features}
       benefits={benefits}
