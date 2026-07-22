@@ -14,10 +14,10 @@ const CrossPlatformAppPage = () => {
   ];
 
   const benefits = [
-    'Reduce cost and effort with shared code',
-    'Reach the largest possible audience',
-    'Maintain consistency across all platforms',
-    'Get to market faster with unified development'
+    'Save huge amounts of money by paying one single team to build your Apple and Android applications at the exact same time.',
+    'Gain instant access to absolutely every single mobile user in the market, no matter what brand of smartphone they prefer.',
+    'Give all your customers a perfectly identical, beautifully smooth experience across every single screen they use.',
+    'Launch your business months faster by building a single, highly powerful foundation that works perfectly everywhere.'
   ];
 
   return (
