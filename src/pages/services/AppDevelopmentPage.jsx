@@ -14,10 +14,10 @@ const AppDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Increase direct user engagement through personalized push notifications',
-    'Expand your market reach to millions of mobile users globally',
-    'Create new revenue streams with in-app purchases and subscriptions',
-    'Build stronger customer loyalty with a dedicated mobile presence'
+    "Send direct messages straight to your customers' lock screens to instantly boost your daily sales and engagement.",
+    "Put your entire business directly into the pockets of millions of potential users across the globe.",
+    "Create entirely new ways to make money by offering exclusive in-app purchases or simple monthly subscriptions.",
+    "Build massive brand loyalty by giving your customers an incredibly fast, premium experience they actually enjoy using."
   ];
 
   return (
