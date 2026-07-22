@@ -5,12 +5,12 @@ import { Smartphone, Code, Zap, ShieldCheck, RefreshCw, Layers } from 'lucide-re
 
 const AndroidAppDevelopmentPage = () => {
   const features = [
-    { icon: Smartphone, title: 'Built for Android', description: 'High-performance apps built with Kotlin and Java for the full Android ecosystem.' },
-    { icon: Code, title: 'Clean Foundation', description: 'Clean, maintainable code using MVVM and Jetpack components.' },
-    { icon: Zap, title: 'Lightning Fast', description: 'Smooth, battery-efficient experiences across all Android devices.' },
-    { icon: ShieldCheck, title: 'Maximum Security', description: 'Robust security practices to protect user data and transactions.' },
-    { icon: RefreshCw, title: 'Play Store Deployment', description: 'End-to-end support for publishing and updating on Google Play.' },
-    { icon: Layers, title: 'Scalable Solutions', description: 'Apps designed to grow with your user base and feature needs.' }
+    { icon: Smartphone, title: 'Built for Android', description: 'We code your app specifically for Android so it feels incredibly natural and fast.' },
+    { icon: Code, title: 'Clean Foundation', description: 'We write rock-solid code that makes adding new features incredibly easy in the future.' },
+    { icon: Zap, title: 'Lightning Fast', description: 'We guarantee your app loads instantly and barely drains any battery on older phones.' },
+    { icon: ShieldCheck, title: 'Maximum Security', description: 'We lock down your entire application to keep all user data and payments safe.' },
+    { icon: RefreshCw, title: 'Play Store Launch', description: 'We handle the entire Google Play approval process so you get published without headaches.' },
+    { icon: Layers, title: 'Built to Grow', description: 'We build a strong platform that easily handles thousands of new daily active users.' }
   ];
 
   const benefits = [
