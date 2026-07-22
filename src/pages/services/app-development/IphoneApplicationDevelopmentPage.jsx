@@ -25,7 +25,9 @@ const IphoneApplicationDevelopmentPage = () => {
       title="iPhone Application Development"
       metaTitle="iPhone App Development Services | Custom iOS Solutions"
       metaDescription="Get custom iPhone app development services from an experienced iOS app development company. We build secure, scalable, Swift-powered apps for businesses."
-      description="Craft elegant, high-performance iOS applications with Swift and SwiftUI, optimized for the complete Apple ecosystem."
+      description="Reach the world's most premium customers with a flawless mobile experience. We build incredibly fast, beautiful iOS apps that run perfectly on every single iPhone and iPad."
+      capabilitiesTitle="Key Capabilities"
+      capabilitiesDescription="The exact steps we take to design, build, and launch a premium iOS application that your customers will absolutely love."
       heroImage="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c"
       features={features}
       benefits={benefits}
