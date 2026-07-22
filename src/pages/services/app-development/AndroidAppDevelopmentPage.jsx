@@ -40,6 +40,8 @@ const AndroidAppDevelopmentPage = () => {
       ]}
       backLink="/services/app-development"
       backText="Back to App Development"
+      ctaTitle="Ready to launch on Android?"
+      ctaDescription="Tell us about your idea, and we will build the exact application you need to dominate the Google Play Store."
     />
   );
 };
