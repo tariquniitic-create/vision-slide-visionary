@@ -29,6 +29,8 @@ const ReactNativeAppDevelopmentPage = () => {
       heroImage="https://images.unsplash.com/photo-1633356122544-f134324a6cee"
       features={features}
       benefits={benefits}
+      capabilitiesTitle="Key Capabilities"
+      capabilitiesDescription="The exact methods we use to build one single, powerful application that perfectly dominates both major app stores."
       slug="react-native-app-development"
       breadcrumbs={[
         { label: 'Services', path: '/#services' },
