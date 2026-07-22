@@ -14,10 +14,10 @@ const ReactNativeAppDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Launch on iOS and Android simultaneously',
-    'Reduce development time and cost with shared code',
-    'Deliver native-quality performance and UX',
-    'Iterate quickly with a vibrant ecosystem'
+    'Launch your application on Apple and Google Play on the exact same day to reach every potential customer instantly.',
+    'Save thousands of dollars and months of waiting by paying for one single development team instead of two.',
+    'Give all your customers an incredibly fast, premium experience that feels exactly like a high-end native app.',
+    'Easily push out fresh new features and immediate bug fixes to every single user across both platforms instantly.'
   ];
 
   return (
@@ -31,6 +31,10 @@ const ReactNativeAppDevelopmentPage = () => {
       benefits={benefits}
       capabilitiesTitle="Key Capabilities"
       capabilitiesDescription="The exact methods we use to build one single, powerful application that perfectly dominates both major app stores."
+      whyChooseTitle="Why choose React Native?"
+      whyChooseDescription="We focus completely on getting your business onto both major app stores at the exact same time without burning through your entire development budget."
+      ctaTitle="Ready to launch your app?"
+      ctaDescription="Tell us about your idea, and we will build the exact cross-platform application you need to reach every user."
       slug="react-native-app-development"
       breadcrumbs={[
         { label: 'Services', path: '/#services' },
