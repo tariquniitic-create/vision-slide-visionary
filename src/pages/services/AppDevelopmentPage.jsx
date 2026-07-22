@@ -5,12 +5,12 @@ import { Smartphone, MonitorSmartphone, Layers, Palette, ArrowUpCircle, Wrench a
 
 const AppDevelopmentPage = () => {
   const features = [
-    { icon: Smartphone, title: 'iOS Development', description: 'Native Swift applications optimized for the complete Apple ecosystem.' },
-    { icon: MonitorSmartphone, title: 'Android Development', description: 'High-performance native Android apps built with Kotlin and modern architectural patterns.' },
-    { icon: Layers, title: 'Cross-platform', description: 'Cost-effective solutions using React Native or Flutter without compromising on performance.' },
-    { icon: Palette, title: 'UI/UX Design', description: 'Intuitive, gesture-driven interfaces that users love to interact with.' },
-    { icon: ArrowUpCircle, title: 'App Store Optimization', description: 'Strategic metadata and asset optimization to improve visibility and download rates.' },
-    { icon: Tool, title: 'App Maintenance', description: 'Regular updates, bug fixes, and feature enhancements to keep your app relevant.' }
+    { icon: Smartphone, title: 'iOS Development', description: "We build premium, lightning-fast Apple apps that work flawlessly on every single iPhone and iPad." },
+    { icon: MonitorSmartphone, title: 'Android Development', description: "We code incredibly powerful Android apps designed to run perfectly on thousands of different devices." },
+    { icon: Layers, title: 'Cross-Platform Apps', description: "Save your budget with one powerful app that runs perfectly on both Apple and Android." },
+    { icon: Palette, title: 'UI/UX Design', description: "We design incredibly clean, simple screens so your users know exactly what to do instantly" },
+    { icon: ArrowUpCircle, title: 'App Store Optimization', description: "We help your app rank much higher so more users easily find and download it." },
+    { icon: Tool, title: 'App Maintenance', description: "We handle all the bug fixes, daily support, and fresh updates long after you launch." }
   ];
 
   const benefits = [
@@ -25,7 +25,7 @@ const AppDevelopmentPage = () => {
       title="App Development"
       metaTitle="Mobile App Development Services | Custom App Development Company"
       metaDescription="Partner with a mobile application development company for Android and iOS app development. We offer custom mobile app development services built to scale."
-      description="Engage your audience wherever they are with intuitive, high-performance mobile applications for iOS and Android platforms."
+      description="Your business needs a mobile app that actually gets downloaded and used every single day. We build incredibly fast, beautiful apps for both iOS and Android that put your brand right in your customers' pockets."
       heroImage="https://images.unsplash.com/photo-1648134859182-98df6e93ef58"
       features={features}
       benefits={benefits}
