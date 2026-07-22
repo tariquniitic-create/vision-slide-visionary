@@ -5,12 +5,12 @@ import { Layers, Code, Zap, RefreshCw, Smartphone, GitBranch } from 'lucide-reac
 
 const ReactNativeAppDevelopmentPage = () => {
   const features = [
-    { icon: Layers, title: 'Cross-Platform', description: 'A single React Native codebase for both iOS and Android.' },
-    { icon: Code, title: 'Reusable Components', description: 'Modular architecture for faster, maintainable development.' },
-    { icon: Zap, title: 'Near-Native Performance', description: 'Smooth, responsive apps with native module integration.' },
-    { icon: RefreshCw, title: 'Fast Iterations', description: 'Hot reloading for rapid development and quick updates.' },
-    { icon: Smartphone, title: 'Native Look & Feel', description: 'Platform-specific UI that feels at home on every device.' },
-    { icon: GitBranch, title: 'Cost Efficiency', description: 'Lower costs by sharing logic across platforms.' }
+    { icon: Layers, title: 'Two Apps in One', description: 'We write one clean piece of code that builds both your iOS and Android applications.' },
+    { icon: Code, title: 'Faster Building', description: 'We use smart coding blocks to build and launch your mobile application much more quickly.' },
+    { icon: Zap, title: 'Incredible Speed', description: 'Your users get a blazing fast experience that feels completely natural on any smartphone.' },
+    { icon: RefreshCw, title: 'Quick Updates', description: 'We can easily push fresh features and live bug fixes to your users incredibly fast.' },
+    { icon: Smartphone, title: 'Perfect Design', description: 'We design screens that look exactly like the premium native apps your customers already trust.' },
+    { icon: GitBranch, title: 'Massive Savings', description: 'Save a huge part of your development budget by building one app instead of two.' }
   ];
 
   const benefits = [
