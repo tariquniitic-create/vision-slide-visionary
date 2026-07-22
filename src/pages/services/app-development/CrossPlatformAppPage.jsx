@@ -28,6 +28,10 @@ const CrossPlatformAppPage = () => {
       description="Launch your business on Apple and Android at the exact same time. We build incredibly fast, powerful applications that work perfectly on every single device without doubling your costs."
       capabilitiesTitle="Key Capabilities"
       capabilitiesDescription="The exact methods we use to build one single, powerful application that completely covers your entire mobile market."
+      whyChooseTitle="Why build a cross-platform app?"
+      whyChooseDescription="We focus completely on getting your business onto absolutely every device at once, saving you massive amounts of development time and budget."
+      ctaTitle="Ready to launch everywhere?"
+      ctaDescription="Tell us about your idea, and we will build the exact cross-platform application you need to reach every single user."
       heroImage="https://images.unsplash.com/photo-1526498460520-4c246339dccb"
       features={features}
       benefits={benefits}
