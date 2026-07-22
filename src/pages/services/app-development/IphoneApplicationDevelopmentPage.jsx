@@ -14,10 +14,10 @@ const IphoneApplicationDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Access a premium, high-engagement user base',
-    'Deliver flawless experiences across all Apple devices',
-    'Boost brand perception with polished native design',
-    'Monetize effectively with in-app purchases and subscriptions'
+    'Reach a massive audience of premium Apple users who actually spend money on their favorite mobile applications.',
+    'Give your customers a perfectly smooth, beautiful experience whether they use a brand new iPhone or an older iPad.',
+    'Instantly make your brand look incredibly professional with a clean design that Apple users naturally trust.',
+    'Create highly profitable new revenue streams by easily selling digital products and monthly subscriptions right inside your app.'
   ];
 
   return (
