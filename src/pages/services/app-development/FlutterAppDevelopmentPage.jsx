@@ -5,12 +5,12 @@ import { Layers, Palette, Zap, Code, Smartphone, RefreshCw } from 'lucide-react'
 
 const FlutterAppDevelopmentPage = () => {
   const features = [
-    { icon: Layers, title: 'Single Codebase', description: 'One Flutter codebase for iOS, Android, web, and desktop.' },
-    { icon: Palette, title: 'Beautiful UI', description: 'Expressive, pixel-perfect interfaces with rich widgets.' },
-    { icon: Zap, title: 'Fast Rendering', description: 'High-performance apps powered by the Dart engine.' },
-    { icon: Code, title: 'Clean Architecture', description: 'Scalable, maintainable code with modern patterns.' },
-    { icon: RefreshCw, title: 'Hot Reload', description: 'Rapid development with instant code-to-screen updates.' },
-    { icon: Smartphone, title: 'Native Performance', description: 'Compiled to native code for smooth experiences.' }
+    { icon: Layers, title: 'One Core Foundation', description: 'We write one single piece of clean code that powers your mobile business everywhere.' },
+    { icon: Palette, title: 'Stunning Visual Design', description: 'We create completely custom, beautiful screens that make your application look incredibly premium instantly.' },
+    { icon: Zap, title: 'Lightning Fast Speed', description: 'Your application loads instantly and feels incredibly smooth when your users swipe and tap.' },
+    { icon: Code, title: 'Built to Scale', description: 'We structure your application perfectly so you can easily add exciting new features later.' },
+    { icon: RefreshCw, title: 'Rapid Development', description: 'We build and test your application much faster to save you serious launch time.' },
+    { icon: Smartphone, title: 'Flawless Performance', description: 'Your users get a premium experience that feels exactly like a high-end native application.' }
   ];
 
   const benefits = [
@@ -25,7 +25,9 @@ const FlutterAppDevelopmentPage = () => {
       title="Flutter App Development"
       metaTitle="Flutter App Development Services | Custom Mobile Apps"
       metaDescription="Partner with a Flutter app development company to build custom, cross-platform mobile apps. Get scalable, affordable Flutter app development services."
-      description="Create beautiful, high-performance cross-platform apps with Flutter from a single codebase that runs everywhere."
+      description="Launch a stunning application on every device at the exact same time. We build incredibly fast, beautifully designed apps for Apple and Android using one powerful piece of code."
+      capabilitiesTitle="Key Capabilities"
+      capabilitiesDescription="The exact methods we use to build a beautifully animated, lightning-fast application that runs flawlessly on absolutely any smartphone."
       heroImage="https://images.unsplash.com/photo-1551650975-87deedd944c3"
       features={features}
       benefits={benefits}
