@@ -30,6 +30,8 @@ const IphoneApplicationDevelopmentPage = () => {
       capabilitiesDescription="The exact steps we take to design, build, and launch a premium iOS application that your customers will absolutely love."
       whyChooseTitle="Why build an iPhone app?"
       whyChooseDescription="We focus completely on building a highly premium application that puts your business directly in front of Apple's highest-paying customers."
+      ctaTitle="Ready to launch on the App Store?"
+      ctaDescription="Tell us exactly what your application needs to do, and we will code the perfect iOS platform to make it a reality."
       heroImage="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c"
       features={features}
       benefits={benefits}
