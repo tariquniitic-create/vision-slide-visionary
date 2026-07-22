@@ -14,10 +14,10 @@ const FlutterAppDevelopmentPage = () => {
   ];
 
   const benefits = [
-    'Ship to multiple platforms from one codebase',
-    'Deliver stunning, brand-consistent UI everywhere',
-    'Speed up development with hot reload',
-    'Achieve native performance with Dart compilation'
+    'Launch your application on Apple and Android on the exact same day using just one development team.',
+    'Give your users a completely beautiful, highly custom design that looks absolutely perfect on any screen.',
+    'See new features and visual updates instantly during the building process to get your product launched months faster.',
+    'Guarantee an incredibly smooth, fast experience for your users that feels exactly like a premium native application.'
   ];
 
   return (
@@ -28,6 +28,10 @@ const FlutterAppDevelopmentPage = () => {
       description="Launch a stunning application on every device at the exact same time. We build incredibly fast, beautifully designed apps for Apple and Android using one powerful piece of code."
       capabilitiesTitle="Key Capabilities"
       capabilitiesDescription="The exact methods we use to build a beautifully animated, lightning-fast application that runs flawlessly on absolutely any smartphone."
+      whyChooseTitle="Why build a Flutter app?"
+      whyChooseDescription="We focus completely on giving you a gorgeous, lightning-fast application that reaches every single customer without costing you double the development time."
+      ctaTitle="Ready to build your mobile app?"
+      ctaDescription="Tell us about your business goals, and we will code the exact cross-platform application you need to reach them."
       heroImage="https://images.unsplash.com/photo-1551650975-87deedd944c3"
       features={features}
       benefits={benefits}
