@@ -5,12 +5,12 @@ import { Smartphone, Apple, Zap, ShieldCheck, Palette, ArrowUpCircle } from 'luc
 
 const IphoneApplicationDevelopmentPage = () => {
   const features = [
-    { icon: Apple, title: 'Native iOS Apps', description: 'Built with Swift and SwiftUI for a seamless Apple experience.' },
-    { icon: Smartphone, title: 'iPhone & iPad', description: 'Universal apps optimized for the entire iOS device range.' },
-    { icon: Palette, title: 'Human Interface Design', description: 'Polished, intuitive UI following Apple design guidelines.' },
-    { icon: Zap, title: 'High Performance', description: 'Fast, fluid apps that take advantage of Apple hardware.' },
-    { icon: ShieldCheck, title: 'Privacy & Security', description: 'Strict adherence to Apple privacy standards and best practices.' },
-    { icon: ArrowUpCircle, title: 'App Store Launch', description: 'Complete support for App Store submission and approval.' }
+    { icon: Apple, title: 'Built for Apple', description: 'We code your application specifically for iOS so it feels incredibly premium and natural.' },
+    { icon: Smartphone, title: 'Universal Devices', description: 'We ensure your new application looks absolutely perfect on every single iPhone and iPad.' },
+    { icon: Palette, title: 'Beautiful Design', description: 'We create incredibly clean screens that match the strict, premium look Apple users expect.' },
+    { icon: Zap, title: 'Lightning Fast', description: 'We write clean code so your application loads instantly and runs completely without lag.' },
+    { icon: ShieldCheck, title: 'Maximum Security', description: 'We lock down your entire platform to keep all private customer data completely safe.' },
+    { icon: ArrowUpCircle, title: 'App Store Launch', description: 'We handle the strict Apple approval process so you get published without any headaches.' }
   ];
 
   const benefits = [
