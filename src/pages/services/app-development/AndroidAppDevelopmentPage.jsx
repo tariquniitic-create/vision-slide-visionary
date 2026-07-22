@@ -29,6 +29,8 @@ const AndroidAppDevelopmentPage = () => {
       heroImage="https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb"
       capabilitiesTitle="Key Capabilities"
       capabilitiesDescription="The exact tools we use to build, test, and launch a powerful Android application that your users will actually love."
+      whyChooseTitle="Why build an Android app?"
+      whyChooseDescription="We focus entirely on building a flawless application that gets your business directly into the hands of the largest mobile market in the world."
       features={features}
       benefits={benefits}
       slug="android-app-development"
